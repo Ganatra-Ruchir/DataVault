@@ -27,6 +27,14 @@ const server=http.createServer((req,res)=>{
  await page.locator('#results').waitFor({state:'visible'});
  for(const [id,value] of Object.entries({rows:'5',complete:'87.5%',duplicates:'1',malformed:'1',valid:'4',missing:'2'}))assert.equal(await page.locator('#'+id).innerText(),value);
  assert.equal(await page.locator('#columns tr').count(),4);
+ assert.equal(await page.locator('#issue-count').innerText(),'1–4 of 4 issues');
+ await page.locator('#issue-filter').selectOption('duplicate');
+ assert.deepEqual(await page.locator('#issue-rows tr td').allTextContents(),['3','Repeated record','Matches data record 1']);
+ await page.locator('#issue-filter').selectOption('malformed');
+ assert.deepEqual(await page.locator('#issue-rows tr td').allTextContents(),['4','Incorrect field count','Expected 4 fields; found 3']);
+ await page.locator('#issue-filter').selectOption('missing');
+ assert.deepEqual(await page.locator('#issue-rows tr td:first-child').allTextContents(),['2','5']);
+ await page.locator('#issue-filter').selectOption('all');
  assert.equal(await page.locator('#quality-status').innerText(),'Needs correction');
  assert.equal(await page.locator('.quality-check[data-status=fail]').count(),3);
  await page.locator('#min-completeness').fill('80');
@@ -56,7 +64,7 @@ const server=http.createServer((req,res)=>{
  const download=page.waitForEvent('download');await page.locator('#export').click();
  const file=await download;assert.equal(file.suggestedFilename(),'datavault-summary.json');
  const summary=JSON.parse(fs.readFileSync(await file.path(),'utf8'));
- assert.equal(summary.completeness,.875);assert.equal(summary.columnSummary.length,4,'Export retains all columns');assert.ok(!JSON.stringify(summary).includes('Office'));
+ assert.equal(summary.completeness,.875);assert.ok(!Object.hasOwn(summary,'issues'),'Export must not include record positions');assert.equal(summary.columnSummary.length,4,'Export retains all columns');assert.ok(!JSON.stringify(summary).includes('Office'));
  for(const width of [1440,1024,768,390,320]){
   await page.setViewportSize({width,height:844});
   const layout=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth}));
@@ -66,6 +74,17 @@ const server=http.createServer((req,res)=>{
  for(const id of ['rows','complete','duplicates','malformed','width','valid','missing','blank','headerdupes'])assert.equal(await page.locator('#'+id).textContent(),'—','Clear removes stale metric '+id);
  assert.equal(await page.locator('#columns tr').count(),0);
  assert.equal(await page.locator('#file').inputValue(),'');
+ assert.equal(await page.locator('#issue-rows tr').count(),0);
+ await page.locator('#file').setInputFiles({name:'many.csv',mimeType:'text/csv',buffer:Buffer.from('a,b\n'+Array.from({length:60},(_,i)=>i+',').join('\n'))});
+ await page.locator('#results').waitFor({state:'visible'});
+ assert.equal(await page.locator('#issue-rows tr').count(),25);
+ await page.locator('#issue-next').click();
+ assert.equal(await page.locator('#issue-count').innerText(),'26–50 of 60 issues');
+ await page.locator('#issue-next').click();
+ assert.equal(await page.locator('#issue-rows tr').count(),10);
+ assert.ok(await page.locator('#issue-next').isDisabled());
+ await page.locator('#issue-prev').click();
+ assert.equal(await page.locator('#issue-count').innerText(),'26–50 of 60 issues');
  await page.locator('#file').setInputFiles({name:'private.csv',mimeType:'text/csv',buffer:Buffer.from('PRIVATE_HEADER,b\nPRIVATE_CELL,0\nPRIVATE_CELL,0')});
  await page.locator('#results').waitFor({state:'visible'});
  assert.equal(await page.locator('#duplicates').innerText(),'1');assert.equal(await page.locator('#complete').innerText(),'100.0%');
