@@ -27,10 +27,22 @@ const server=http.createServer((req,res)=>{
  await page.locator('#results').waitFor({state:'visible'});
  for(const [id,value] of Object.entries({rows:'5',complete:'87.5%',duplicates:'1',malformed:'1',valid:'4',missing:'2'}))assert.equal(await page.locator('#'+id).innerText(),value);
  assert.equal(await page.locator('#columns tr').count(),4);
+ await page.locator('#column-filter').selectOption('issues');
+ assert.equal(await page.locator('#column-count').innerText(),'2 of 4 columns shown');
+ assert.deepEqual(await page.locator('#columns tr td:first-child').allTextContents(),['2','3']);
+ await page.locator('#column-filter').selectOption('headers');
+ assert.equal(await page.locator('#column-count').innerText(),'0 of 4 columns shown');
+ assert.match(await page.locator('#columns').innerText(),/No columns match/);
+ await page.locator('#column-filter').selectOption('all');
+ await page.locator('#column-sort').selectOption('missing');
+ assert.deepEqual(await page.locator('#columns tr td:first-child').allTextContents(),['2','3','1','4']);
+ assert.equal(await page.locator('#complete').innerText(),'87.5%','Filtering must not change overall audit');
+ await page.locator('#column-sort').selectOption('source');
+ assert.deepEqual(await page.locator('#columns tr td:first-child').allTextContents(),['1','2','3','4']);
  const download=page.waitForEvent('download');await page.locator('#export').click();
  const file=await download;assert.equal(file.suggestedFilename(),'datavault-summary.json');
  const summary=JSON.parse(fs.readFileSync(await file.path(),'utf8'));
- assert.equal(summary.completeness,.875);assert.ok(!JSON.stringify(summary).includes('Office'));
+ assert.equal(summary.completeness,.875);assert.equal(summary.columnSummary.length,4,'Export retains all columns');assert.ok(!JSON.stringify(summary).includes('Office'));
  for(const width of [1440,1024,768,390,320]){
   await page.setViewportSize({width,height:844});
   const layout=await page.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth}));
