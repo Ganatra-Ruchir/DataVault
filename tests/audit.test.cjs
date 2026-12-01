@@ -1,6 +1,6 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
-const {parseCSV,auditCSV,evaluateQuality,MAX_CHARS}=require('../audit.js');
+const {parseCSV,auditCSV,inspectCSV,evaluateQuality,MAX_CHARS}=require('../audit.js');
 test('quoted commas, escaped quotes, BOM, CRLF, multiline fields and trailing empty field',()=>{
  assert.deepEqual(parseCSV('\uFEFFa,b,c\r\n"x,y","he said ""hi""",\r\n"two\nlines",0,end\r\n'),[['a','b','c'],['x,y','he said "hi"',''],['two\nlines','0','end']]);
 });
@@ -47,4 +47,20 @@ test('empty data cannot pass, and header defects are always flagged',()=>{
 test('reject invalid thresholds rather than silently using defaults',()=>{
  const report=auditCSV('a\n1');
  for(const policy of [{minCompleteness:NaN,maxDuplicates:0,maxMalformed:0},{minCompleteness:101,maxDuplicates:0,maxMalformed:0},{minCompleteness:90,maxDuplicates:-1,maxMalformed:0},{minCompleteness:90,maxDuplicates:0,maxMalformed:0.5},{}])assert.throws(()=>evaluateQuality(report,policy));
+});
+
+test('correction guide locates logical record positions and never exposes values',()=>{
+ const raw='PRIVATE_HEADER,b\n"private\nvalue",\n"private\nvalue",\nwrong\n0,0';
+ const {report,issues}=inspectCSV(raw);
+ assert.deepEqual(issues,[{record:1,type:'missing',columns:[2]},{record:2,type:'duplicate',firstRecord:1},{record:2,type:'missing',columns:[2]},{record:3,type:'malformed',actualColumns:1,expectedColumns:2}]);
+ assert.deepEqual(report,auditCSV(raw));
+ assert.equal(report.rows,4);assert.equal(report.missingCells,2);
+ assert.ok(!JSON.stringify({report,issues}).includes('private'));
+ assert.ok(!JSON.stringify({report,issues}).includes('PRIVATE_HEADER'));
+ assert.ok(!Object.hasOwn(report,'issues'));
+});
+test('correction guide preserves every issue beyond the first UI page',()=>{
+ const {report,issues}=inspectCSV('a,b\n'+Array.from({length:60},(_,i)=>String(i)+',').join('\n'));
+ assert.equal(issues.length,60);assert.equal(issues[59].record,60);
+ assert.equal(report.missingCells,60);assert.equal(report.duplicateRows,0);
 });
