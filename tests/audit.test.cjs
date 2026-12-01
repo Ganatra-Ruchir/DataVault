@@ -1,6 +1,6 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
-const {parseCSV,auditCSV,MAX_CHARS}=require('../audit.js');
+const {parseCSV,auditCSV,evaluateQuality,MAX_CHARS}=require('../audit.js');
 test('quoted commas, escaped quotes, BOM, CRLF, multiline fields and trailing empty field',()=>{
  assert.deepEqual(parseCSV('\uFEFFa,b,c\r\n"x,y","he said ""hi""",\r\n"two\nlines",0,end\r\n'),[['a','b','c'],['x,y','he said "hi"',''],['two\nlines','0','end']]);
 });
@@ -27,4 +27,24 @@ test('aggregate reports contain no original labels or cell values',()=>{
  const a=auditCSV('PRIVATE_HEADER,other\nPRIVATE_CELL,zero\nPRIVATE_CELL,zero');
  const json=JSON.stringify(a);
  assert.ok(!json.includes('PRIVATE_HEADER'));assert.ok(!json.includes('PRIVATE_CELL'));assert.equal(a.duplicateRows,1);
+});
+
+test('acceptance criteria use explicit thresholds and do not mutate an audit',()=>{
+ const report=auditCSV('a,b\n1,2\n1,2\n3,\n4');
+ const original=JSON.stringify(report);
+ const strict=evaluateQuality(report,{minCompleteness:95,maxDuplicates:0,maxMalformed:0});
+ assert.equal(strict.status,'fail');
+ assert.deepEqual(strict.checks.map(c=>c.status),['fail','fail','fail','pass']);
+ const relaxed=evaluateQuality(report,{minCompleteness:80,maxDuplicates:1,maxMalformed:1});
+ assert.equal(relaxed.status,'pass');assert.equal(JSON.stringify(report),original);
+});
+test('empty data cannot pass, and header defects are always flagged',()=>{
+ const policy={minCompleteness:0,maxDuplicates:0,maxMalformed:0};
+ assert.equal(evaluateQuality(auditCSV('a,b'),policy).status,'unknown');
+ const result=evaluateQuality(auditCSV('a,A\n1,2'),policy);
+ assert.equal(result.status,'fail');assert.equal(result.checks.find(c=>c.id==='headers').actual,2);
+});
+test('reject invalid thresholds rather than silently using defaults',()=>{
+ const report=auditCSV('a\n1');
+ for(const policy of [{minCompleteness:NaN,maxDuplicates:0,maxMalformed:0},{minCompleteness:101,maxDuplicates:0,maxMalformed:0},{minCompleteness:90,maxDuplicates:-1,maxMalformed:0},{minCompleteness:90,maxDuplicates:0,maxMalformed:0.5},{}])assert.throws(()=>evaluateQuality(report,policy));
 });
