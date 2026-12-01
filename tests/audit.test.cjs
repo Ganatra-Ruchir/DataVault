@@ -1,0 +1,30 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const {parseCSV,auditCSV,MAX_CHARS}=require('../audit.js');
+test('quoted commas, escaped quotes, BOM, CRLF, multiline fields and trailing empty field',()=>{
+ assert.deepEqual(parseCSV('\uFEFFa,b,c\r\n"x,y","he said ""hi""",\r\n"two\nlines",0,end\r\n'),[['a','b','c'],['x,y','he said "hi"',''],['two\nlines','0','end']]);
+});
+test('synthetic sample has correct completeness, duplicates and malformed rows',()=>{
+ const a=auditCSV('ID,Category,Amount,Status\nA01,Office,100,Done\nA02,Travel,,Pending\nA01,Office,100,Done\nA03,Training,50\nA04,,0,Done');
+ assert.equal(a.rows,5);assert.equal(a.validRows,4);assert.equal(a.malformedRows,1);assert.equal(a.duplicateRows,1);assert.equal(a.missingCells,2);assert.equal(a.expectedCells,16);assert.equal(a.completeness,.875);
+ assert.deepEqual(a.columnSummary.map(c=>c.missing),[0,1,1,0]);
+});
+test('duplicate headers are trimmed and case-insensitive, zero is filled',()=>{
+ const a=auditCSV(' A,a, ,B\n0,  ,0,0');
+ assert.equal(a.blankHeaders,1);assert.equal(a.duplicateHeaderColumns,2);assert.equal(a.completeness,.75);
+});
+test('header-only and malformed-only files have unknown completeness',()=>{
+ assert.equal(auditCSV('a,b').completeness,null);
+ assert.equal(auditCSV('a,b\n1').completeness,null);
+});
+test('reject broken quotes, empty input and size limits',()=>{
+ for(const s of ['','a,b\n"broken','a,b\nx"y,z','a,b\n"x"z,y'])assert.throws(()=>parseCSV(s));
+ assert.throws(()=>parseCSV('a'.repeat(MAX_CHARS+1)));
+ assert.throws(()=>parseCSV(Array(101).fill('x').join(',')));
+ assert.throws(()=>parseCSV('a\n'+'x\n'.repeat(20001)));
+});
+test('aggregate reports contain no original labels or cell values',()=>{
+ const a=auditCSV('PRIVATE_HEADER,other\nPRIVATE_CELL,zero\nPRIVATE_CELL,zero');
+ const json=JSON.stringify(a);
+ assert.ok(!json.includes('PRIVATE_HEADER'));assert.ok(!json.includes('PRIVATE_CELL'));assert.equal(a.duplicateRows,1);
+});
