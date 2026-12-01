@@ -1,2 +1,36 @@
-# DataVault
-Privacy-First Data Intelligence Platform | Behavioral Analytics | DLP &amp; Insider Threat Detection | CVE Intelligence | GDPR/CCPA Compliance | Built with Vue.js, FastAPI, PostgreSQL, Elasticsearch
+# DataVault — Local data quality auditor
+
+A privacy-first, dependency-free CSV quality workspace. The initial implementation deliberately focuses on measurable data-quality checks instead of claiming an unbuilt enterprise security platform.
+
+## Run
+```sh
+python -m http.server 8000
+```
+Open http://localhost:8000 in a modern browser. Choose a comma-separated CSV with a header, or use the included synthetic sample.
+
+## Features
+- Exact duplicate-record counts, excluding malformed-width records.
+- Missing-cell and column-completeness summaries; whitespace-only cells count as missing, zero does not.
+- Malformed-width rows, blank headers and case-insensitive duplicate headers.
+- Quoted commas, escaped quotes, multiline fields, BOM and CRLF support.
+- Summary-only JSON export; original filenames, headers and cell values are not included.
+- Local processing; no server API, persistence, analytics, external script dependencies or account.
+- Lavender and ink visual identity, responsive metric cards, keyboard-accessible controls and reduced-motion support.
+
+## Definitions and limitations
+The first nonblank record is the header. Unquoted completely empty lines are ignored. Rows of inconsistent width are counted separately and excluded from duplicate and completeness metrics. Duplicate rows are exact repeated records after their first appearance. Missing cells are empty or whitespace-only. Completeness is the proportion of nonmissing cells among correctly sized data rows; no valid rows produces N/A. Header flags count affected columns, not duplicate groups.
+
+The parser rejects malformed quoting rather than guessing. Maximum 2 MB file / 2 million characters, 20,000 records, 100 columns. CSV only, comma delimiter, no Excel formulas or type inference. Quality flags do not establish the truth of data or certify regulatory compliance. Browser-local processing is not encryption or a security certification; exported aggregate statistics may still be sensitive. Use synthetic or authorized files.
+
+## Verify
+```sh
+node --check ui.js
+node --test tests/*.test.cjs
+```
+The automated suite covers CSV quoting, missing values, row width, duplicate headers, exact metrics, limits and aggregate-only reporting. Browser/mobile QA is a separate release requirement.
+
+## Design rules
+Canvas #F0EEF7; paper #FCFBFF; dark ink #27243C; primary and focus #5942B3; control border #8674B4; decorative border #D8D1E8; soft selection #E8E1FF. Use purple for interactive emphasis, not every metric; use semantic warning text for errors and reserve the atmospheric dark gradient for the hero. Finite animation only. Keep data tables directly labeled and preserve reduced-motion behavior.
+
+## Roadmap
+Add independently tested configurable validation rules, schema comparison, larger-file processing and accessible export formats. The original concept (enterprise DLP, behavioral analytics and compliance) is not implemented and is outside this local MVP.
