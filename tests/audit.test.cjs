@@ -1,6 +1,6 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
-const {parseCSV,auditCSV,inspectCSV,evaluateQuality,MAX_CHARS}=require('../audit.js');
+const {parseCSV,auditCSV,inspectCSV,evaluateQuality,buildReviewDocument,MAX_CHARS}=require('../audit.js');
 test('quoted commas, escaped quotes, BOM, CRLF, multiline fields and trailing empty field',()=>{
  assert.deepEqual(parseCSV('\uFEFFa,b,c\r\n"x,y","he said ""hi""",\r\n"two\nlines",0,end\r\n'),[['a','b','c'],['x,y','he said "hi"',''],['two\nlines','0','end']]);
 });
@@ -63,4 +63,16 @@ test('correction guide preserves every issue beyond the first UI page',()=>{
  const {report,issues}=inspectCSV('a,b\n'+Array.from({length:60},(_,i)=>String(i)+',').join('\n'));
  assert.equal(issues.length,60);assert.equal(issues[59].record,60);
  assert.equal(report.missingCells,60);assert.equal(report.duplicateRows,0);
+});
+
+test('printable review captures selected criteria but no private source or record details',()=>{
+ const {report}=inspectCSV('PRIVATE_HEADER,b\nPRIVATE_CELL,\nPRIVATE_CELL,');
+ const strict=buildReviewDocument(report,{minCompleteness:95,maxDuplicates:0,maxMalformed:0});
+ const relaxed=buildReviewDocument(report,{minCompleteness:50,maxDuplicates:1,maxMalformed:0});
+ assert.match(strict,/Needs correction/);assert.match(strict,/Minimum 95%/);
+ assert.match(relaxed,/Meets selected criteria/);assert.match(relaxed,/Minimum 50%/);
+ assert.match(strict,/Content-Security-Policy/);assert.match(strict,/@media print/);
+ for(const doc of [strict,relaxed]){assert.ok(!doc.includes('PRIVATE_HEADER'));assert.ok(!doc.includes('PRIVATE_CELL'));assert.ok(!doc.includes('Matches data record'));assert.ok(!doc.includes('<script'));}
+ assert.throws(()=>buildReviewDocument(report,{minCompleteness:101,maxDuplicates:0,maxMalformed:0}));
+ assert.match(buildReviewDocument(auditCSV('a,b'),{minCompleteness:0,maxDuplicates:0,maxMalformed:0}),/Insufficient data/);
 });
