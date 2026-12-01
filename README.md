@@ -14,6 +14,7 @@ Open http://localhost:8000 in a modern browser. Choose a comma-separated CSV wit
 - Filter columns by missing values, header problems or any issue; sort by missing count or coverage without changing the overall audit or full JSON export.
 - Configurable dataset acceptance criteria: minimum cell completeness, maximum duplicate rows and maximum malformed rows. Header problems always fail their own check. Results are explicit pass, fail or insufficient evidence; thresholds are editable suggestions, not standards. The exported audit remains aggregate-only and independent of acceptance settings.
 - Malformed-width rows, blank headers and case-insensitive duplicate headers.
+- Local correction guide: identify missing-cell column positions, repeated records and malformed-width records. Filter by issue type; browse 25 issues per page. Positions are 1-based logical data records after the header, not physical lines. The aggregate JSON export excludes original values and record positions.
 - Quoted commas, escaped quotes, multiline fields, BOM and CRLF support.
 - Summary-only JSON export; original filenames, headers and cell values are not included.
 - Local processing; no server API, persistence, analytics, external script dependencies or account.
@@ -29,7 +30,7 @@ The parser rejects malformed quoting rather than guessing. Maximum 2 MB file / 2
 node --check ui.js
 node --test tests/*.test.cjs
 ```
-The unit suite covers CSV quoting, missing values, row width, duplicate headers, exact metrics, limits and aggregate-only reporting. Browser checks in CI use a loopback-only test server and synthetic CSV files. They exercise file selection, invalid input, clear/reset, export, filters and sorting, configurable acceptance criteria, keyboard controls, responsive widths from 320 to 1440px, reduced motion and outbound-network isolation. Run the browser suite locally with Node 22: `npm install --no-save --ignore-scripts playwright@1.64.0`, `npx playwright install chromium`, then `node tests/browser.cjs`. Visual review and hosted smoke testing are separate release requirements.
+The unit suite covers CSV quoting, missing values, row width, duplicate headers, exact metrics, limits and aggregate-only reporting. Browser checks in CI use a loopback-only test server and synthetic CSV files. They exercise file selection, invalid input, clear/reset, export, filters and sorting, configurable acceptance criteria, correction filters and pagination, keyboard controls, responsive widths from 320 to 1440px, reduced motion and outbound-network isolation. Run the browser suite locally with Node 22: `npm install --no-save --ignore-scripts playwright@1.64.0`, `npx playwright install chromium`, then `node tests/browser.cjs`. Visual review and hosted smoke testing are separate release requirements.
 
 ## Design rules
 Canvas #F0EEF7; paper #FCFBFF; dark ink #27243C; primary and focus #5942B3; control border #8674B4; decorative border #D8D1E8; soft selection #E8E1FF. Use purple for interactive emphasis, not every metric; use semantic warning text for errors and reserve the atmospheric dark gradient for the hero. Finite animation only. Keep data tables directly labeled and preserve reduced-motion behavior.
