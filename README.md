@@ -1,2 +1,40 @@
-# DataVault
-Privacy-First Data Intelligence Platform | Behavioral Analytics | DLP &amp; Insider Threat Detection | CVE Intelligence | GDPR/CCPA Compliance | Built with Vue.js, FastAPI, PostgreSQL, Elasticsearch
+# DataVault — Local data quality auditor
+
+A privacy-first, dependency-free CSV quality workspace. The initial implementation deliberately focuses on measurable data-quality checks instead of claiming an unbuilt enterprise security platform.
+
+## Run
+```sh
+python -m http.server 8000
+```
+Open http://localhost:8000 in a modern browser. Choose a comma-separated CSV with a header, or use the included synthetic sample.
+
+## Features
+- Exact duplicate-record counts, excluding malformed-width records.
+- Missing-cell and column-completeness summaries; whitespace-only cells count as missing, zero does not.
+- Filter columns by missing values, header problems or any issue; sort by missing count or coverage without changing the overall audit or full JSON export.
+- Configurable dataset acceptance criteria: minimum cell completeness, maximum duplicate rows and maximum malformed rows. Header problems always fail their own check. Results are explicit pass, fail or insufficient evidence; thresholds are editable suggestions, not standards. The exported audit remains aggregate-only and independent of acceptance settings.
+- Malformed-width rows, blank headers and case-insensitive duplicate headers.
+- Local correction guide: identify missing-cell column positions, repeated records and malformed-width records. Filter by issue type; browse 25 issues per page. Positions are 1-based logical data records after the header, not physical lines. The aggregate JSON export excludes original values and record positions.
+- Quoted commas, escaped quotes, multiline fields, BOM and CRLF support.
+- Summary-only JSON export; original filenames, headers and cell values are not included.
+- Download a standalone, print-friendly HTML review of the current acceptance criteria, decision, totals and column completeness. It contains no raw records or record positions; open locally and use the browser Print command for PDF. Invalid criteria disable the review export, and unknown data is clearly identified.
+- Local processing; no server API, persistence, analytics, external script dependencies or account.
+- Lavender and ink visual identity, responsive metric cards, keyboard-accessible controls and reduced-motion support.
+
+## Definitions and limitations
+The first nonblank record is the header. Unquoted completely empty lines are ignored. Rows of inconsistent width are counted separately and excluded from duplicate and completeness metrics. Duplicate rows are exact repeated records after their first appearance. Missing cells are empty or whitespace-only. Completeness is the proportion of nonmissing cells among correctly sized data rows; no valid rows produces N/A. Header flags count affected columns, not duplicate groups.
+
+The parser rejects malformed quoting rather than guessing. Maximum 2 MB file / 2 million characters, 20,000 records, 100 columns. CSV only, comma delimiter, no Excel formulas or type inference. Quality flags do not establish the truth of data or certify regulatory compliance. Browser-local processing is not encryption or a security certification; exported aggregate statistics may still be sensitive. Use synthetic or authorized files.
+
+## Verify
+```sh
+node --check ui.js
+node --test tests/*.test.cjs
+```
+The unit suite covers CSV quoting, missing values, row width, duplicate headers, exact metrics, limits and aggregate-only reporting. Browser checks in CI use a loopback-only test server and synthetic CSV files. They exercise file selection, invalid input, clear/reset, export, filters and sorting, configurable acceptance criteria, correction filters and pagination, printable review download, keyboard controls, responsive widths from 320 to 1440px, reduced motion and outbound-network isolation. Run the browser suite locally with Node 22: `npm install --no-save --ignore-scripts playwright@1.64.0`, `npx playwright install chromium`, then `node tests/browser.cjs`. Visual review and hosted smoke testing are separate release requirements.
+
+## Design rules
+Canvas #F0EEF7; paper #FCFBFF; dark ink #27243C; primary and focus #5942B3; control border #8674B4; decorative border #D8D1E8; soft selection #E8E1FF. Use purple for interactive emphasis, not every metric; use semantic warning text for errors and reserve the atmospheric dark gradient for the hero. Finite animation only. Keep data tables directly labeled and preserve reduced-motion behavior.
+
+## Roadmap
+Future optional work: schema comparison, column-specific validation rules and larger-file processing. The original concept (enterprise DLP, behavioral analytics and compliance) is not implemented and is outside this local MVP.
