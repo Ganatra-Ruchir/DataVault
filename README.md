@@ -17,6 +17,7 @@ Open http://localhost:8000 in a modern browser. Choose a comma-separated CSV wit
 - Local correction guide: identify missing-cell column positions, repeated records and malformed-width records. Filter by issue type; browse 25 issues per page. Positions are 1-based logical data records after the header, not physical lines. The aggregate JSON export excludes original values and record positions.
 - Quoted commas, escaped quotes, multiline fields, BOM and CRLF support.
 - Summary-only JSON export; original filenames, headers and cell values are not included.
+- Download a standalone, print-friendly HTML review of the current acceptance criteria, decision, totals and column completeness. It contains no raw records or record positions; open locally and use the browser Print command for PDF. Invalid criteria disable the review export, and unknown data is clearly identified.
 - Local processing; no server API, persistence, analytics, external script dependencies or account.
 - Lavender and ink visual identity, responsive metric cards, keyboard-accessible controls and reduced-motion support.
 
@@ -30,10 +31,10 @@ The parser rejects malformed quoting rather than guessing. Maximum 2 MB file / 2
 node --check ui.js
 node --test tests/*.test.cjs
 ```
-The unit suite covers CSV quoting, missing values, row width, duplicate headers, exact metrics, limits and aggregate-only reporting. Browser checks in CI use a loopback-only test server and synthetic CSV files. They exercise file selection, invalid input, clear/reset, export, filters and sorting, configurable acceptance criteria, correction filters and pagination, keyboard controls, responsive widths from 320 to 1440px, reduced motion and outbound-network isolation. Run the browser suite locally with Node 22: `npm install --no-save --ignore-scripts playwright@1.64.0`, `npx playwright install chromium`, then `node tests/browser.cjs`. Visual review and hosted smoke testing are separate release requirements.
+The unit suite covers CSV quoting, missing values, row width, duplicate headers, exact metrics, limits and aggregate-only reporting. Browser checks in CI use a loopback-only test server and synthetic CSV files. They exercise file selection, invalid input, clear/reset, export, filters and sorting, configurable acceptance criteria, correction filters and pagination, printable review download, keyboard controls, responsive widths from 320 to 1440px, reduced motion and outbound-network isolation. Run the browser suite locally with Node 22: `npm install --no-save --ignore-scripts playwright@1.64.0`, `npx playwright install chromium`, then `node tests/browser.cjs`. Visual review and hosted smoke testing are separate release requirements.
 
 ## Design rules
 Canvas #F0EEF7; paper #FCFBFF; dark ink #27243C; primary and focus #5942B3; control border #8674B4; decorative border #D8D1E8; soft selection #E8E1FF. Use purple for interactive emphasis, not every metric; use semantic warning text for errors and reserve the atmospheric dark gradient for the hero. Finite animation only. Keep data tables directly labeled and preserve reduced-motion behavior.
 
 ## Roadmap
-Add schema comparison, column-specific validation rules, larger-file processing and accessible export formats. The original concept (enterprise DLP, behavioral analytics and compliance) is not implemented and is outside this local MVP.
+Future optional work: schema comparison, column-specific validation rules and larger-file processing. The original concept (enterprise DLP, behavioral analytics and compliance) is not implemented and is outside this local MVP.
