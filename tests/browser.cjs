@@ -37,6 +37,9 @@ const server=http.createServer((req,res)=>{
   assert.ok(layout.scroll<=width+1,'Overflow '+JSON.stringify(layout));
  }
  await page.locator('#clear').click();assert.ok(await page.locator('#results').isHidden());assert.ok(await page.locator('#export').isDisabled());
+ for(const id of ['rows','complete','duplicates','malformed','width','valid','missing','blank','headerdupes'])assert.equal(await page.locator('#'+id).textContent(),'—','Clear removes stale metric '+id);
+ assert.equal(await page.locator('#columns tr').count(),0);
+ assert.equal(await page.locator('#file').inputValue(),'');
  await page.locator('#file').setInputFiles({name:'private.csv',mimeType:'text/csv',buffer:Buffer.from('PRIVATE_HEADER,b\nPRIVATE_CELL,0\nPRIVATE_CELL,0')});
  await page.locator('#results').waitFor({state:'visible'});
  assert.equal(await page.locator('#duplicates').innerText(),'1');assert.equal(await page.locator('#complete').innerText(),'100.0%');
