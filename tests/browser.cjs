@@ -41,9 +41,19 @@ const server=http.createServer((req,res)=>{
  await page.locator('#max-duplicates').fill('1');
  await page.locator('#max-malformed').fill('1');
  assert.equal(await page.locator('#quality-status').innerText(),'Meets criteria');
+ assert.ok(await page.locator('body').evaluate(e=>e.classList.contains('has-results')));
+ assert.equal(await page.locator('#pattern').isHidden(),true);
+ assert.equal(await page.locator('#review-download').isEnabled(),true);
+ const reviewPromise=page.waitForEvent('download');await page.locator('#review-download').click();
+ const review=await reviewPromise;assert.equal(review.suggestedFilename(),'datavault-quality-review.html');
+ const document=fs.readFileSync(await review.path(),'utf8');
+ assert.match(document,/Meets selected criteria/);assert.match(document,/Minimum 80%/);
+ assert.match(document,/87.5%/);assert.ok(!document.includes('A01'));assert.ok(!document.includes('Office'));assert.ok(!document.includes('Matches data record'));
+
  assert.equal(await page.locator('.quality-check[data-status=pass]').count(),4);
  await page.locator('#min-completeness').fill('');
  assert.equal(await page.locator('#quality-status').innerText(),'Invalid criteria');
+ assert.ok(await page.locator('#review-download').isDisabled());
  assert.equal(await page.locator('.quality-check').count(),0);
  await page.locator('#min-completeness').fill('95');
  await page.locator('#max-duplicates').fill('0');
@@ -75,6 +85,8 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('#columns tr').count(),0);
  assert.equal(await page.locator('#file').inputValue(),'');
  assert.equal(await page.locator('#issue-rows tr').count(),0);
+ assert.ok(await page.locator('#review-download').isDisabled());
+ assert.ok(await page.locator('body').evaluate(e=>!e.classList.contains('has-results')));
  await page.locator('#file').setInputFiles({name:'many.csv',mimeType:'text/csv',buffer:Buffer.from('a,b\n'+Array.from({length:60},(_,i)=>i+',').join('\n'))});
  await page.locator('#results').waitFor({state:'visible'});
  assert.equal(await page.locator('#issue-rows tr').count(),25);
