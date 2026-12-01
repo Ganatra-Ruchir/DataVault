@@ -21,20 +21,28 @@ function parseCSV(input){
  if(!rows.length)throw new Error('CSV is empty. Include a header row.');
  return rows;
 }
-function auditCSV(text){
+// Record positions are 1-based logical data records, not physical file lines.
+// Diagnostics never contain original cell values, names or filenames.
+function inspectCSV(text){
  const [headers,...rows]=parseCSV(text);const width=headers.length;
  const normalized=headers.map(h=>h.trim().toLowerCase());const counts=new Map();
  for(const h of normalized)counts.set(h,(counts.get(h)||0)+1);
  const columns=headers.map((h,i)=>({column:i+1,blankHeader:!h.trim(),duplicateHeader:!!normalized[i]&&counts.get(normalized[i])>1,missing:0,filled:0}));
- let valid=0,ragged=0,duplicates=0;const seen=new Set();
- for(const row of rows){
-  if(row.length!==width){ragged++;continue;}
-  valid++;const key=JSON.stringify(row);if(seen.has(key))duplicates++;else seen.add(key);
-  row.forEach((v,i)=>{if(v.trim()==='')columns[i].missing++;else columns[i].filled++;});
+ let valid=0,ragged=0,duplicates=0;const seen=new Map();const issues=[];
+ for(const [index,row] of rows.entries()){
+  const record=index+1;
+  if(row.length!==width){ragged++;issues.push({record,type:'malformed',actualColumns:row.length,expectedColumns:width});continue;}
+  valid++;const key=JSON.stringify(row);
+  if(seen.has(key)){duplicates++;issues.push({record,type:'duplicate',firstRecord:seen.get(key)});}else seen.set(key,record);
+  const missingColumns=[];
+  row.forEach((v,i)=>{if(v.trim()===''){columns[i].missing++;missingColumns.push(i+1);}else columns[i].filled++;});
+  if(missingColumns.length)issues.push({record,type:'missing',columns:missingColumns});
  }
  const total=valid*width,missing=columns.reduce((s,c)=>s+c.missing,0);
- return {version:1,rows:rows.length,columns:width,validRows:valid,malformedRows:ragged,duplicateRows:duplicates,missingCells:missing,expectedCells:total,completeness:total?(total-missing)/total:null,blankHeaders:columns.filter(c=>c.blankHeader).length,duplicateHeaderColumns:columns.filter(c=>c.duplicateHeader).length,columnSummary:columns};
+ const report={version:1,rows:rows.length,columns:width,validRows:valid,malformedRows:ragged,duplicateRows:duplicates,missingCells:missing,expectedCells:total,completeness:total?(total-missing)/total:null,blankHeaders:columns.filter(c=>c.blankHeader).length,duplicateHeaderColumns:columns.filter(c=>c.duplicateHeader).length,columnSummary:columns};
+ return {report,issues};
 }
+function auditCSV(text){return inspectCSV(text).report;}
 // Explicit, user-configurable acceptance criteria, not a claim of data accuracy.
 function evaluateQuality(report,policy){
  if(!report||report.version!==1||!Number.isInteger(report.rows)||!Number.isInteger(report.validRows))throw new TypeError('An audit report is required.');
@@ -51,5 +59,5 @@ function evaluateQuality(report,policy){
  ];
  return {policy:{minCompleteness,maxDuplicates,maxMalformed},status:checks.some(c=>c.status==='fail')?'fail':checks.some(c=>c.status==='unknown')?'unknown':'pass',checks};
 }
-return {parseCSV,auditCSV,evaluateQuality,MAX_CHARS};
+return {parseCSV,auditCSV,inspectCSV,evaluateQuality,MAX_CHARS};
 });
