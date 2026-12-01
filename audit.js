@@ -59,5 +59,20 @@ function evaluateQuality(report,policy){
  ];
  return {policy:{minCompleteness,maxDuplicates,maxMalformed},status:checks.some(c=>c.status==='fail')?'fail':checks.some(c=>c.status==='unknown')?'unknown':'pass',checks};
 }
-return {parseCSV,auditCSV,inspectCSV,evaluateQuality,MAX_CHARS};
+
+function buildReviewDocument(report,policy){
+ const review=evaluateQuality(report,policy);
+ const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+ const labels={completeness:'Cell completeness',duplicates:'Duplicate records',malformed:'Malformed records',headers:'Header issues'};
+ const states={pass:'Pass',fail:'Fail',unknown:'Insufficient data'};
+ const overall={pass:'Meets selected criteria',fail:'Needs correction',unknown:'Insufficient data'};
+ const percent=value=>value===null?'N/A':(value*100).toFixed(1)+'%';
+ const row=values=>'<tr>'+values.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>';
+ const table=(headers,rows)=>'<table><thead><tr>'+headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table>';
+ const metrics=[['Data records',report.rows],['Valid-width records',report.validRows],['Columns',report.columns],['Complete cells',percent(report.completeness)],['Missing cells',report.missingCells],['Duplicate records',report.duplicateRows],['Malformed records',report.malformedRows],['Blank headers',report.blankHeaders],['Duplicate-header columns',report.duplicateHeaderColumns]];
+ const checks=review.checks.map(c=>row([labels[c.id],c.actual===null?'N/A':c.id==='completeness'?c.actual.toFixed(1)+'%':c.actual,(c.id==='completeness'?'Minimum ':'Maximum ')+c.required+(c.id==='completeness'?'%':''),states[c.status]]));
+ const columns=report.columnSummary.map(c=>row([c.column,c.blankHeader?'Blank':c.duplicateHeader?'Duplicate':'OK',c.filled,c.missing,percent(report.validRows?c.filled/report.validRows:null)]));
+ return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src &apos;none&apos;; style-src &apos;unsafe-inline&apos;; base-uri &apos;none&apos;; form-action &apos;none&apos;"><title>DataVault quality review</title><style>body{font:15px/1.5 system-ui,sans-serif;color:#27243c;background:#fff;max-width:850px;margin:24px auto;padding:0 18px}h1{font-size:30px;margin:8px 0}h2{font-size:19px;margin:24px 0 8px}p{margin:6px 0 12px}.muted{color:#625b79;font-size:12px}.decision{border-left:4px solid #5942b3;padding:12px;background:#f0eef7;font-weight:700}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid #d8d1e8;overflow-wrap:anywhere}th{background:#f0eef7}tr{break-inside:avoid}@media print{body{margin:0;padding:0;max-width:none}thead{display:table-header-group}h2{break-after:avoid}}@media(max-width:480px){body{padding:0 10px}th,td{padding:6px 3px;font-size:11px}}</style></head><body><p class="muted">DATAVAULT / LOCAL DATA QUALITY</p><h1>Dataset quality review</h1><p class="decision">'+esc(overall[review.status])+'</p><p class="muted">Generated locally from an audit and the selected criteria. This report contains aggregate statistics only, not a certification of accuracy, security or compliance. Use your browser’s Print command to save a PDF if desired.</p><h2>Audit summary</h2>'+table(['Metric','Result'],metrics.map(row))+'<h2>Acceptance criteria</h2>'+table(['Check','Actual','Requirement','Result'],checks)+'<h2>Column completeness</h2>'+table(['Column','Header','Filled','Missing','Coverage'],columns)+'<p class="muted">Malformed-width records are excluded from completeness and duplicate metrics. Missing values include whitespace-only cells. Column numbers are positional; no original labels, filenames, cell values or record positions are included. Aggregate counts can still be sensitive: share only with authorized recipients.</p></body></html>';
+}
+return {parseCSV,auditCSV,inspectCSV,evaluateQuality,buildReviewDocument,MAX_CHARS};
 });
