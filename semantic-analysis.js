@@ -11,7 +11,22 @@ function mean(i,label){if(i<0)return;let a=rows.filter(r=>numeric(r[i])).map(r=>
 function total(i,label){if(i<0)return;let a=rows.filter(r=>numeric(r[i])).map(r=>Number(r[i]));if(a.length)add(label,a.reduce((s,v)=>s+v,0),'Sum of '+a.length+' numeric values in '+headers[i]+'; verify units and record grain');}
 function breakdown(i,label){if(i<0)return;const m=new Map();for(let r of rows){if(!present(r[i]))continue;let s=String(r[i]).trim();m.set(s,(m.get(s)||0)+1);}charts.push({label,values:[...m].sort((a,b)=>b[1]-a[1]).slice(0,10)});}
 const id=pattern=>find(pattern);
-if(domain==='disability'){
+if(domain==='training'){
+const trainee=find(/^(?:trainee|student|learner|participant|candidate) (?:id|code|number|no)$/);
+const name=find(/^(?:name of (?:the )?(?:trainee|student|learner|participant)|(?:trainee|student|learner|participant) name)$/);
+const course=find(/^(?:full name of )?course(?: enrolled| name)?$|^training course$|^training program$/);
+const batch=find(/^(?:batch|batch name|batch number|training batch)$/);
+unique(trainee,'Distinct trainee IDs');
+if(trainee<0&&name>=0)add('Named trainee records',rows.filter(r=>present(r[name])).length,'Nonblank names; not verified unique trainees');
+unique(course,'Recorded courses');unique(batch,'Recorded batches');
+breakdown(course,'Course enrollment records');breakdown(batch,'Training records by batch');
+const completion=find(/^(?:completion status|training status|course status|result)$/);breakdown(completion,'Recorded training status');
+const enroll=find(/^(?:enrolment|enrollment|joining|start) date$/),finish=find(/^(?:completion|course completion|end) date$/);
+if(enroll>=0&&finish>=0){let valid=rows.filter(r=>/^\d{4}-\d{2}-\d{2}$/.test(String(r[enroll]))&&/^\d{4}-\d{2}-\d{2}$/.test(String(r[finish]))&&Number.isFinite(Date.parse(r[enroll]))&&Date.parse(r[finish])>=Date.parse(r[enroll]));if(valid.length)add('Average recorded course duration (days)',valid.reduce((a,r)=>a+(Date.parse(r[finish])-Date.parse(r[enroll]))/86400000,0)/valid.length,'Difference between recorded end and start dates; dates may be planned, not actual completion');}
+const days=find(/^(?:present days|days present|days attended|attended days|total present|total days present)$/),scheduled=find(/^(?:working days|scheduled days|total working days|total training days|training days)$/);
+if(days>=0&&scheduled>=0){let valid=rows.filter(r=>numeric(r[days])&&numeric(r[scheduled])&&Number(r[scheduled])>0&&Number(r[days])>=0&&Number(r[days])<=Number(r[scheduled]));if(valid.length){let p=valid.reduce((a,r)=>a+Number(r[days]),0),n=valid.reduce((a,r)=>a+Number(r[scheduled]),0);add('Recorded attended days',p,'Sum across valid trainee records');add('Recorded scheduled days',n,'Sum of valid recorded denominators');add('Recorded attendance rate %',100*p/n,'Attended ÷ scheduled days across '+valid.length+' valid records; excludes invalid or missing pairs');}if(valid.length!==rows.length)notes.push((rows.length-valid.length)+' records excluded from rate due to missing or inconsistent day counts.');}
+notes.push('Completion dates alone do not establish course completion. Attendance rates require recorded attendance evidence and a valid denominator.');
+}else if(domain==='disability'){
 const type=find(/^(disability type|type of disability|disability category|disability|nature of disability)$/);
 const cert=find(/^(?:(?:disability|udid) )?(?:certificate|certification)(?: status| yes no| available| availability)?$/);
 const person=find(/^(?:person|beneficiary|respondent|participant|patient) (?:id|code|number|no)$/);
