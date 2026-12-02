@@ -1,5 +1,5 @@
 'use strict';
-if(typeof importScripts==='function')importScripts('semantic-model.js','semantic-analysis.js','adaptive-planner.js','layout-intelligence.js','assessment-planner.js','analyst-composer.js','survey-intelligence.js','numeric-intelligence.js');
+if(typeof importScripts==='function')importScripts('semantic-model.js','semantic-analysis.js','numeric-intelligence.js','adaptive-planner.js','layout-intelligence.js','assessment-planner.js','analyst-composer.js','survey-intelligence.js');
 const semanticPredict=typeof module!=='undefined'?require('./semantic-model.js'): {classify,model:NEXUS_MODEL};
 const semanticCompute=typeof module!=='undefined'?require('./semantic-analysis.js').semanticAnalysis:semanticAnalysis;
 const adaptive=typeof module!=='undefined'?require('./adaptive-planner.js'):NexusAdaptive;
