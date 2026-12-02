@@ -4,7 +4,7 @@ const http=require('node:http');
 const fs=require('node:fs');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
-const assets={'/':'index.html','/audit.js':'audit.js','/ui.js':'ui.js'};
+const assets={'/':'audit.html','/audit.js':'audit.js','/ui.js':'ui.js'};
 const server=http.createServer((req,res)=>{
  const file=assets[req.url];
  if(!file){res.writeHead(404);return res.end();}
