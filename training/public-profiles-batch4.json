@@ -1,0 +1,1416 @@
+[
+  {
+    "domain": "attendance",
+    "family": "schooldays",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/HSAUR/schooldays.csv",
+    "blobSha": "1b7250470ce51353fe80f8a1fc1797b7dffafe08",
+    "headers": [
+      "rownames",
+      "race",
+      "sex",
+      "school",
+      "learner",
+      "absent"
+    ],
+    "rowsProfiled": 154,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.006493506493506494,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "race",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "sex",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "school",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "learner",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "absent",
+        "missing": 0,
+        "distinctRatio": 0.31,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.08441558441558442,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "livelihood",
+    "family": "laborpanel",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/camerondata/laborpanel.csv",
+    "blobSha": "bad0b218a6efb0be79cea62e65dd150fdde2994b",
+    "headers": [
+      "rownames",
+      "lnhr",
+      "lnwg",
+      "kids",
+      "ageh",
+      "agesq",
+      "disab",
+      "id",
+      "year"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lnhr",
+        "missing": 0,
+        "distinctRatio": 0.22,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lnwg",
+        "missing": 0,
+        "distinctRatio": 0.33,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "kids",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.496,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ageh",
+        "missing": 0,
+        "distinctRatio": 0.08,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "agesq",
+        "missing": 0,
+        "distinctRatio": 0.08,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "disab",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "id",
+        "missing": 0,
+        "distinctRatio": 0.1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.02,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "year",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "livelihood",
+    "family": "bankwages",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/AER/BankWages.csv",
+    "blobSha": "12dcba8b80095dedcd472a16e33d9ea21c65fa55",
+    "headers": [
+      "rownames",
+      "job",
+      "education",
+      "gender",
+      "minority"
+    ],
+    "rowsProfiled": 474,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002109704641350211,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "job",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "education",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gender",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "minority",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "livelihood",
+    "family": "CPS1985",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/AER/CPS1985.csv",
+    "blobSha": "98d8628547caa32d3fc46b0cda7663e8c33717af",
+    "headers": [
+      "rownames",
+      "wage",
+      "education",
+      "experience",
+      "age",
+      "ethnicity",
+      "region",
+      "gender",
+      "occupation",
+      "sector",
+      "union",
+      "married"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "wage",
+        "missing": 0,
+        "distinctRatio": 0.45,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "education",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "experience",
+        "missing": 0,
+        "distinctRatio": 0.1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.046,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "age",
+        "missing": 0,
+        "distinctRatio": 0.09,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ethnicity",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "region",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gender",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "occupation",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "sector",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "union",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "married",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "livelihood",
+    "family": "PSID",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/AER/PSID1982.csv",
+    "blobSha": "57bdc8bd90d862b6da2cbb1f32c49874cae32563",
+    "headers": [
+      "rownames",
+      "experience",
+      "weeks",
+      "occupation",
+      "industry",
+      "south",
+      "smsa",
+      "married",
+      "gender",
+      "union",
+      "education",
+      "ethnicity",
+      "wage"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "experience",
+        "missing": 0,
+        "distinctRatio": 0.08,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "weeks",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "occupation",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "industry",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "south",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "smsa",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "married",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gender",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "union",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "education",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ethnicity",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "wage",
+        "missing": 0,
+        "distinctRatio": 0.61,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "livelihood",
+    "family": "Belgium-wages",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/Ecdat/Bwages.csv",
+    "blobSha": "8ae1aff9e0775681a49f9fb6bc1562dd37688e0b",
+    "headers": [
+      "rownames",
+      "wage",
+      "educ",
+      "exper",
+      "sex"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "wage",
+        "missing": 0,
+        "distinctRatio": 0.61,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "educ",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.198,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "exper",
+        "missing": 0,
+        "distinctRatio": 0.09,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.018,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "sex",
+        "missing": 500,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "livelihood",
+    "family": "training-treatment",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/Ecdat/Treatment.csv",
+    "blobSha": "853464d61a9d324c01d554ceb6222ba8bbdc8a76",
+    "headers": [
+      "rownames",
+      "treat",
+      "age",
+      "educ",
+      "ethn",
+      "married",
+      "re74",
+      "re75",
+      "re78",
+      "u74",
+      "u75"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "treat",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "age",
+        "missing": 0,
+        "distinctRatio": 0.08,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "educ",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ethn",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "married",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "re74",
+        "missing": 0,
+        "distinctRatio": 0.38,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.326,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "re75",
+        "missing": 0,
+        "distinctRatio": 0.41,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.296,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "re78",
+        "missing": 0,
+        "distinctRatio": 0.56,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.15,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "u74",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "u75",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "livelihood",
+    "family": "UK-employment",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/plm/EmplUK.csv",
+    "blobSha": "ad0d7189e5a8eee88f11c67666cdae0472aa22e5",
+    "headers": [
+      "rownames",
+      "firm",
+      "year",
+      "sector",
+      "emp",
+      "wage",
+      "capital",
+      "output"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "firm",
+        "missing": 0,
+        "distinctRatio": 0.14,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.014,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "year",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "sector",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.14,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "emp",
+        "missing": 0,
+        "distinctRatio": 0.96,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "wage",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "capital",
+        "missing": 0,
+        "distinctRatio": 0.98,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "output",
+        "missing": 0,
+        "distinctRatio": 0.36,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "livelihood",
+    "family": "midatlantic-wages",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/ISLR/Wage.csv",
+    "blobSha": "ed8eb30c9bb42e35b952d0ca75bf0a9c812acba2",
+    "headers": [
+      "rownames",
+      "year",
+      "age",
+      "maritl",
+      "race",
+      "education",
+      "region",
+      "jobclass",
+      "health",
+      "health_ins",
+      "logwage",
+      "wage"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "year",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "age",
+        "missing": 0,
+        "distinctRatio": 0.11,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "maritl",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "race",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "education",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "region",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "jobclass",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "health",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "health_ins",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "logwage",
+        "missing": 0,
+        "distinctRatio": 0.34,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "wage",
+        "missing": 0,
+        "distinctRatio": 0.34,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "sales",
+    "family": "avocado-sales",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/causaldata/avocado.csv",
+    "blobSha": "3190520b4d5ddb8754e4a65ac5e51612eb496b6a",
+    "headers": [
+      "rownames",
+      "Date",
+      "AveragePrice",
+      "TotalVolume"
+    ],
+    "rowsProfiled": 169,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.005917159763313609,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Date",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 1,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "AveragePrice",
+        "missing": 0,
+        "distinctRatio": 0.44,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.005917159763313609,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "TotalVolume",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "sales",
+    "family": "Windsor-housing",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/Ecdat/Housing.csv",
+    "blobSha": "8da555c80303c7342e5604ed5fcb8d3a0f96f270",
+    "headers": [
+      "rownames",
+      "price",
+      "lotsize",
+      "bedrooms",
+      "bathrms",
+      "stories",
+      "driveway",
+      "recroom",
+      "fullbase",
+      "gashw",
+      "airco",
+      "garagepl",
+      "prefarea"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "price",
+        "missing": 0,
+        "distinctRatio": 0.4,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lotsize",
+        "missing": 0,
+        "distinctRatio": 0.53,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "bedrooms",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.004,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "bathrms",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.76,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "stories",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.436,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "driveway",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "recroom",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "fullbase",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gashw",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "airco",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "garagepl",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.784,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "prefarea",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "sales",
+    "family": "Grinnell-housing",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/Stat2Data/GrinnellHouses.csv",
+    "blobSha": "1c3e1d95880de46c66c4177726c294d54cfdce28",
+    "headers": [
+      "rownames",
+      "Date",
+      "Address",
+      "Bedrooms",
+      "Baths",
+      "SquareFeet",
+      "LotSize",
+      "YearBuilt",
+      "YearSold",
+      "MonthSold",
+      "DaySold",
+      "CostPerSqFt",
+      "OrigPrice",
+      "ListPrice",
+      "SalePrice",
+      "SPLPPct"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Date",
+        "missing": 0,
+        "distinctRatio": 0.74,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Address",
+        "missing": 0,
+        "distinctRatio": 0.93,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Bedrooms",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.012,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Baths",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.28,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "SquareFeet",
+        "missing": 4,
+        "distinctRatio": 0.7,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "LotSize",
+        "missing": 132,
+        "distinctRatio": 0.64,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "YearBuilt",
+        "missing": 0,
+        "distinctRatio": 0.17,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "YearSold",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "MonthSold",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.042,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "DaySold",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.074,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "CostPerSqFt",
+        "missing": 0,
+        "distinctRatio": 0.94,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.008,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "OrigPrice",
+        "missing": 0,
+        "distinctRatio": 0.54,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ListPrice",
+        "missing": 0,
+        "distinctRatio": 0.53,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "SalePrice",
+        "missing": 0,
+        "distinctRatio": 0.56,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "SPLPPct",
+        "missing": 0,
+        "distinctRatio": 0.76,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "sales",
+    "family": "AU-retail",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/tsibbledata/aus_retail.csv",
+    "blobSha": "d6c73b95b795922387fcec78f19643072d4f8191",
+    "headers": [
+      "rownames",
+      "State",
+      "Industry",
+      "Series ID",
+      "Month",
+      "Turnover"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "State",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Industry",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Series ID",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Month",
+        "missing": 0,
+        "distinctRatio": 0.88,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Turnover",
+        "missing": 0,
+        "distinctRatio": 0.53,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "finance",
+    "family": "CAPM",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/Ecdat/Capm.csv",
+    "blobSha": "b10b8f3ffc0330aef3cee686566f492943dfcceb",
+    "headers": [
+      "rownames",
+      "rfood",
+      "rdur",
+      "rcon",
+      "rmrf",
+      "rf"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "rfood",
+        "missing": 0,
+        "distinctRatio": 0.84,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "rdur",
+        "missing": 0,
+        "distinctRatio": 0.84,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "rcon",
+        "missing": 0,
+        "distinctRatio": 0.86,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "rmrf",
+        "missing": 0,
+        "distinctRatio": 0.84,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "rf",
+        "missing": 0,
+        "distinctRatio": 0.19,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      }
+    ]
+  }
+]
