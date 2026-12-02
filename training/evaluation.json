@@ -1,0 +1,428 @@
+{
+  "trainingExamples": 44,
+  "publicSchemas": 7,
+  "syntheticTraining": 37,
+  "heldOutSynthetic": 12,
+  "correct": 12,
+  "abstained": 0,
+  "unknownRejected": 4,
+  "unknownCount": 4,
+  "cases": [
+    {
+      "expected": "attendance",
+      "schema": "staff_number roster_date attendance_state worked_hours",
+      "domain": "attendance",
+      "score": 0.9661976072407789,
+      "support": 4,
+      "evidence": [
+        "staff",
+        "attendance",
+        "worked",
+        "hours"
+      ],
+      "alternatives": [
+        [
+          "attendance",
+          0.9661976072407789
+        ],
+        [
+          "livelihood",
+          0.008417152737457445
+        ],
+        [
+          "healthcare",
+          0.007273304769071633
+        ]
+      ]
+    },
+    {
+      "expected": "attendance",
+      "schema": "learner_code session attendance_status cohort",
+      "domain": "attendance",
+      "score": 0.6523074018073034,
+      "support": 3,
+      "evidence": [
+        "learner",
+        "session",
+        "attendance"
+      ],
+      "alternatives": [
+        [
+          "attendance",
+          0.6523074018073034
+        ],
+        [
+          "education",
+          0.09556833952264505
+        ],
+        [
+          "livelihood",
+          0.07088677081566955
+        ]
+      ]
+    },
+    {
+      "expected": "sales",
+      "schema": "sales_order sku quantity_sold unit_cost sales_value",
+      "domain": "sales",
+      "score": 0.99479461905558,
+      "support": 6,
+      "evidence": [
+        "sales",
+        "order",
+        "sku",
+        "quantity",
+        "sold",
+        "unit"
+      ],
+      "alternatives": [
+        [
+          "sales",
+          0.99479461905558
+        ],
+        [
+          "livelihood",
+          0.0014521443532768401
+        ],
+        [
+          "healthcare",
+          0.0011664326225595042
+        ]
+      ]
+    },
+    {
+      "expected": "sales",
+      "schema": "receipt_id merchandise units retail_price buyer_id",
+      "domain": "sales",
+      "score": 0.6264440252722651,
+      "support": 2,
+      "evidence": [
+        "units",
+        "price"
+      ],
+      "alternatives": [
+        [
+          "sales",
+          0.6264440252722651
+        ],
+        [
+          "livelihood",
+          0.08762771421061383
+        ],
+        [
+          "healthcare",
+          0.0814563174398882
+        ]
+      ]
+    },
+    {
+      "expected": "education",
+      "schema": "candidate_number examination marks_obtained maximum_marks subject",
+      "domain": "education",
+      "score": 0.7459745835111615,
+      "support": 3,
+      "evidence": [
+        "marks",
+        "maximum",
+        "subject"
+      ],
+      "alternatives": [
+        [
+          "education",
+          0.7459745835111615
+        ],
+        [
+          "livelihood",
+          0.061479832244536486
+        ],
+        [
+          "healthcare",
+          0.05510076231179207
+        ]
+      ]
+    },
+    {
+      "expected": "education",
+      "schema": "school_name student_count enrollment academic_year",
+      "domain": "education",
+      "score": 0.8292461219207153,
+      "support": 4,
+      "evidence": [
+        "school",
+        "student",
+        "count",
+        "enrollment"
+      ],
+      "alternatives": [
+        [
+          "education",
+          0.8292461219207153
+        ],
+        [
+          "livelihood",
+          0.03897227987563025
+        ],
+        [
+          "attendance",
+          0.037279949585349303
+        ]
+      ]
+    },
+    {
+      "expected": "healthcare",
+      "schema": "patient_code encounter_date diagnosis_name clinical_outcome",
+      "domain": "healthcare",
+      "score": 0.9345653664706154,
+      "support": 4,
+      "evidence": [
+        "patient",
+        "encounter",
+        "diagnosis",
+        "outcome"
+      ],
+      "alternatives": [
+        [
+          "healthcare",
+          0.9345653664706154
+        ],
+        [
+          "livelihood",
+          0.018025688190076924
+        ],
+        [
+          "sales",
+          0.014394396356045504
+        ]
+      ]
+    },
+    {
+      "expected": "healthcare",
+      "schema": "hospital_id admission_day discharge_day procedure_code",
+      "domain": "healthcare",
+      "score": 0.7649835940236129,
+      "support": 5,
+      "evidence": [
+        "hospital",
+        "admission",
+        "day",
+        "discharge",
+        "procedure"
+      ],
+      "alternatives": [
+        [
+          "healthcare",
+          0.7649835940236129
+        ],
+        [
+          "finance",
+          0.08173948955336398
+        ],
+        [
+          "livelihood",
+          0.057388373498122223
+        ]
+      ]
+    },
+    {
+      "expected": "finance",
+      "schema": "account_code posting_date debit_amount credit_amount running_balance",
+      "domain": "finance",
+      "score": 0.9413591175324583,
+      "support": 5,
+      "evidence": [
+        "account",
+        "debit",
+        "amount",
+        "credit",
+        "balance"
+      ],
+      "alternatives": [
+        [
+          "finance",
+          0.9413591175324583
+        ],
+        [
+          "sales",
+          0.020788018267713763
+        ],
+        [
+          "livelihood",
+          0.013769117016350045
+        ]
+      ]
+    },
+    {
+      "expected": "finance",
+      "schema": "loan_number loan_amount repayment_date interest_rate",
+      "domain": "finance",
+      "score": 0.6290020609378939,
+      "support": 4,
+      "evidence": [
+        "loan",
+        "amount",
+        "interest",
+        "rate"
+      ],
+      "alternatives": [
+        [
+          "finance",
+          0.6290020609378939
+        ],
+        [
+          "healthcare",
+          0.11885158790159511
+        ],
+        [
+          "sales",
+          0.10983481253505632
+        ]
+      ]
+    },
+    {
+      "expected": "livelihood",
+      "schema": "beneficiary_number training_center batch_number earned_income",
+      "domain": "livelihood",
+      "score": 0.938578945770303,
+      "support": 4,
+      "evidence": [
+        "beneficiary",
+        "training",
+        "batch",
+        "income"
+      ],
+      "alternatives": [
+        [
+          "livelihood",
+          0.938578945770303
+        ],
+        [
+          "attendance",
+          0.01870462794958001
+        ],
+        [
+          "finance",
+          0.014903627184155178
+        ]
+      ]
+    },
+    {
+      "expected": "livelihood",
+      "schema": "trainee_code placement_status skill_course monthly_salary",
+      "domain": "livelihood",
+      "score": 0.8838067196358899,
+      "support": 6,
+      "evidence": [
+        "trainee",
+        "placement",
+        "skill",
+        "course",
+        "monthly",
+        "salary"
+      ],
+      "alternatives": [
+        [
+          "livelihood",
+          0.8838067196358899
+        ],
+        [
+          "education",
+          0.03765011257538778
+        ],
+        [
+          "healthcare",
+          0.0221848853106082
+        ]
+      ]
+    }
+  ],
+  "unknown": [
+    {
+      "schema": "foo bar baz",
+      "domain": "general",
+      "score": 0.16666666666666666,
+      "support": 0,
+      "evidence": [],
+      "alternatives": [
+        [
+          "attendance",
+          0.16666666666666666
+        ],
+        [
+          "sales",
+          0.16666666666666666
+        ],
+        [
+          "education",
+          0.16666666666666666
+        ]
+      ]
+    },
+    {
+      "schema": "latitude longitude altitude",
+      "domain": "general",
+      "score": 0.16666666666666666,
+      "support": 0,
+      "evidence": [],
+      "alternatives": [
+        [
+          "attendance",
+          0.16666666666666666
+        ],
+        [
+          "sales",
+          0.16666666666666666
+        ],
+        [
+          "education",
+          0.16666666666666666
+        ]
+      ]
+    },
+    {
+      "schema": "temperature humidity pressure station",
+      "domain": "general",
+      "score": 0.2959134042130342,
+      "support": 1,
+      "evidence": [
+        "pressure"
+      ],
+      "alternatives": [
+        [
+          "healthcare",
+          0.2959134042130342
+        ],
+        [
+          "livelihood",
+          0.1534592240856851
+        ],
+        [
+          "sales",
+          0.14506692276849928
+        ]
+      ]
+    },
+    {
+      "schema": "image_width image_height pixel_count",
+      "domain": "general",
+      "score": 0.2727652192562848,
+      "support": 1,
+      "evidence": [
+        "count"
+      ],
+      "alternatives": [
+        [
+          "education",
+          0.2727652192562848
+        ],
+        [
+          "livelihood",
+          0.15554380271639381
+        ],
+        [
+          "healthcare",
+          0.1499665348899097
+        ]
+      ]
+    }
+  ]
+}
