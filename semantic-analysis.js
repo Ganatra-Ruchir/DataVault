@@ -11,7 +11,16 @@ function mean(i,label){if(i<0)return;let a=rows.filter(r=>numeric(r[i])).map(r=>
 function total(i,label){if(i<0)return;let a=rows.filter(r=>numeric(r[i])).map(r=>Number(r[i]));if(a.length)add(label,a.reduce((s,v)=>s+v,0),'Sum of '+a.length+' numeric values in '+headers[i]+'; verify units and record grain');}
 function breakdown(i,label){if(i<0)return;const m=new Map();for(let r of rows){if(!present(r[i]))continue;let s=String(r[i]).trim();m.set(s,(m.get(s)||0)+1);}charts.push({label,values:[...m].sort((a,b)=>b[1]-a[1]).slice(0,10)});}
 const id=pattern=>find(pattern);
-if(domain==='attendance'){
+if(domain==='disability'){
+const type=find(/^(disability type|type of disability|disability category|disability|nature of disability)$/);
+const cert=find(/^(?:(?:disability|udid) )?(?:certificate|certification)(?: status| yes no| available| availability)?$/);
+const person=find(/^(?:person|beneficiary|respondent|participant|patient) (?:id|code|number|no)$/);
+unique(person,'Distinct respondent IDs');
+if(type>=0){let counts=new Map(),missing=0;for(const r of rows){if(!present(r[type])){missing++;continue;}let k=String(r[type]).trim().replace(/\s+/g,' ');counts.set(k,(counts.get(k)||0)+1);}add('Disability type recorded',rows.length-missing,'Nonblank disability descriptions; counts records, not distinct individuals');add('Recorded type categories',counts.size,'Distinct recorded descriptions, including combinations; not a count of clinical conditions');charts.push({label:'Disability types — as recorded',values:[...counts].sort((a,b)=>b[1]-a[1]).slice(0,12)});if(missing)notes.push(missing+' records have no disability type.');}
+if(cert>=0){let yes=0,no=0,unknown=0;for(let r of rows){let v=String(r[cert]??'').trim().toLowerCase();if(v==='yes')yes++;else if(v==='no')no++;else unknown++;}add('Certificate — Yes',yes,'Records explicitly marked Yes');add('Certificate — No',no,'Records explicitly marked No; not proof that no certificate exists');if(yes+no)add('Certificate Yes rate %',100*yes/(yes+no),'Yes ÷ (Yes + No); excludes unknown or blank statuses');if(unknown)add('Certificate status unknown',unknown,'Blank or non-Yes/No records');charts.push({label:'Certificate status — recorded',values:[['Yes',yes],['No',no],['Unknown / other',unknown]].filter(x=>x[1]>0)});notes.push('Certificate status is reported as recorded; check the source definition of No before treating it as absence of certification.');}
+if(person<0)notes.push('No reliable unique respondent ID detected. Counts represent survey records, not confirmed unique people.');
+notes.push('Combined disability descriptions are preserved as recorded; no clinical categories are inferred. Each worksheet is analyzed separately.');
+}else if(domain==='attendance'){
 const person=id(/^(employee|staff|worker|student|participant|learner|pupil|roll|trainee)( id| code| number| no)?$/);
 const st=find(/^(attendance( status| state)?|presence|present absent|status)$/);
 const day=find(/^(attendance date|work date|session date|shift date|roster date|date)$/);
