@@ -53,3 +53,5 @@ main{width:100%;max-width:none;padding:10px 12px 16px}
 @media(min-width:1600px){.semantic-kpis{grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr))}}
 @media(max-width:800px){main{padding:8px}.semantic-charts{grid-template-columns:1fr}.semantic-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.semantic-charts .chart svg,.semantic-charts .column-chart svg{height:165px;max-height:165px!important}.scope-fields label{flex:1 1 130px}.group-horizontal-row{grid-template-columns:minmax(85px,1fr) minmax(0,1.3fr)}}
 @media print{.semantic-charts .chart{break-inside:avoid}.semantic-charts .chart svg text{fill:#222}.semantic-charts .chart svg{height:150px}}
+
+#analysis-review{padding:7px 12px}#analysis-review summary{cursor:pointer;font-weight:650;padding:5px 2px}#analysis-review .insight{font-size:12px;padding:6px 0}.chart-scatter .column-chart small{display:block;font-size:11px;margin-top:5px}.semantic-charts .chart-scatter svg{height:180px;max-height:180px!important}.semantic-charts .chart{min-width:0}
