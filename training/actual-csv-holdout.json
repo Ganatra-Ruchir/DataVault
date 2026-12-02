@@ -1,0 +1,180 @@
+[
+  {
+    "domain": "sales",
+    "family": "ISLR-Carseats",
+    "source": "https://github.com/selva86/datasets/blob/master/Carseats.csv",
+    "blobSha": "242c6d2569a1ee829d3973c451dcb58ef871f162",
+    "headers": [
+      "Sales",
+      "CompPrice",
+      "Income",
+      "Advertising",
+      "Population",
+      "Price",
+      "ShelveLoc",
+      "Age",
+      "Education",
+      "Urban",
+      "US"
+    ]
+  },
+  {
+    "domain": "education",
+    "family": "ISLR-College",
+    "source": "https://github.com/selva86/datasets/blob/master/College.csv",
+    "blobSha": "0962a9c76ba62716ef287983754c792fadea2d3a",
+    "headers": [
+      "Private",
+      "Apps",
+      "Accept",
+      "Enroll",
+      "Top10perc",
+      "Top25perc",
+      "F.Undergrad",
+      "P.Undergrad",
+      "Outstate",
+      "Room.Board",
+      "Books",
+      "Personal",
+      "PhD",
+      "Terminal",
+      "S.F.Ratio",
+      "perc.alumni",
+      "Expend",
+      "Grad.Rate"
+    ]
+  },
+  {
+    "domain": "finance",
+    "family": "Apple-market-data",
+    "source": "https://github.com/plotly/datasets/blob/master/finance-charts-apple.csv",
+    "blobSha": "7b1bab3953bb5cdf47e84de1048ca04b0c991987",
+    "headers": [
+      "Date",
+      "AAPL.Open",
+      "AAPL.High",
+      "AAPL.Low",
+      "AAPL.Close",
+      "AAPL.Volume",
+      "AAPL.Adjusted",
+      "dn",
+      "mavg",
+      "up",
+      "direction"
+    ]
+  },
+  {
+    "domain": "finance",
+    "family": "Apple-market-data",
+    "source": "https://github.com/plotly/datasets/blob/master/2014_apple_stock.csv",
+    "blobSha": "f56267228f85d71741e5513e0b86756d83a89270",
+    "headers": [
+      "AAPL_x",
+      "AAPL_y"
+    ]
+  },
+  {
+    "domain": "healthcare",
+    "family": "Pima-diabetes",
+    "source": "https://github.com/plotly/datasets/blob/master/diabetes.csv",
+    "blobSha": "db6f317685a4668bc0529b16ea1544022e780002",
+    "headers": [
+      "Pregnancies",
+      "Glucose",
+      "BloodPressure",
+      "SkinThickness",
+      "Insulin",
+      "BMI",
+      "DiabetesPedigreeFunction",
+      "Age",
+      "Outcome"
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "US-agriculture",
+    "source": "https://github.com/plotly/datasets/blob/master/2011_us_ag_exports.csv",
+    "blobSha": "196e46f0c8fb61e565e5b515f5b4a5ac3c670c0d",
+    "headers": [
+      "code",
+      "state",
+      "category",
+      "total exports",
+      "beef",
+      "pork",
+      "poultry",
+      "dairy",
+      "fruits fresh",
+      "fruits proc",
+      "total fruits",
+      "veggies fresh",
+      "veggies proc",
+      "total veggies",
+      "corn",
+      "wheat",
+      "cotton"
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "Palmer-penguins",
+    "source": "https://github.com/mwaskom/seaborn-data/blob/master/penguins.csv",
+    "blobSha": "51fd0fe50c4e01e6f42e54063925571c004ef25a",
+    "headers": [
+      "species",
+      "island",
+      "bill_length_mm",
+      "bill_depth_mm",
+      "flipper_length_mm",
+      "body_mass_g",
+      "sex"
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "NYC-taxi",
+    "source": "https://github.com/mwaskom/seaborn-data/blob/master/taxis.csv",
+    "blobSha": "ded045b462d361b8a0e5ddcdd6c3361cce4ddab4",
+    "headers": [
+      "pickup",
+      "dropoff",
+      "passengers",
+      "distance",
+      "fare",
+      "tip",
+      "tolls",
+      "total",
+      "color",
+      "payment",
+      "pickup_zone",
+      "dropoff_zone",
+      "pickup_borough",
+      "dropoff_borough"
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "air-passengers",
+    "source": "https://github.com/mwaskom/seaborn-data/blob/master/flights.csv",
+    "blobSha": "831265b40b19695dd9bd4f7c5bf4baa43c7b54b1",
+    "headers": [
+      "year",
+      "month",
+      "passengers"
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "exercise-study",
+    "source": "https://github.com/mwaskom/seaborn-data/blob/master/exercise.csv",
+    "blobSha": "28a6e946a50375555f67314f86d8d11aa2a4ff17",
+    "headers": [
+      "",
+      "id",
+      "diet",
+      "pulse",
+      "time",
+      "kind"
+    ]
+  }
+]
