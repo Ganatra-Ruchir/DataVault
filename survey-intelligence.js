@@ -1,7 +1,7 @@
 'use strict';
 const NexusSurvey=(()=>{
 const text=v=>String(v??'').trim(),key=v=>text(v).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
-function question(h){const m=text(h).match(/^(?:q(?:uestion)?\s*\.?\s*)(\d+)\s*(?:[|.:)\-]\s*|\s+)(.+)$/i);if(!m)return null;let title=m[2].replace(/\s*(?:choose|select one|options)\s*:\s*.*$/i,'').trim();return {number:Number(m[1]),title,identity:key(title)};}
+function question(h){const m=text(h).normalize('NFKC').replace(/[\u200b-\u200d\ufeff]/g,'').match(/^(?:q(?:uestion)?\s*\.?\s*)(\d+)\s*(?:[|¦.:)\-–—]\s*|\s+)([\s\S]+)$/i);if(!m)return null;let title=m[2].replace(/\s*(?:choose|select one|options)\s*:\s*.*$/i,'').trim();return {number:Number(m[1]),title,identity:key(title)};}
 function sheetPhase(s){let k=key(s);return /^(?:pre|baseline|before)(?: |$)/.test(k)?'Pre':/^(?:post|endline|after)(?: |$)/.test(k)?'Post':null;}
 function pickSheets(names){let pre=[],post=[];names.forEach((n,i)=>{let p=sheetPhase(n);if(p==='Pre')pre.push(i);if(p==='Post')post.push(i);});return pre.length===1&&post.length===1?[pre[0],post[0]]:null;}
 function headerIndex(matrix){let hits=matrix.slice(0,30).map((r,i)=>({i,n:r.filter(v=>question(v)).length})).sort((a,b)=>b.n-a.n||a.i-b.i);return hits[0]?.n>=2?hits[0].i:-1;}
