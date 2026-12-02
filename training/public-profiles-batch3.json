@@ -1,0 +1,1062 @@
+[
+  {
+    "domain": "attendance",
+    "family": "UCI-work-absence",
+    "source": "https://github.com/Premalatha-success/Datasets/blob/main/Absenteeism_at_work.csv",
+    "origin": "published research dataset",
+    "blobSha": "7930f5c323ce8dddbaa85e9615b49376732cc4d4",
+    "headers": [
+      "ID",
+      "Reason for absence",
+      "Month of absence",
+      "Day of the week",
+      "Seasons",
+      "Transportation expense",
+      "Distance from Residence to Work",
+      "Service time",
+      "Age",
+      "Work load Average/day ",
+      "Hit target",
+      "Disciplinary failure",
+      "Education",
+      "Son",
+      "Social drinker",
+      "Social smoker",
+      "Pet",
+      "Weight",
+      "Height",
+      "Body mass index",
+      "Absenteeism time in hours"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "ID",
+        "missing": 0,
+        "distinctRatio": 0.24,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.02,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Reason for absence",
+        "missing": 0,
+        "distinctRatio": 0.17,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.09,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Month of absence",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Day of the week",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Seasons",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.49,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Transportation expense",
+        "missing": 0,
+        "distinctRatio": 0.17,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Distance from Residence to Work",
+        "missing": 0,
+        "distinctRatio": 0.19,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Service time",
+        "missing": 0,
+        "distinctRatio": 0.13,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Age",
+        "missing": 0,
+        "distinctRatio": 0.18,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Work load Average/day ",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Hit target",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Disciplinary failure",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Education",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.94,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Son",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.64,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Social drinker",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Social smoker",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Pet",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.78,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Weight",
+        "missing": 0,
+        "distinctRatio": 0.2,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Height",
+        "missing": 0,
+        "distinctRatio": 0.12,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Body mass index",
+        "missing": 0,
+        "distinctRatio": 0.14,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Absenteeism time in hours",
+        "missing": 0,
+        "distinctRatio": 0.13,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.19,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "attendance",
+    "family": "student-attendance-hase",
+    "source": "https://github.com/chaitanya-hase/Student-Attendance/blob/main/student_attendance_updated.csv",
+    "origin": "public portfolio dataset, origin unverified",
+    "blobSha": "84774f8f1c5e01e3396abe721026154ce6cf8256",
+    "headers": [
+      "Roll No",
+      "Student Name",
+      "Date",
+      "Month",
+      "Year",
+      "PA",
+      "ML",
+      "IoT",
+      "TOC",
+      "HCI"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "Roll No",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Student Name",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Date",
+        "missing": 0,
+        "distinctRatio": 0.31,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Month",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Year",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "PA",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ML",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "IoT",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "TOC",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "HCI",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "attendance",
+    "family": "workforce-nelson",
+    "source": "https://github.com/nelsonkbrenton-BA/Workforce-Attendance-Analysis/blob/main/workforce_attendance_sample.csv",
+    "origin": "synthetic published portfolio",
+    "blobSha": "83be702b50bfdbfe865bc8a52a69ea6d28ab3e47",
+    "headers": [
+      "attendance_record_id",
+      "employee_id",
+      "employee_name",
+      "department",
+      "team",
+      "manager_id",
+      "manager_name",
+      "location",
+      "job_role",
+      "employment_type",
+      "hire_date",
+      "tenure_band",
+      "work_date",
+      "week_start_date",
+      "month_start_date",
+      "day_of_week",
+      "is_weekend",
+      "is_holiday",
+      "shift_name",
+      "scheduled_start_time",
+      "scheduled_end_time",
+      "scheduled_hours",
+      "schedule_type",
+      "attendance_status",
+      "actual_clock_in",
+      "actual_clock_out",
+      "actual_hours_worked",
+      "minutes_late",
+      "minutes_left_early",
+      "absence_type",
+      "excused_flag",
+      "no_call_no_show_flag",
+      "partial_shift_flag",
+      "late_flag",
+      "absence_flag",
+      "present_flag",
+      "regular_hours",
+      "overtime_hours",
+      "hourly_rate",
+      "overtime_rate_multiplier",
+      "regular_labor_cost",
+      "overtime_labor_cost",
+      "total_labor_cost",
+      "overtime_flag",
+      "high_overtime_flag",
+      "coverage_gap_flag",
+      "replacement_needed_flag",
+      "replacement_employee_id",
+      "attendance_policy_exception_flag",
+      "data_quality_issue_flag",
+      "data_quality_issue_type",
+      "manager_follow_up_required_flag",
+      "coaching_recommended_flag",
+      "risk_level",
+      "risk_reason",
+      "late_severity_band",
+      "absence_category",
+      "overtime_band",
+      "manager_action_category"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "attendance_record_id",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "employee_id",
+        "missing": 0,
+        "distinctRatio": 0.91,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "employee_name",
+        "missing": 0,
+        "distinctRatio": 0.87,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "department",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "team",
+        "missing": 0,
+        "distinctRatio": 0.18,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "manager_id",
+        "missing": 0,
+        "distinctRatio": 0.15,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "manager_name",
+        "missing": 0,
+        "distinctRatio": 0.15,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "location",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "job_role",
+        "missing": 0,
+        "distinctRatio": 0.18,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "employment_type",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "hire_date",
+        "missing": 0,
+        "distinctRatio": 0.87,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "tenure_band",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "work_date",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "week_start_date",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "month_start_date",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "day_of_week",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "is_weekend",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "is_holiday",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "shift_name",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "scheduled_start_time",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "scheduled_end_time",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "scheduled_hours",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "schedule_type",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "attendance_status",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0.91
+      },
+      {
+        "name": "actual_clock_in",
+        "missing": 4,
+        "distinctRatio": 0.14,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "actual_clock_out",
+        "missing": 4,
+        "distinctRatio": 0.26,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "actual_hours_worked",
+        "missing": 0,
+        "distinctRatio": 0.18,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.04,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "minutes_late",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.95,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "minutes_left_early",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.96,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "absence_type",
+        "missing": 96,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "excused_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "no_call_no_show_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "partial_shift_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "late_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "absence_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "present_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "regular_hours",
+        "missing": 0,
+        "distinctRatio": 0.09,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.04,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "overtime_hours",
+        "missing": 0,
+        "distinctRatio": 0.08,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.87,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "hourly_rate",
+        "missing": 0,
+        "distinctRatio": 0.88,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "overtime_rate_multiplier",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "regular_labor_cost",
+        "missing": 0,
+        "distinctRatio": 0.87,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.04,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "overtime_labor_cost",
+        "missing": 0,
+        "distinctRatio": 0.18,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.83,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "total_labor_cost",
+        "missing": 0,
+        "distinctRatio": 0.89,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.04,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "overtime_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "high_overtime_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "coverage_gap_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "replacement_needed_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "replacement_employee_id",
+        "missing": 97,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "attendance_policy_exception_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "data_quality_issue_flag",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "data_quality_issue_type",
+        "missing": 100,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "manager_follow_up_required_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "coaching_recommended_flag",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "risk_level",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "risk_reason",
+        "missing": 0,
+        "distinctRatio": 0.17,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "late_severity_band",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "absence_category",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "overtime_band",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "manager_action_category",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "attendance",
+    "family": "workforce-koduru",
+    "source": "https://github.com/koduruvenkatachandrika2006-cell/employee-attendance-analytics/blob/main/data/attendance.csv",
+    "origin": "synthetic published portfolio",
+    "blobSha": "5e36ab3dbf33d33f9f8ccdf201691ccc8dd52221",
+    "headers": [
+      "employee_id",
+      "employee_name",
+      "department",
+      "date",
+      "attendance_status",
+      "working_hours",
+      "salary"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "employee_id",
+        "missing": 0,
+        "distinctRatio": 0.2,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "employee_name",
+        "missing": 0,
+        "distinctRatio": 0.2,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "department",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "date",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 0,
+        "dateRatio": 1,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "attendance_status",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 1
+      },
+      {
+        "name": "working_hours",
+        "missing": 1,
+        "distinctRatio": 0.21,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "salary",
+        "missing": 0,
+        "distinctRatio": 0.2,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "attendance",
+    "family": "attendance-parshwa",
+    "source": "https://github.com/Parshwaaa/employee-attendance-management-system/blob/main/data/attendance.csv",
+    "origin": "public example, origin unverified",
+    "blobSha": "11f3c3818da96a8ea4b7725ceb619e1a52cd8767",
+    "headers": [
+      "employee_id",
+      "date",
+      "status"
+    ],
+    "rowsProfiled": 1,
+    "columns": [
+      {
+        "name": "employee_id",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "date",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 1,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "status",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 1
+      }
+    ]
+  }
+]
