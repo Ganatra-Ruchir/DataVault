@@ -1,0 +1,7 @@
+# Semantic training workflow
+
+1. Review source provenance, data license, and personal-data risk. Assign domain and canonical dataset family. Related copies, versions, and tables must use the same family. Use approved-manifest.example.json as a template; placeholder entries deliberately fail validation.
+2. On an internet-connected machine run node training/ingest-approved.cjs approved-manifest.json output.json. It fetches only approved hosts, parses CSV, profiles up to 2,000 evenly distributed records per table, deduplicates exact source bytes and stores aggregate profiles, not raw data. A partial failure exits nonzero. Review labels and detect near-duplicate families before adding profiles to the training or test split.
+3. Run node training/train-v4.cjs --write to retrain the three classifiers and ensemble on the checked-in batches; node training/train-v4.cjs --gate evaluates the release criteria. Do not tune on reserved tests. New approved profiles need to be incorporated into the corpus and split before retraining.
+4. Run node --test tests/semantic-metrics.test.cjs to verify numerical fixtures independently of domain classification.
+5. Require independent reviewer approval, license/provenance review, a fresh large domain-balanced holdout and 99% lower confidence bound before production release. V4 is experimental. The browser currently uses V1. GitTables and SOTAB are candidate column-semantics corpora, not interchangeable with a dataset-domain benchmark. No entire Kaggle or external large corpus was ingested.
