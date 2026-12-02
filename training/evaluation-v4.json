@@ -1,0 +1,982 @@
+{
+  "modelSummary": {
+    "trainingExamples": 95,
+    "profileExamples": 43,
+    "rowsProfiled": 9260,
+    "featureCount": 2046
+  },
+  "chosen": {
+    "policy": {
+      "algorithm": "kn",
+      "threshold": 0.3,
+      "margin": 0.15,
+      "support": 2,
+      "similarity": 0.1
+    },
+    "total": 43,
+    "correct": 14,
+    "accuracy": 0.32558139534883723,
+    "accepted": 11,
+    "acceptedCorrect": 9,
+    "selectivePrecision": 0.8181818181818182,
+    "knownCoverage": 0.2894736842105263,
+    "unknownRejection": 1,
+    "abstained": 32
+  },
+  "algorithmBest": [
+    {
+      "policy": {
+        "algorithm": "lr",
+        "threshold": 0.3,
+        "margin": 0.07,
+        "support": 2,
+        "similarity": 0.1
+      },
+      "total": 43,
+      "correct": 13,
+      "accuracy": 0.3023255813953488,
+      "accepted": 11,
+      "acceptedCorrect": 8,
+      "selectivePrecision": 0.7272727272727273,
+      "knownCoverage": 0.2894736842105263,
+      "unknownRejection": 1,
+      "abstained": 32
+    },
+    {
+      "policy": {
+        "algorithm": "nb",
+        "threshold": 0.3,
+        "margin": 0.15,
+        "support": 2,
+        "similarity": 0.1
+      },
+      "total": 43,
+      "correct": 12,
+      "accuracy": 0.27906976744186046,
+      "accepted": 9,
+      "acceptedCorrect": 7,
+      "selectivePrecision": 0.7777777777777778,
+      "knownCoverage": 0.23684210526315788,
+      "unknownRejection": 1,
+      "abstained": 34
+    },
+    {
+      "policy": {
+        "algorithm": "kn",
+        "threshold": 0.3,
+        "margin": 0.15,
+        "support": 2,
+        "similarity": 0.1
+      },
+      "total": 43,
+      "correct": 14,
+      "accuracy": 0.32558139534883723,
+      "accepted": 11,
+      "acceptedCorrect": 9,
+      "selectivePrecision": 0.8181818181818182,
+      "knownCoverage": 0.2894736842105263,
+      "unknownRejection": 1,
+      "abstained": 32
+    },
+    {
+      "policy": {
+        "algorithm": "ensemble",
+        "threshold": 0.3,
+        "margin": 0.07,
+        "support": 2,
+        "similarity": 0.1
+      },
+      "total": 43,
+      "correct": 12,
+      "accuracy": 0.27906976744186046,
+      "accepted": 9,
+      "acceptedCorrect": 7,
+      "selectivePrecision": 0.7777777777777778,
+      "knownCoverage": 0.23684210526315788,
+      "unknownRejection": 1,
+      "abstained": 34
+    }
+  ],
+  "calibrationTrials": 84,
+  "holdout": {
+    "metrics": {
+      "total": 14,
+      "correct": 6,
+      "accuracy": 0.42857142857142855,
+      "accepted": 6,
+      "acceptedCorrect": 4,
+      "selectivePrecision": 0.6666666666666666,
+      "knownCoverage": 0.5,
+      "unknownRejection": 1,
+      "abstained": 7
+    },
+    "baseline": {
+      "total": 14,
+      "correct": 5,
+      "accuracy": 0.35714285714285715,
+      "accepted": 3,
+      "acceptedCorrect": 3,
+      "selectivePrecision": 1,
+      "knownCoverage": 0.25,
+      "unknownRejection": 1,
+      "abstained": 7
+    },
+    "cases": [
+      {
+        "family": "schooldays",
+        "expected": "attendance",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.29704878622088854,
+        "margin": 0.07174798557588385,
+        "support": 4,
+        "nearest": 0.2967501296207876,
+        "alternatives": [
+          {
+            "label": "attendance",
+            "v": 0.29704878622088854
+          },
+          {
+            "label": "education",
+            "v": 0.22530080064500468
+          },
+          {
+            "label": "livelihood",
+            "v": 0.11198491032241877
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "Belgium-wages",
+        "expected": "livelihood",
+        "domain": "livelihood",
+        "abstained": false,
+        "score": 0.38977861201198166,
+        "margin": 0.2664418099805681,
+        "support": 2,
+        "nearest": 0.28765302714219293,
+        "alternatives": [
+          {
+            "label": "livelihood",
+            "v": 0.38977861201198166
+          },
+          {
+            "label": "education",
+            "v": 0.12333680203141353
+          },
+          {
+            "label": "finance",
+            "v": 0.09737750328468998
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "training-treatment",
+        "expected": "livelihood",
+        "domain": "livelihood",
+        "abstained": false,
+        "score": 0.7010959914071301,
+        "margin": 0.6435973492476651,
+        "support": 4,
+        "nearest": 0.5851842836133727,
+        "alternatives": [
+          {
+            "label": "livelihood",
+            "v": 0.7010959914071301
+          },
+          {
+            "label": "finance",
+            "v": 0.05749864215946495
+          },
+          {
+            "label": "healthcare",
+            "v": 0.050294382598355745
+          }
+        ],
+        "baseline": "livelihood"
+      },
+      {
+        "family": "UK-employment",
+        "expected": "livelihood",
+        "domain": "livelihood",
+        "abstained": false,
+        "score": 0.4187080631127198,
+        "margin": 0.27910684680894804,
+        "support": 3,
+        "nearest": 0.36931108080689945,
+        "alternatives": [
+          {
+            "label": "livelihood",
+            "v": 0.4187080631127198
+          },
+          {
+            "label": "education",
+            "v": 0.13960121630377176
+          },
+          {
+            "label": "finance",
+            "v": 0.0922705747085409
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "Grinnell-housing",
+        "expected": "sales",
+        "domain": "sales",
+        "abstained": false,
+        "score": 0.5010281161026676,
+        "margin": 0.40613202913801727,
+        "support": 7,
+        "nearest": 0.39956747333593257,
+        "alternatives": [
+          {
+            "label": "sales",
+            "v": 0.5010281161026676
+          },
+          {
+            "label": "general",
+            "v": 0.09489608696465036
+          },
+          {
+            "label": "attendance",
+            "v": 0.08081515938653641
+          }
+        ],
+        "baseline": "sales"
+      },
+      {
+        "family": "AU-retail",
+        "expected": "sales",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.2690378819143115,
+        "margin": 0.06339842384092942,
+        "support": 2,
+        "nearest": 0.24469469854544676,
+        "alternatives": [
+          {
+            "label": "education",
+            "v": 0.2690378819143115
+          },
+          {
+            "label": "livelihood",
+            "v": 0.20563945807338208
+          },
+          {
+            "label": "finance",
+            "v": 0.10920192637863287
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "SP-market",
+        "expected": "finance",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.43769176194041975,
+        "margin": 0.12701251361817995,
+        "support": 1,
+        "nearest": 0.4994043110699699,
+        "alternatives": [
+          {
+            "label": "sales",
+            "v": 0.43769176194041975
+          },
+          {
+            "label": "general",
+            "v": 0.3106792483222398
+          },
+          {
+            "label": "finance",
+            "v": 0.10763290299284423
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "loan-application",
+        "expected": "finance",
+        "domain": "sales",
+        "abstained": false,
+        "score": 0.3344434605996109,
+        "margin": 0.20370541983518056,
+        "support": 7,
+        "nearest": 0.22432470669730203,
+        "alternatives": [
+          {
+            "label": "sales",
+            "v": 0.3344434605996109
+          },
+          {
+            "label": "livelihood",
+            "v": 0.13073804076443032
+          },
+          {
+            "label": "education",
+            "v": 0.12378778041084494
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "Duke-GPA",
+        "expected": "education",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.5822204609948711,
+        "margin": 0.5125856186741699,
+        "support": 1,
+        "nearest": 0.36018532147893934,
+        "alternatives": [
+          {
+            "label": "attendance",
+            "v": 0.5822204609948711
+          },
+          {
+            "label": "general",
+            "v": 0.06963484232070125
+          },
+          {
+            "label": "education",
+            "v": 0.06962893933688545
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "London-exam",
+        "expected": "education",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.33023955738446925,
+        "margin": 0.015934511965582265,
+        "support": 2,
+        "nearest": 0.3501218742932886,
+        "alternatives": [
+          {
+            "label": "education",
+            "v": 0.33023955738446925
+          },
+          {
+            "label": "attendance",
+            "v": 0.314305045418887
+          },
+          {
+            "label": "finance",
+            "v": 0.0710910794393287
+          }
+        ],
+        "baseline": "education"
+      },
+      {
+        "family": "DoctorContacts",
+        "expected": "healthcare",
+        "domain": "livelihood",
+        "abstained": false,
+        "score": 0.3177164449192226,
+        "margin": 0.16639044394846403,
+        "support": 2,
+        "nearest": 0.2869856517658246,
+        "alternatives": [
+          {
+            "label": "livelihood",
+            "v": 0.3177164449192226
+          },
+          {
+            "label": "healthcare",
+            "v": 0.15132600097075855
+          },
+          {
+            "label": "education",
+            "v": 0.11122010846969273
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "Cushings",
+        "expected": "healthcare",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.14300217970848983,
+        "margin": 0.0000850391719669219,
+        "support": 0,
+        "nearest": 0.026857461784012042,
+        "alternatives": [
+          {
+            "label": "attendance",
+            "v": 0.14300217970848983
+          },
+          {
+            "label": "education",
+            "v": 0.1429171405365229
+          },
+          {
+            "label": "livelihood",
+            "v": 0.14288079589912936
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "Gibraltar-weather",
+        "expected": "general",
+        "domain": "general",
+        "abstained": false,
+        "score": 0.5338796869939816,
+        "margin": 0.42733262644370357,
+        "support": 4,
+        "nearest": 0.478396436587053,
+        "alternatives": [
+          {
+            "label": "general",
+            "v": 0.5338796869939816
+          },
+          {
+            "label": "sales",
+            "v": 0.10654706055027802
+          },
+          {
+            "label": "healthcare",
+            "v": 0.10074074427166677
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "temperature-carbon",
+        "expected": "general",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.5213765109788441,
+        "margin": 0.4415747642606245,
+        "support": 1,
+        "nearest": 0.4362922796270769,
+        "alternatives": [
+          {
+            "label": "general",
+            "v": 0.5213765109788441
+          },
+          {
+            "label": "healthcare",
+            "v": 0.07980174671821959
+          },
+          {
+            "label": "attendance",
+            "v": 0.07976763435515985
+          }
+        ],
+        "baseline": "general"
+      }
+    ]
+  },
+  "previousProfileRegression": {
+    "metrics": {
+      "total": 8,
+      "correct": 5,
+      "accuracy": 0.625,
+      "accepted": 3,
+      "acceptedCorrect": 3,
+      "selectivePrecision": 1,
+      "knownCoverage": 0.5,
+      "unknownRejection": 1,
+      "abstained": 5
+    },
+    "cases": [
+      {
+        "family": "grocery-discounts",
+        "expected": "sales",
+        "domain": "sales",
+        "abstained": false,
+        "score": 0.7638572546200678,
+        "margin": 0.7245001303900791,
+        "support": 4,
+        "nearest": 0.5325386738474402,
+        "alternatives": [
+          {
+            "label": "sales",
+            "v": 0.7638572546200678
+          },
+          {
+            "label": "attendance",
+            "v": 0.03935712422998868
+          },
+          {
+            "label": "education",
+            "v": 0.03935712422998868
+          }
+        ],
+        "baseline": "sales"
+      },
+      {
+        "family": "ISLR-default",
+        "expected": "finance",
+        "domain": "finance",
+        "abstained": false,
+        "score": 0.5480352808602638,
+        "margin": 0.431481831342695,
+        "support": 4,
+        "nearest": 0.4383388260019939,
+        "alternatives": [
+          {
+            "label": "finance",
+            "v": 0.5480352808602638
+          },
+          {
+            "label": "attendance",
+            "v": 0.11655344951756876
+          },
+          {
+            "label": "livelihood",
+            "v": 0.09114093378752726
+          }
+        ],
+        "baseline": "finance"
+      },
+      {
+        "family": "SF-hospital-capacity",
+        "expected": "healthcare",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.5920076223549706,
+        "margin": 0.5240085292026283,
+        "support": 1,
+        "nearest": 0.46600381894459214,
+        "alternatives": [
+          {
+            "label": "healthcare",
+            "v": 0.5920076223549706
+          },
+          {
+            "label": "finance",
+            "v": 0.06799909315234229
+          },
+          {
+            "label": "general",
+            "v": 0.0679987456025368
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "plant-co2",
+        "expected": "general",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.389135635744979,
+        "margin": 0.109846084835868,
+        "support": 1,
+        "nearest": 0.480754823434947,
+        "alternatives": [
+          {
+            "label": "sales",
+            "v": 0.389135635744979
+          },
+          {
+            "label": "general",
+            "v": 0.279289550909111
+          },
+          {
+            "label": "attendance",
+            "v": 0.14027956284044443
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "motor-trend",
+        "expected": "general",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.14296491140106315,
+        "margin": 0.000016602570701879094,
+        "support": 0,
+        "nearest": 0.026860572803809636,
+        "alternatives": [
+          {
+            "label": "finance",
+            "v": 0.14296491140106315
+          },
+          {
+            "label": "healthcare",
+            "v": 0.14294830883036128
+          },
+          {
+            "label": "livelihood",
+            "v": 0.1428729096662229
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "Tennessee-STAR",
+        "expected": "education",
+        "domain": "education",
+        "abstained": false,
+        "score": 0.4306875706008247,
+        "margin": 0.22810579449477017,
+        "support": 6,
+        "nearest": 0.41588673805743037,
+        "alternatives": [
+          {
+            "label": "education",
+            "v": 0.4306875706008247
+          },
+          {
+            "label": "livelihood",
+            "v": 0.20258177610605452
+          },
+          {
+            "label": "finance",
+            "v": 0.0797611490576511
+          }
+        ],
+        "baseline": "education"
+      },
+      {
+        "family": "UCI-work-absence",
+        "expected": "attendance",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.23435235495987056,
+        "margin": 0.035802865165381725,
+        "support": 16,
+        "nearest": 0.22947324124377486,
+        "alternatives": [
+          {
+            "label": "attendance",
+            "v": 0.23435235495987056
+          },
+          {
+            "label": "general",
+            "v": 0.19854948979448883
+          },
+          {
+            "label": "sales",
+            "v": 0.13532367278441346
+          }
+        ],
+        "baseline": "attendance"
+      },
+      {
+        "family": "student-attendance-hase",
+        "expected": "attendance",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.35156707386671854,
+        "margin": 0.02896460370138182,
+        "support": 2,
+        "nearest": 0.35482492389257586,
+        "alternatives": [
+          {
+            "label": "education",
+            "v": 0.35156707386671854
+          },
+          {
+            "label": "attendance",
+            "v": 0.3226024701653367
+          },
+          {
+            "label": "finance",
+            "v": 0.08511138134876052
+          }
+        ],
+        "baseline": "education"
+      }
+    ]
+  },
+  "previousHeaderRegression": {
+    "metrics": {
+      "total": 10,
+      "correct": 8,
+      "accuracy": 0.8,
+      "accepted": 3,
+      "acceptedCorrect": 3,
+      "selectivePrecision": 1,
+      "knownCoverage": 0.6,
+      "unknownRejection": 1,
+      "abstained": 5
+    },
+    "cases": [
+      {
+        "family": "ISLR-Carseats",
+        "expected": "sales",
+        "domain": "sales",
+        "abstained": false,
+        "score": 0.41697456539050304,
+        "margin": 0.21826692469368233,
+        "support": 5,
+        "nearest": 0.4213044310206969,
+        "alternatives": [
+          {
+            "label": "sales",
+            "v": 0.41697456539050304
+          },
+          {
+            "label": "education",
+            "v": 0.1987076406968207
+          },
+          {
+            "label": "livelihood",
+            "v": 0.10736023757378636
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "ISLR-College",
+        "expected": "education",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.20557874083676975,
+        "margin": 0.003497663639650511,
+        "support": 3,
+        "nearest": 0.22070414942279873,
+        "alternatives": [
+          {
+            "label": "healthcare",
+            "v": 0.20557874083676975
+          },
+          {
+            "label": "livelihood",
+            "v": 0.20208107719711924
+          },
+          {
+            "label": "finance",
+            "v": 0.12055181030548333
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "Apple-market-data",
+        "expected": "finance",
+        "domain": "finance",
+        "abstained": false,
+        "score": 0.7932247154673038,
+        "margin": 0.7485002106500025,
+        "support": 6,
+        "nearest": 0.7299316140836895,
+        "alternatives": [
+          {
+            "label": "finance",
+            "v": 0.7932247154673038
+          },
+          {
+            "label": "sales",
+            "v": 0.044724504817301336
+          },
+          {
+            "label": "general",
+            "v": 0.040117582103345525
+          }
+        ],
+        "baseline": "finance"
+      },
+      {
+        "family": "Apple-market-data",
+        "expected": "finance",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.14285714285714285,
+        "margin": 0,
+        "support": 0,
+        "nearest": 0,
+        "alternatives": [
+          {
+            "label": "attendance",
+            "v": 0.14285714285714285
+          },
+          {
+            "label": "education",
+            "v": 0.14285714285714285
+          },
+          {
+            "label": "finance",
+            "v": 0.14285714285714285
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "Pima-diabetes",
+        "expected": "healthcare",
+        "domain": "healthcare",
+        "abstained": false,
+        "score": 0.6656457946173224,
+        "margin": 0.6099193826983317,
+        "support": 6,
+        "nearest": 0.5359303306184937,
+        "alternatives": [
+          {
+            "label": "healthcare",
+            "v": 0.6656457946173224
+          },
+          {
+            "label": "finance",
+            "v": 0.05572641191899074
+          },
+          {
+            "label": "general",
+            "v": 0.05572580513363083
+          }
+        ],
+        "baseline": "healthcare"
+      },
+      {
+        "family": "US-agriculture",
+        "expected": "general",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.25397359857578955,
+        "margin": 0.03285665623447448,
+        "support": 2,
+        "nearest": 0.25725214710809136,
+        "alternatives": [
+          {
+            "label": "education",
+            "v": 0.25397359857578955
+          },
+          {
+            "label": "sales",
+            "v": 0.22111694234131507
+          },
+          {
+            "label": "finance",
+            "v": 0.10813040106874991
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "Palmer-penguins",
+        "expected": "general",
+        "domain": "general",
+        "abstained": false,
+        "score": 0.4255702497261356,
+        "margin": 0.3100773784654125,
+        "support": 4,
+        "nearest": 0.35463019153842645,
+        "alternatives": [
+          {
+            "label": "general",
+            "v": 0.4255702497261356
+          },
+          {
+            "label": "finance",
+            "v": 0.11549287126072308
+          },
+          {
+            "label": "attendance",
+            "v": 0.09749250503358417
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "NYC-taxi",
+        "expected": "general",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.3025346128486699,
+        "margin": 0.12801571736577172,
+        "support": 2,
+        "nearest": 0.27985758393635296,
+        "alternatives": [
+          {
+            "label": "finance",
+            "v": 0.3025346128486699
+          },
+          {
+            "label": "education",
+            "v": 0.17451889548289817
+          },
+          {
+            "label": "attendance",
+            "v": 0.10459054714537092
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "air-passengers",
+        "expected": "general",
+        "domain": "general",
+        "abstained": true,
+        "score": 0.14328034924505137,
+        "margin": 0.00026087616780853806,
+        "support": 0,
+        "nearest": 0.028638991322830307,
+        "alternatives": [
+          {
+            "label": "education",
+            "v": 0.14328034924505137
+          },
+          {
+            "label": "finance",
+            "v": 0.14301947307724283
+          },
+          {
+            "label": "livelihood",
+            "v": 0.14278809752127114
+          }
+        ],
+        "baseline": "general"
+      },
+      {
+        "family": "exercise-study",
+        "expected": "general",
+        "domain": "general",
+        "abstained": false,
+        "score": 0.6910535412893596,
+        "margin": 0.5834728038787247,
+        "support": 2,
+        "nearest": 0.6480558274190199,
+        "alternatives": [
+          {
+            "label": "general",
+            "v": 0.6910535412893596
+          },
+          {
+            "label": "sales",
+            "v": 0.10758073741063495
+          },
+          {
+            "label": "attendance",
+            "v": 0.055694651462882126
+          }
+        ],
+        "baseline": "general"
+      }
+    ]
+  },
+  "releaseGate": {
+    "passed": false,
+    "independentFamiliesCandidate": 14,
+    "perDomainFamilies": {
+      "attendance": 1,
+      "education": 2,
+      "finance": 2,
+      "general": 2,
+      "healthcare": 2,
+      "livelihood": 3,
+      "sales": 2
+    },
+    "accuracyLower95": 0.21380509930400526,
+    "requirements": {
+      "families": 300,
+      "perDomainFamilies": 25,
+      "accuracy": 0.99,
+      "lower95": 0.99,
+      "knownCoverage": 0.8,
+      "unknownRejection": 0.99,
+      "selectivePrecision": 0.99
+    },
+    "note": "Gate also requires manual provenance, licensing and independent-family review, plus validated metric tests before production promotion."
+  },
+  "limitations": "Small manually labeled sample; first 100/500 lines, not random. Family names are provisional. Folds group tables, not individual rows. General is both unknown class and fallback. Scores uncalibrated. No 99% claim."
+}
