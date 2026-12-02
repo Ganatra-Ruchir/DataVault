@@ -1,0 +1,391 @@
+{
+  "base": {
+    "publicExamples": [
+      [
+        "attendance",
+        "employee_id attendance_date status hours_worked overtime_hours",
+        "https://databasesample.com/datasets/employee-payroll-management-system/t/attendance"
+      ],
+      [
+        "attendance",
+        "EmployeeNumber Surname GivenName Gender City JobTitle DepartmentName StoreLocation Division Age LengthService AbsentHours BusinessUnit",
+        "https://huggingface.co/datasets/jason1966/HRAnalyticRepository_absenteeism-dataset"
+      ],
+      [
+        "sales",
+        "InvoiceNo StockCode Description Quantity InvoiceDate UnitPrice CustomerID Country",
+        "https://archive.ics.uci.edu/dataset/352/online+retail"
+      ],
+      [
+        "education",
+        "school sex age address famsize Pstatus Medu Fedu Mjob Fjob reason guardian traveltime studytime failures schoolsup famsup paid activities nursery higher internet romantic famrel freetime goout Dalc Walc health absences G1 G2 G3",
+        "https://archive.ics.uci.edu/dataset/320/student-performance"
+      ],
+      [
+        "healthcare",
+        "age sex cp trestbps chol fbs restecg thalach exang oldpeak slope ca thal num",
+        "https://archive.ics.uci.edu/dataset/45/heart+disease"
+      ],
+      [
+        "finance",
+        "age job marital education default balance housing loan contact day month duration campaign pdays previous poutcome y",
+        "https://archive.ics.uci.edu/dataset/222/bank+marketing"
+      ],
+      [
+        "attendance",
+        "Employee_ID Month Department Location Job_Level Employment_Type Gender Age_Group Experience_Years Salary Attendance_% Training_Hours Performance_Score Overtime_Hours Satisfaction_Score Attrition Absence_Days",
+        "https://github.com/varunmasih-oxford/Data_Analyst_Assignments/blob/main/Excel/Pivot%20Table/02_hr_employee_analytics.md"
+      ]
+    ],
+    "synthetic": {
+      "attendance": [
+        "employee_id date attendance_status check_in check_out department",
+        "staff_id work_date present absent leave shift",
+        "student_id attendance_date attendance_status classroom",
+        "worker_id time_in time_out attendance hours_worked",
+        "roll_no attendance_date present_days absent_days working_days",
+        "employee_code punch_in punch_out late_minutes shift_date",
+        "participant_id session_date attendance status batch"
+      ],
+      "sales": [
+        "order_id product quantity revenue customer_id order_date",
+        "sku units_sold sales_amount discount store",
+        "transaction_id item unit_price quantity invoice_date",
+        "order_number sales_channel product_category net_sales profit",
+        "customer_id product_name order_value order_status shipping",
+        "invoice_number stock_code quantity unit_price country"
+      ],
+      "education": [
+        "student_id subject marks maximum_marks exam_date",
+        "learner_id course grade assessment semester",
+        "school_id enrollment grade_level teacher_count",
+        "roll_number subject score total_marks result",
+        "pupil_id class test_score exam term",
+        "student_id pre_test post_test training_course"
+      ],
+      "healthcare": [
+        "patient_id visit_date diagnosis treatment outcome",
+        "patient_number admission_date discharge_date ward",
+        "encounter_id procedure diagnosis_code hospital",
+        "patient_id blood_pressure glucose heart_rate",
+        "case_id symptom medication treatment_date",
+        "patient_id appointment_date specialty visit_status"
+      ],
+      "finance": [
+        "account_id transaction_date debit credit balance",
+        "ledger_id expense income budget department",
+        "loan_id borrower principal interest outstanding_balance",
+        "ticker trade_date open high low close volume",
+        "account_number payment_date transaction_amount currency",
+        "fund_id net_asset_value portfolio return"
+      ],
+      "livelihood": [
+        "beneficiary_id batch location month income",
+        "participant_id training_batch stipend earnings",
+        "beneficiary_code livelihood centre monthly_income regular_alumni",
+        "trainee_id skill placement employer salary",
+        "household_id beneficiary_id scheme income support",
+        "member_id vendor product work_date earnings"
+      ]
+    },
+    "holdout": {
+      "attendance": [
+        "staff_number roster_date attendance_state worked_hours",
+        "learner_code session attendance_status cohort"
+      ],
+      "sales": [
+        "sales_order sku quantity_sold unit_cost sales_value",
+        "receipt_id merchandise units retail_price buyer_id"
+      ],
+      "education": [
+        "candidate_number examination marks_obtained maximum_marks subject",
+        "school_name student_count enrollment academic_year"
+      ],
+      "healthcare": [
+        "patient_code encounter_date diagnosis_name clinical_outcome",
+        "hospital_id admission_day discharge_day procedure_code"
+      ],
+      "finance": [
+        "account_code posting_date debit_amount credit_amount running_balance",
+        "loan_number loan_amount repayment_date interest_rate"
+      ],
+      "livelihood": [
+        "beneficiary_number training_center batch_number earned_income",
+        "trainee_code placement_status skill_course monthly_salary"
+      ]
+    },
+    "unknown": [
+      "foo bar baz",
+      "latitude longitude altitude",
+      "temperature humidity pressure station",
+      "image_width image_height pixel_count"
+    ]
+  },
+  "extra": [
+    {
+      "domain": "sales",
+      "family": "olist",
+      "source": "https://github.com/NFP-05/End-to-End-Olist-E-Commerce-Platform/blob/main/docs/data_dictionary.md",
+      "headers": [
+        "order_id",
+        "order_status",
+        "order_purchase_timestamp",
+        "order_approved_at",
+        "order_delivered_carrier_date",
+        "order_delivered_customer_date",
+        "order_estimated_delivery_date",
+        "customer_id"
+      ]
+    },
+    {
+      "domain": "sales",
+      "family": "olist",
+      "source": "https://github.com/NFP-05/End-to-End-Olist-E-Commerce-Platform/blob/main/docs/data_dictionary.md",
+      "headers": [
+        "order_id",
+        "order_item_id",
+        "product_id",
+        "seller_id",
+        "shipping_limit_date",
+        "price",
+        "freight_value"
+      ]
+    },
+    {
+      "domain": "education",
+      "family": "oulad",
+      "source": "https://github.com/annmargarettel/oulad-pipeline/blob/main/docs/dictionary.md",
+      "headers": [
+        "code_module",
+        "code_presentation",
+        "id_student",
+        "gender",
+        "region",
+        "highest_education",
+        "imd_band",
+        "age_band",
+        "num_of_prev_attempts",
+        "studied_credits",
+        "disability",
+        "final_result"
+      ]
+    },
+    {
+      "domain": "education",
+      "family": "oulad",
+      "source": "https://github.com/annmargarettel/oulad-pipeline/blob/main/docs/dictionary.md",
+      "headers": [
+        "id_assessment",
+        "id_student",
+        "date_submitted",
+        "is_banked",
+        "score"
+      ]
+    },
+    {
+      "domain": "healthcare",
+      "family": "diabetes130",
+      "source": "https://huggingface.co/datasets/edithatogo/uci-diabetes-130-us-hospitals",
+      "headers": [
+        "encounter_id",
+        "patient_nbr",
+        "race",
+        "gender",
+        "age",
+        "weight",
+        "admission_type_id",
+        "discharge_disposition_id",
+        "admission_source_id",
+        "time_in_hospital",
+        "payer_code",
+        "medical_specialty",
+        "num_lab_procedures",
+        "num_procedures",
+        "num_medications",
+        "number_outpatient",
+        "number_emergency",
+        "number_inpatient",
+        "diag_1",
+        "diag_2",
+        "diag_3",
+        "number_diagnoses",
+        "max_glu_serum",
+        "A1Cresult",
+        "metformin",
+        "insulin",
+        "diabetesMed",
+        "readmitted"
+      ]
+    },
+    {
+      "domain": "finance",
+      "family": "credit-default",
+      "source": "https://huggingface.co/datasets/scikit-learn/credit-card-clients",
+      "headers": [
+        "ID",
+        "LIMIT_BAL",
+        "SEX",
+        "EDUCATION",
+        "MARRIAGE",
+        "AGE",
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "default.payment.next.month"
+      ]
+    },
+    {
+      "domain": "attendance",
+      "family": "nyc-attendance",
+      "source": "https://data.cityofnewyork.us/Education/2018-2019-Daily-Attendance/x3bb-kg5j",
+      "headers": [
+        "School DBN",
+        "Date",
+        "Registered",
+        "Present",
+        "Absent",
+        "Released"
+      ],
+      "separator": "|"
+    },
+    {
+      "domain": "livelihood",
+      "family": "pmkvy",
+      "source": "https://dataful.in/datasets/18025/",
+      "headers": [
+        "scheme component",
+        "training type",
+        "candidates enrolled",
+        "candidates trained",
+        "candidates assessed",
+        "candidates certified",
+        "candidates placed"
+      ],
+      "separator": "|",
+      "note": "Normalized field descriptions, not raw headers"
+    }
+  ],
+  "external": [
+    {
+      "domain": "attendance",
+      "family": "student-sftp",
+      "source": "https://ps-compliance.powerschool-docs.com/pssis-ny/latest/student-daily-attendance-sftp",
+      "headers": [
+        "District Code",
+        "Location Code",
+        "Student Name",
+        "Grade",
+        "Student ID",
+        "Attendance Date",
+        "Local Attendance Code",
+        "School Year Date",
+        "Instructional Modality"
+      ],
+      "note": "Published reporting schema, related education sector but different source family"
+    },
+    {
+      "domain": "livelihood",
+      "family": "skill-india-pib",
+      "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2038388&lang=2&reg=48",
+      "headers": [
+        "State UT",
+        "Candidates trained",
+        "Candidates reported placed"
+      ],
+      "note": "Normalized field descriptions; same underlying PMKVY program, excluded from independent holdout"
+    },
+    {
+      "domain": "general",
+      "family": "bike-sharing",
+      "source": "https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset",
+      "headers": [
+        "instant",
+        "dteday",
+        "season",
+        "yr",
+        "mnth",
+        "hr",
+        "holiday",
+        "weekday",
+        "workingday",
+        "weathersit",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "casual",
+        "registered",
+        "cnt"
+      ]
+    },
+    {
+      "domain": "general",
+      "family": "unknown-weather",
+      "source": null,
+      "headers": [
+        "station_id",
+        "observation_time",
+        "temperature",
+        "humidity",
+        "pressure",
+        "wind_direction",
+        "precipitation"
+      ]
+    },
+    {
+      "domain": "general",
+      "family": "unknown-network",
+      "source": null,
+      "headers": [
+        "source_ip",
+        "destination_ip",
+        "protocol",
+        "bytes",
+        "packets",
+        "latency_ms"
+      ]
+    },
+    {
+      "domain": "general",
+      "family": "unknown-ambiguous",
+      "source": null,
+      "headers": [
+        "id",
+        "name",
+        "date",
+        "status",
+        "amount"
+      ]
+    },
+    {
+      "domain": "general",
+      "family": "unknown-mixed",
+      "source": null,
+      "headers": [
+        "patient_id",
+        "invoice_id",
+        "product",
+        "quantity",
+        "diagnosis",
+        "treatment",
+        "revenue"
+      ]
+    }
+  ],
+  "notes": "Published field definitions only; normalized where noted. Not raw Kaggle/UCI files. Source-family holdout cross validation excludes whole source families, including related tables. Authored perturbations are stress tests, not independent datasets."
+}
