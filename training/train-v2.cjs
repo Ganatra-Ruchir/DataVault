@@ -1,0 +1,1 @@
+const fs=require('node:fs');const d=require('./schema-corpus-v2.json');const v1=require('../semantic-model.js');const v2=require('../semantic-model-v2.js');const report=v2.evaluateV2(d,h=>v1.classify(v1.model,h));console.log(JSON.stringify(report,null,2));if(process.argv.includes('--gate')&&!report.releaseGate.passed)process.exitCode=1;
