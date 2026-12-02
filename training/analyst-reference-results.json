@@ -1,0 +1,195 @@
+{
+  "suite": "analyst-reference-v1",
+  "checks": [
+    {
+      "scenario": "Disability survey: counts and metadata",
+      "description": "Certificate — Yes = 17",
+      "passed": true
+    },
+    {
+      "scenario": "Disability survey: counts and metadata",
+      "description": "Certificate — No = 42",
+      "passed": true
+    },
+    {
+      "scenario": "Disability survey: counts and metadata",
+      "description": "Certificate Yes rate % = 28.8135593220339",
+      "passed": true
+    },
+    {
+      "scenario": "Disability survey: counts and metadata",
+      "description": "No provenance-as-measure",
+      "passed": true
+    },
+    {
+      "scenario": "Disability survey: counts and metadata",
+      "description": "Metadata role",
+      "passed": true
+    },
+    {
+      "scenario": "Disability survey: counts and metadata",
+      "description": "Cross-tab reconciles",
+      "passed": true
+    },
+    {
+      "scenario": "Studio: grain, cohort and filters",
+      "description": "IDs with recorded income = 3",
+      "passed": true
+    },
+    {
+      "scenario": "Studio: grain, cohort and filters",
+      "description": "Positive-income earners = 2",
+      "passed": true
+    },
+    {
+      "scenario": "Studio: grain, cohort and filters",
+      "description": "Average income · regular = 100",
+      "passed": true
+    },
+    {
+      "scenario": "Studio: grain, cohort and filters",
+      "description": "Recorded Items Made = 10",
+      "passed": true
+    },
+    {
+      "scenario": "Studio: grain, cohort and filters",
+      "description": "Context filters",
+      "passed": true
+    },
+    {
+      "scenario": "Studio: grain, cohort and filters",
+      "description": "Positive-income earners = 0",
+      "passed": true
+    },
+    {
+      "scenario": "Overall: reported reach, not unique reach",
+      "description": "Reported reach = 150",
+      "passed": true
+    },
+    {
+      "scenario": "Overall: reported reach, not unique reach",
+      "description": "Recorded activities = 5",
+      "passed": true
+    },
+    {
+      "scenario": "Overall: reported reach, not unique reach",
+      "description": "Grain limitation retained",
+      "passed": true
+    },
+    {
+      "scenario": "Overall: reported reach, not unique reach",
+      "description": "Reported reach = 50",
+      "passed": true
+    },
+    {
+      "scenario": "Paired assessment: no irrelevant monthly trend",
+      "description": "Matched assessment observations = 2",
+      "passed": true
+    },
+    {
+      "scenario": "Paired assessment: no irrelevant monthly trend",
+      "description": "Mean score change = 1",
+      "passed": true
+    },
+    {
+      "scenario": "Paired assessment: no irrelevant monthly trend",
+      "description": "Improved observations % = 50",
+      "passed": true
+    },
+    {
+      "scenario": "Paired assessment: no irrelevant monthly trend",
+      "description": "No automatic monthly trend",
+      "passed": true
+    },
+    {
+      "scenario": "Attendance: correct denominator",
+      "description": "Recorded P/A rate = 50",
+      "passed": true
+    },
+    {
+      "scenario": "Questionnaire workbook: response denominators",
+      "description": "Comparable questions = 2",
+      "passed": true
+    },
+    {
+      "scenario": "Questionnaire workbook: response denominators",
+      "description": "Q1 +50 percentage points",
+      "passed": true
+    },
+    {
+      "scenario": "Questionnaire workbook: response denominators",
+      "description": "Question-level response visualization",
+      "passed": true
+    },
+    {
+      "scenario": "Extreme income: robust bands",
+      "description": "All income observations counted",
+      "passed": true
+    },
+    {
+      "scenario": "Extreme income: robust bands",
+      "description": "Extreme value retained in review",
+      "passed": true
+    },
+    {
+      "scenario": "Extreme income: robust bands",
+      "description": "Median Current monthly income = 5500",
+      "passed": true
+    },
+    {
+      "scenario": "Unfamiliar measurements: segment and association",
+      "description": "Sequential ordinal inferred from values",
+      "passed": true
+    },
+    {
+      "scenario": "Unfamiliar measurements: segment and association",
+      "description": "Fallback group filter",
+      "passed": true
+    },
+    {
+      "scenario": "Unfamiliar measurements: segment and association",
+      "description": "Known exact association",
+      "passed": true
+    },
+    {
+      "scenario": "Unfamiliar measurements: segment and association",
+      "description": "Segment analysis",
+      "passed": true
+    },
+    {
+      "scenario": "Unfamiliar measurements: segment and association",
+      "description": "No causal claim",
+      "passed": true
+    },
+    {
+      "scenario": "Workbook relationships: no automatic join",
+      "description": "Candidate cardinality",
+      "passed": true
+    },
+    {
+      "scenario": "Workbook relationships: no automatic join",
+      "description": "No silent row multiplication",
+      "passed": true
+    },
+    {
+      "scenario": "Adversarial dashboard critic",
+      "description": "Invalid percentage and metadata removed",
+      "passed": true
+    },
+    {
+      "scenario": "Adversarial dashboard critic",
+      "description": "Duplicate, empty, metadata and incorrect recomputation rejected",
+      "passed": true
+    },
+    {
+      "scenario": "Adversarial dashboard critic",
+      "description": "All six injected defects accounted for",
+      "passed": true
+    }
+  ],
+  "passed": 37,
+  "total": 37,
+  "scenarios": 10,
+  "independentProfessionalReview": false,
+  "limitations": "Synthetic analyst-authored reference fixtures and screenshot aggregate reconstruction; not unseen professional dashboards or independent real-world benchmark. Results measure these expectations only."
+}
