@@ -1,0 +1,829 @@
+{
+  "policy": {
+    "threshold": 0.45,
+    "margin": 0.12,
+    "minSupport": 2
+  },
+  "trials": [
+    {
+      "policy": {
+        "threshold": 0.45,
+        "margin": 0.12,
+        "minSupport": 2
+      },
+      "total": 84,
+      "accepted": 83,
+      "correct": 83,
+      "precision": 1
+    },
+    {
+      "policy": {
+        "threshold": 0.55,
+        "margin": 0.12,
+        "minSupport": 2
+      },
+      "total": 84,
+      "accepted": 83,
+      "correct": 83,
+      "precision": 1
+    },
+    {
+      "policy": {
+        "threshold": 0.65,
+        "margin": 0.12,
+        "minSupport": 2
+      },
+      "total": 84,
+      "accepted": 83,
+      "correct": 83,
+      "precision": 1
+    },
+    {
+      "policy": {
+        "threshold": 0.75,
+        "margin": 0.12,
+        "minSupport": 2
+      },
+      "total": 84,
+      "accepted": 82,
+      "correct": 82,
+      "precision": 1
+    },
+    {
+      "policy": {
+        "threshold": 0.85,
+        "margin": 0.12,
+        "minSupport": 2
+      },
+      "total": 84,
+      "accepted": 73,
+      "correct": 73,
+      "precision": 1
+    },
+    {
+      "policy": {
+        "threshold": 0.92,
+        "margin": 0.12,
+        "minSupport": 2
+      },
+      "total": 84,
+      "accepted": 54,
+      "correct": 54,
+      "precision": 1
+    },
+    {
+      "policy": {
+        "threshold": 0.97,
+        "margin": 0.12,
+        "minSupport": 2
+      },
+      "total": 84,
+      "accepted": 39,
+      "correct": 39,
+      "precision": 1
+    }
+  ],
+  "cases": [
+    {
+      "family": "olist",
+      "kind": "clean",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "reordered",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "case_and_punctuation",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "missing_columns",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "noise",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "abbreviations",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "damaged_headers",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "clean",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "reordered",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "case_and_punctuation",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "missing_columns",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "noise",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "abbreviations",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "olist",
+      "kind": "damaged_headers",
+      "expected": "sales",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "oulad",
+      "kind": "clean",
+      "expected": "education",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "oulad",
+      "kind": "reordered",
+      "expected": "education",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "oulad",
+      "kind": "case_and_punctuation",
+      "expected": "education",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "oulad",
+      "kind": "missing_columns",
+      "expected": "education",
+      "baseline": "general",
+      "predicted": "education"
+    },
+    {
+      "family": "oulad",
+      "kind": "noise",
+      "expected": "education",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "oulad",
+      "kind": "abbreviations",
+      "expected": "education",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "oulad",
+      "kind": "damaged_headers",
+      "expected": "education",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "oulad",
+      "kind": "clean",
+      "expected": "education",
+      "baseline": "education",
+      "predicted": "education"
+    },
+    {
+      "family": "oulad",
+      "kind": "reordered",
+      "expected": "education",
+      "baseline": "education",
+      "predicted": "education"
+    },
+    {
+      "family": "oulad",
+      "kind": "case_and_punctuation",
+      "expected": "education",
+      "baseline": "education",
+      "predicted": "education"
+    },
+    {
+      "family": "oulad",
+      "kind": "missing_columns",
+      "expected": "education",
+      "baseline": "general",
+      "predicted": "education"
+    },
+    {
+      "family": "oulad",
+      "kind": "noise",
+      "expected": "education",
+      "baseline": "education",
+      "predicted": "education"
+    },
+    {
+      "family": "oulad",
+      "kind": "abbreviations",
+      "expected": "education",
+      "baseline": "general",
+      "predicted": "education"
+    },
+    {
+      "family": "oulad",
+      "kind": "damaged_headers",
+      "expected": "education",
+      "baseline": "general",
+      "predicted": "education"
+    },
+    {
+      "family": "diabetes130",
+      "kind": "clean",
+      "expected": "healthcare",
+      "baseline": "healthcare",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "diabetes130",
+      "kind": "reordered",
+      "expected": "healthcare",
+      "baseline": "healthcare",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "diabetes130",
+      "kind": "case_and_punctuation",
+      "expected": "healthcare",
+      "baseline": "healthcare",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "diabetes130",
+      "kind": "missing_columns",
+      "expected": "healthcare",
+      "baseline": "healthcare",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "diabetes130",
+      "kind": "noise",
+      "expected": "healthcare",
+      "baseline": "healthcare",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "diabetes130",
+      "kind": "abbreviations",
+      "expected": "healthcare",
+      "baseline": "healthcare",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "diabetes130",
+      "kind": "damaged_headers",
+      "expected": "healthcare",
+      "baseline": "healthcare",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "credit-default",
+      "kind": "clean",
+      "expected": "finance",
+      "baseline": "finance",
+      "predicted": "finance"
+    },
+    {
+      "family": "credit-default",
+      "kind": "reordered",
+      "expected": "finance",
+      "baseline": "finance",
+      "predicted": "finance"
+    },
+    {
+      "family": "credit-default",
+      "kind": "case_and_punctuation",
+      "expected": "finance",
+      "baseline": "finance",
+      "predicted": "finance"
+    },
+    {
+      "family": "credit-default",
+      "kind": "missing_columns",
+      "expected": "finance",
+      "baseline": "finance",
+      "predicted": "finance"
+    },
+    {
+      "family": "credit-default",
+      "kind": "noise",
+      "expected": "finance",
+      "baseline": "finance",
+      "predicted": "finance"
+    },
+    {
+      "family": "credit-default",
+      "kind": "abbreviations",
+      "expected": "finance",
+      "baseline": "finance",
+      "predicted": "finance"
+    },
+    {
+      "family": "credit-default",
+      "kind": "damaged_headers",
+      "expected": "finance",
+      "baseline": "general",
+      "predicted": "finance"
+    },
+    {
+      "family": "nyc-attendance",
+      "kind": "clean",
+      "expected": "attendance",
+      "baseline": "attendance",
+      "predicted": "attendance"
+    },
+    {
+      "family": "nyc-attendance",
+      "kind": "reordered",
+      "expected": "attendance",
+      "baseline": "attendance",
+      "predicted": "attendance"
+    },
+    {
+      "family": "nyc-attendance",
+      "kind": "case_and_punctuation",
+      "expected": "attendance",
+      "baseline": "attendance",
+      "predicted": "attendance"
+    },
+    {
+      "family": "nyc-attendance",
+      "kind": "missing_columns",
+      "expected": "attendance",
+      "baseline": "attendance",
+      "predicted": "attendance"
+    },
+    {
+      "family": "nyc-attendance",
+      "kind": "noise",
+      "expected": "attendance",
+      "baseline": "attendance",
+      "predicted": "attendance"
+    },
+    {
+      "family": "nyc-attendance",
+      "kind": "abbreviations",
+      "expected": "attendance",
+      "baseline": "attendance",
+      "predicted": "attendance"
+    },
+    {
+      "family": "nyc-attendance",
+      "kind": "damaged_headers",
+      "expected": "attendance",
+      "baseline": "general",
+      "predicted": "education"
+    },
+    {
+      "family": "pmkvy",
+      "kind": "clean",
+      "expected": "livelihood",
+      "baseline": "general",
+      "predicted": "livelihood"
+    },
+    {
+      "family": "pmkvy",
+      "kind": "reordered",
+      "expected": "livelihood",
+      "baseline": "general",
+      "predicted": "livelihood"
+    },
+    {
+      "family": "pmkvy",
+      "kind": "case_and_punctuation",
+      "expected": "livelihood",
+      "baseline": "general",
+      "predicted": "livelihood"
+    },
+    {
+      "family": "pmkvy",
+      "kind": "missing_columns",
+      "expected": "livelihood",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "pmkvy",
+      "kind": "noise",
+      "expected": "livelihood",
+      "baseline": "general",
+      "predicted": "livelihood"
+    },
+    {
+      "family": "pmkvy",
+      "kind": "abbreviations",
+      "expected": "livelihood",
+      "baseline": "general",
+      "predicted": "livelihood"
+    },
+    {
+      "family": "pmkvy",
+      "kind": "damaged_headers",
+      "expected": "livelihood",
+      "baseline": "general",
+      "predicted": "livelihood"
+    },
+    {
+      "family": "student-sftp",
+      "kind": "clean",
+      "expected": "attendance",
+      "baseline": "general",
+      "predicted": "education"
+    },
+    {
+      "family": "student-sftp",
+      "kind": "reordered",
+      "expected": "attendance",
+      "baseline": "general",
+      "predicted": "education"
+    },
+    {
+      "family": "student-sftp",
+      "kind": "case_and_punctuation",
+      "expected": "attendance",
+      "baseline": "general",
+      "predicted": "education"
+    },
+    {
+      "family": "student-sftp",
+      "kind": "missing_columns",
+      "expected": "attendance",
+      "baseline": "general",
+      "predicted": "education"
+    },
+    {
+      "family": "student-sftp",
+      "kind": "noise",
+      "expected": "attendance",
+      "baseline": "general",
+      "predicted": "education"
+    },
+    {
+      "family": "student-sftp",
+      "kind": "abbreviations",
+      "expected": "attendance",
+      "baseline": "general",
+      "predicted": "attendance"
+    },
+    {
+      "family": "student-sftp",
+      "kind": "damaged_headers",
+      "expected": "attendance",
+      "baseline": "general",
+      "predicted": "education"
+    },
+    {
+      "family": "bike-sharing",
+      "kind": "clean",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "bike-sharing",
+      "kind": "reordered",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "bike-sharing",
+      "kind": "case_and_punctuation",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "bike-sharing",
+      "kind": "missing_columns",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "bike-sharing",
+      "kind": "noise",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "bike-sharing",
+      "kind": "abbreviations",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "bike-sharing",
+      "kind": "damaged_headers",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-weather",
+      "kind": "clean",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "unknown-weather",
+      "kind": "reordered",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "unknown-weather",
+      "kind": "case_and_punctuation",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "unknown-weather",
+      "kind": "missing_columns",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-weather",
+      "kind": "noise",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "unknown-weather",
+      "kind": "abbreviations",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "unknown-weather",
+      "kind": "damaged_headers",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "healthcare"
+    },
+    {
+      "family": "unknown-network",
+      "kind": "clean",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-network",
+      "kind": "reordered",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-network",
+      "kind": "case_and_punctuation",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-network",
+      "kind": "missing_columns",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-network",
+      "kind": "noise",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-network",
+      "kind": "abbreviations",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-network",
+      "kind": "damaged_headers",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-ambiguous",
+      "kind": "clean",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-ambiguous",
+      "kind": "reordered",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-ambiguous",
+      "kind": "case_and_punctuation",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-ambiguous",
+      "kind": "missing_columns",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-ambiguous",
+      "kind": "noise",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-ambiguous",
+      "kind": "abbreviations",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-ambiguous",
+      "kind": "damaged_headers",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-mixed",
+      "kind": "clean",
+      "expected": "general",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "unknown-mixed",
+      "kind": "reordered",
+      "expected": "general",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "unknown-mixed",
+      "kind": "case_and_punctuation",
+      "expected": "general",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "unknown-mixed",
+      "kind": "missing_columns",
+      "expected": "general",
+      "baseline": "general",
+      "predicted": "sales"
+    },
+    {
+      "family": "unknown-mixed",
+      "kind": "noise",
+      "expected": "general",
+      "baseline": "sales",
+      "predicted": "general"
+    },
+    {
+      "family": "unknown-mixed",
+      "kind": "abbreviations",
+      "expected": "general",
+      "baseline": "sales",
+      "predicted": "sales"
+    },
+    {
+      "family": "unknown-mixed",
+      "kind": "damaged_headers",
+      "expected": "general",
+      "baseline": "healthcare",
+      "predicted": "healthcare"
+    }
+  ],
+  "clean": {
+    "v1": {
+      "total": 14,
+      "correct": 10,
+      "accuracy": 0.7142857142857143,
+      "accepted": 7,
+      "acceptedCorrect": 6,
+      "selectivePrecision": 0.8571428571428571,
+      "knownCoverage": 0.6666666666666666,
+      "unknownRejected": 4,
+      "unknownTotal": 5
+    },
+    "v2": {
+      "total": 14,
+      "correct": 10,
+      "accuracy": 0.7142857142857143,
+      "accepted": 10,
+      "acceptedCorrect": 7,
+      "selectivePrecision": 0.7,
+      "knownCoverage": 0.8888888888888888,
+      "unknownRejected": 3,
+      "unknownTotal": 5
+    }
+  },
+  "stress": {
+    "v1": {
+      "total": 98,
+      "correct": 66,
+      "accuracy": 0.673469387755102,
+      "accepted": 43,
+      "acceptedCorrect": 37,
+      "selectivePrecision": 0.8604651162790697,
+      "knownCoverage": 0.5873015873015873,
+      "unknownRejected": 29,
+      "unknownTotal": 35
+    },
+    "v2": {
+      "total": 98,
+      "correct": 72,
+      "accuracy": 0.7346938775510204,
+      "accepted": 68,
+      "acceptedCorrect": 49,
+      "selectivePrecision": 0.7205882352941176,
+      "knownCoverage": 0.8888888888888888,
+      "unknownRejected": 23,
+      "unknownTotal": 35
+    }
+  },
+  "releaseGate": {
+    "target": 0.99,
+    "minIndependentTables": 300,
+    "minKnownCoverage": 0.8,
+    "passed": false
+  },
+  "limitations": "Small documented-schema evaluation. Perturbations are correlated; do not count them as independent. Source-grouped cross-validation excludes each added family; base model corpus remains in training. Unknown authored cases are not representative. No guarantee of 99%."
+}
