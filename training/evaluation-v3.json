@@ -1,0 +1,297 @@
+{
+  "modelSummary": {
+    "trainingExamples": 80,
+    "profileTrainingExamples": 28,
+    "rowsProfiled": 2341
+  },
+  "policy": {
+    "threshold": 0.5,
+    "margin": 0.18,
+    "minSupport": 2
+  },
+  "devTrials": [
+    {
+      "policy": {
+        "threshold": 0.5,
+        "margin": 0.18,
+        "minSupport": 2
+      },
+      "total": 28,
+      "correct": 6,
+      "accuracy": 0.21428571428571427,
+      "accepted": 2,
+      "acceptedCorrect": 2,
+      "precision": 1,
+      "knownCoverage": 0.08333333333333333,
+      "unknownRejection": 1
+    },
+    {
+      "policy": {
+        "threshold": 0.6,
+        "margin": 0.18,
+        "minSupport": 2
+      },
+      "total": 28,
+      "correct": 6,
+      "accuracy": 0.21428571428571427,
+      "accepted": 2,
+      "acceptedCorrect": 2,
+      "precision": 1,
+      "knownCoverage": 0.08333333333333333,
+      "unknownRejection": 1
+    },
+    {
+      "policy": {
+        "threshold": 0.7,
+        "margin": 0.18,
+        "minSupport": 2
+      },
+      "total": 28,
+      "correct": 6,
+      "accuracy": 0.21428571428571427,
+      "accepted": 2,
+      "acceptedCorrect": 2,
+      "precision": 1,
+      "knownCoverage": 0.08333333333333333,
+      "unknownRejection": 1
+    },
+    {
+      "policy": {
+        "threshold": 0.8,
+        "margin": 0.18,
+        "minSupport": 2
+      },
+      "total": 28,
+      "correct": 6,
+      "accuracy": 0.21428571428571427,
+      "accepted": 2,
+      "acceptedCorrect": 2,
+      "precision": 1,
+      "knownCoverage": 0.08333333333333333,
+      "unknownRejection": 1
+    },
+    {
+      "policy": {
+        "threshold": 0.9,
+        "margin": 0.18,
+        "minSupport": 2
+      },
+      "total": 28,
+      "correct": 6,
+      "accuracy": 0.21428571428571427,
+      "accepted": 2,
+      "acceptedCorrect": 2,
+      "precision": 1,
+      "knownCoverage": 0.08333333333333333,
+      "unknownRejection": 1
+    },
+    {
+      "policy": {
+        "threshold": 0.95,
+        "margin": 0.18,
+        "minSupport": 2
+      },
+      "total": 28,
+      "correct": 6,
+      "accuracy": 0.21428571428571427,
+      "accepted": 2,
+      "acceptedCorrect": 2,
+      "precision": 1,
+      "knownCoverage": 0.08333333333333333,
+      "unknownRejection": 1
+    }
+  ],
+  "development": {
+    "policy": {
+      "threshold": 0.5,
+      "margin": 0.18,
+      "minSupport": 2
+    },
+    "total": 28,
+    "correct": 6,
+    "accuracy": 0.21428571428571427,
+    "accepted": 2,
+    "acceptedCorrect": 2,
+    "precision": 1,
+    "knownCoverage": 0.08333333333333333,
+    "unknownRejection": 1
+  },
+  "holdout": {
+    "cases": [
+      {
+        "family": "grocery-discounts",
+        "expected": "sales",
+        "v2": "sales",
+        "v3": "sales",
+        "headersOnly": "sales"
+      },
+      {
+        "family": "ISLR-default",
+        "expected": "finance",
+        "v2": "finance",
+        "v3": "finance",
+        "headersOnly": "finance"
+      },
+      {
+        "family": "SF-hospital-capacity",
+        "expected": "healthcare",
+        "v2": "general",
+        "v3": "general",
+        "headersOnly": "general"
+      },
+      {
+        "family": "plant-co2",
+        "expected": "general",
+        "v2": "general",
+        "v3": "general",
+        "headersOnly": "general"
+      },
+      {
+        "family": "motor-trend",
+        "expected": "general",
+        "v2": "general",
+        "v3": "general",
+        "headersOnly": "general"
+      },
+      {
+        "family": "Tennessee-STAR",
+        "expected": "education",
+        "v2": "general",
+        "v3": "education",
+        "headersOnly": "education"
+      },
+      {
+        "family": "UCI-work-absence",
+        "expected": "attendance",
+        "v2": "attendance",
+        "v3": "attendance",
+        "headersOnly": "attendance"
+      },
+      {
+        "family": "student-attendance-hase",
+        "expected": "attendance",
+        "v2": "education",
+        "v3": "education",
+        "headersOnly": "education"
+      }
+    ],
+    "v2": {
+      "total": 8,
+      "correct": 5,
+      "accuracy": 0.625,
+      "accepted": 4,
+      "acceptedCorrect": 3,
+      "precision": 0.75,
+      "knownCoverage": 0.6666666666666666,
+      "unknownRejection": 1
+    },
+    "v3": {
+      "total": 8,
+      "correct": 6,
+      "accuracy": 0.75,
+      "accepted": 5,
+      "acceptedCorrect": 4,
+      "precision": 0.8,
+      "knownCoverage": 0.8333333333333334,
+      "unknownRejection": 1
+    },
+    "headersOnly": {
+      "total": 8,
+      "correct": 6,
+      "accuracy": 0.75,
+      "accepted": 5,
+      "acceptedCorrect": 4,
+      "precision": 0.8,
+      "knownCoverage": 0.8333333333333334,
+      "unknownRejection": 1
+    }
+  },
+  "priorRegression": {
+    "cases": [
+      {
+        "family": "ISLR-Carseats",
+        "expected": "sales",
+        "v2": "sales",
+        "v3": "general"
+      },
+      {
+        "family": "ISLR-College",
+        "expected": "education",
+        "v2": "general",
+        "v3": "general"
+      },
+      {
+        "family": "Apple-market-data",
+        "expected": "finance",
+        "v2": "finance",
+        "v3": "finance"
+      },
+      {
+        "family": "Apple-market-data",
+        "expected": "finance",
+        "v2": "general",
+        "v3": "general"
+      },
+      {
+        "family": "Pima-diabetes",
+        "expected": "healthcare",
+        "v2": "healthcare",
+        "v3": "healthcare"
+      },
+      {
+        "family": "US-agriculture",
+        "expected": "general",
+        "v2": "general",
+        "v3": "general"
+      },
+      {
+        "family": "Palmer-penguins",
+        "expected": "general",
+        "v2": "general",
+        "v3": "general"
+      },
+      {
+        "family": "NYC-taxi",
+        "expected": "general",
+        "v2": "general",
+        "v3": "general"
+      },
+      {
+        "family": "air-passengers",
+        "expected": "general",
+        "v2": "general",
+        "v3": "general"
+      },
+      {
+        "family": "exercise-study",
+        "expected": "general",
+        "v2": "general",
+        "v3": "general"
+      }
+    ],
+    "v2": {
+      "total": 10,
+      "correct": 8,
+      "accuracy": 0.8,
+      "accepted": 3,
+      "acceptedCorrect": 3,
+      "precision": 1,
+      "knownCoverage": 0.6,
+      "unknownRejection": 1
+    },
+    "v3": {
+      "total": 10,
+      "correct": 7,
+      "accuracy": 0.7,
+      "accepted": 2,
+      "acceptedCorrect": 2,
+      "precision": 1,
+      "knownCoverage": 0.4,
+      "unknownRejection": 1
+    }
+  },
+  "releaseGate": {
+    "passed": false,
+    "reason": "Insufficient independent, representative test families; no production replacement."
+  }
+}
