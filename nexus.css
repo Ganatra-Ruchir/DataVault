@@ -20,3 +20,36 @@ body{background:radial-gradient(ellipse at 15% 0%,#202020 0%,transparent 38%),ra
 .semantic-charts .survey-wide{grid-column:1/-1}.survey-stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:12px;align-content:start}.survey-legend{display:flex;gap:12px;flex-wrap:wrap;grid-column:1/-1;font-size:12px}.survey-question{display:grid;gap:6px;align-content:start;padding:12px;border:1px solid #474747;border-radius:8px;background:#171717}.survey-question h3{font-size:12px;line-height:1.45}.survey-question svg{width:100%;max-height:none!important;border-radius:4px}.survey-question small{font-size:11px;line-height:1.5}.column-chart{overflow-x:auto;min-width:0}.column-chart svg{width:100%;min-width:320px;max-height:none!important}.semantic-charts .chart{min-height:200px}.semantic-kpis{grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr))}
 
 .question-details{padding:14px}.question-details summary,.chart-key summary{cursor:pointer;font-weight:650}.question-details[open] summary{margin-bottom:14px}.survey-comparison{grid-column:span 2}.chart-key{margin-top:8px;color:var(--muted);font-size:12px}.chart-key p{margin:6px 0}.column-chart{max-width:100%;overflow-x:auto}.column-chart svg{display:block}.semantic-charts{grid-template-columns:repeat(2,minmax(0,1fr))}.survey-comparison{grid-column:1/-1}@media(max-width:800px){.semantic-charts{grid-template-columns:1fr}}
+
+/* Sashakt compact dashboard design contract — final layout overrides. */
+:root{--dash-gap:10px;--dash-pad:12px}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:13px}
+header{padding:9px 14px;gap:18px} .brand{font-size:20px}nav a{padding:7px 10px}
+main{width:100%;max-width:none;padding:10px 12px 16px}
+.toolbar{gap:8px;margin-bottom:8px}button,select{padding:7px 10px}
+.scope-bar{padding:8px 10px;gap:10px;margin-bottom:8px}.scope-fields{gap:8px}.scope-fields label{flex:0 1 190px;min-width:110px}.scope-fields select{min-width:0}
+.semantic-section{gap:var(--dash-gap);margin-bottom:8px}.semantic-head{padding:0 0 2px}.semantic-head h2{font-size:18px}
+.card{border-radius:9px;padding:var(--dash-pad)}
+.semantic-kpis{gap:var(--dash-gap);grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));align-items:stretch}
+.semantic-kpis .kpi{min-height:72px;padding:10px 12px;display:flex;flex-direction:column;justify-content:center}
+.kpi h3{font-size:12px;line-height:1.25;margin-bottom:5px}.kpi strong{font-size:clamp(21px,1.7vw,29px);line-height:1.15;letter-spacing:-.5px}
+.semantic-charts{gap:var(--dash-gap);grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;grid-auto-rows:auto}
+.semantic-charts .chart{min-height:0;height:auto;gap:10px;padding:12px;justify-content:flex-start;overflow:hidden}
+.semantic-charts .chart h2{font-size:14px;line-height:1.35}
+.semantic-charts .chart .bars{gap:6px;margin:0;flex:0 0 auto}
+.semantic-charts .barrow{grid-template-columns:minmax(95px,1.12fr) minmax(40px,1.3fr) minmax(28px,auto);gap:8px;font-size:11px;line-height:1.3}
+.semantic-charts .track{height:9px}.semantic-charts .barrow strong{font-variant-numeric:tabular-nums}
+.semantic-charts .chart svg,.semantic-charts .column-chart svg{height:180px;width:100%;max-height:180px!important;min-height:0;display:block}
+.semantic-charts .column-chart{min-width:0;max-width:100%;overflow-x:auto}
+.semantic-charts .chart-line svg{height:176px;max-height:176px!important}
+.semantic-charts .chart-donut .donut-layout{flex:1;min-height:126px;align-content:center}
+.semantic-charts .chart-donut .donut{width:112px;height:112px}.semantic-charts .chart-donut .donut div{width:76px;height:76px}
+.semantic-charts .wide-chart,.semantic-charts .survey-comparison,.semantic-charts .survey-wide{grid-column:1/-1}
+.semantic-charts .chart:only-child{grid-column:1/-1}
+.semantic-charts .chart:last-child:nth-child(odd){grid-column:1/-1}
+.group-horizontal{display:grid;gap:8px}.series-legend{display:flex;gap:14px;font-size:11px;color:var(--muted)}.group-horizontal-row{display:grid;grid-template-columns:minmax(110px,1fr) minmax(0,2fr);align-items:center;gap:12px}.group-name{font-size:11px;overflow-wrap:anywhere}.group-series{display:grid;gap:3px}.group-series-line{display:grid;grid-template-columns:1fr 35px;align-items:center;gap:8px;font-size:11px}
+#insights-card .insight{font-size:12px;padding:6px 0}#insights-card .insight:last-child{border:0}
+#status:not(.error){font-size:11px;min-height:0;margin:5px 0 8px}#method-details,#explore-details{padding:7px 12px}
+@media(min-width:1600px){.semantic-kpis{grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr))}}
+@media(max-width:800px){main{padding:8px}.semantic-charts{grid-template-columns:1fr}.semantic-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.semantic-charts .chart svg,.semantic-charts .column-chart svg{height:165px;max-height:165px!important}.scope-fields label{flex:1 1 130px}.group-horizontal-row{grid-template-columns:minmax(85px,1fr) minmax(0,1.3fr)}}
+@media print{.semantic-charts .chart{break-inside:avoid}.semantic-charts .chart svg text{fill:#222}.semantic-charts .chart svg{height:150px}}
