@@ -1,0 +1,12 @@
+[
+  {
+    "domain": "general",
+    "family": "example-family",
+    "url": "https://raw.githubusercontent.com/OWNER/REPO/COMMIT/example.csv",
+    "license": "REPLACE_WITH_VERIFIED_LICENSE",
+    "licenseUrl": "https://example.com/license",
+    "licenseReviewed": false,
+    "containsPersonalData": true,
+    "partition": "train"
+  }
+]
