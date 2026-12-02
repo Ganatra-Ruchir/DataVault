@@ -1,0 +1,13 @@
+{
+  "holdoutFamilies": [
+    "UCI-work-absence",
+    "grocery-discounts",
+    "ISLR-default",
+    "SF-hospital-capacity",
+    "Tennessee-STAR",
+    "motor-trend",
+    "plant-co2",
+    "student-attendance-hase"
+  ],
+  "notes": "Only aggregate column profiles retained. Public table labels are provisional, some portfolio samples are explicitly synthetic or origin-unverified. Sample is first 100 physical data lines, not random. R datasets license and source-specific redistribution rights require review."
+}
