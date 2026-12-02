@@ -1,0 +1,358 @@
+{
+  "trainingExamples": 95,
+  "algorithms": 12,
+  "metrics": [
+    {
+      "algorithm": "logistic",
+      "correct": 7,
+      "total": 14,
+      "accuracy": 0.5,
+      "accepted": 8,
+      "precision": 0.625
+    },
+    {
+      "algorithm": "contrastiveNB",
+      "correct": 7,
+      "total": 14,
+      "accuracy": 0.5,
+      "accepted": 7,
+      "precision": 0.7142857142857143
+    },
+    {
+      "algorithm": "knn",
+      "correct": 6,
+      "total": 14,
+      "accuracy": 0.42857142857142855,
+      "accepted": 6,
+      "precision": 0.6666666666666666
+    },
+    {
+      "algorithm": "ensemble",
+      "correct": 7,
+      "total": 14,
+      "accuracy": 0.5,
+      "accepted": 7,
+      "precision": 0.7142857142857143
+    },
+    {
+      "algorithm": "centroid",
+      "correct": 7,
+      "total": 14,
+      "accuracy": 0.5,
+      "accepted": 7,
+      "precision": 0.7142857142857143
+    },
+    {
+      "algorithm": "multinomialNB",
+      "correct": 7,
+      "total": 14,
+      "accuracy": 0.5,
+      "accepted": 9,
+      "precision": 0.5555555555555556
+    },
+    {
+      "algorithm": "bernoulliNB",
+      "correct": 3,
+      "total": 14,
+      "accuracy": 0.21428571428571427,
+      "accepted": 1,
+      "precision": 1
+    },
+    {
+      "algorithm": "averagedPerceptron",
+      "correct": 4,
+      "total": 14,
+      "accuracy": 0.2857142857142857,
+      "accepted": 2,
+      "precision": 1
+    },
+    {
+      "algorithm": "linearSVM",
+      "correct": 7,
+      "total": 14,
+      "accuracy": 0.5,
+      "accepted": 9,
+      "precision": 0.5555555555555556
+    },
+    {
+      "algorithm": "ridgeSGD",
+      "correct": 7,
+      "total": 14,
+      "accuracy": 0.5,
+      "accepted": 9,
+      "precision": 0.5555555555555556
+    },
+    {
+      "algorithm": "gaussianNB",
+      "correct": 8,
+      "total": 14,
+      "accuracy": 0.5714285714285714,
+      "accepted": 9,
+      "precision": 0.6666666666666666
+    },
+    {
+      "algorithm": "cosinePrototypeEnsemble",
+      "correct": 7,
+      "total": 14,
+      "accuracy": 0.5,
+      "accepted": 9,
+      "precision": 0.5555555555555556
+    }
+  ],
+  "cases": [
+    {
+      "family": "schooldays",
+      "expected": "attendance",
+      "results": {
+        "logistic": "education",
+        "contrastiveNB": "education",
+        "knn": "general",
+        "ensemble": "general",
+        "centroid": "education",
+        "multinomialNB": "education",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "general",
+        "linearSVM": "education",
+        "ridgeSGD": "education",
+        "gaussianNB": "education",
+        "cosinePrototypeEnsemble": "education"
+      }
+    },
+    {
+      "family": "Belgium-wages",
+      "expected": "livelihood",
+      "results": {
+        "logistic": "livelihood",
+        "contrastiveNB": "livelihood",
+        "knn": "livelihood",
+        "ensemble": "livelihood",
+        "centroid": "livelihood",
+        "multinomialNB": "livelihood",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "livelihood",
+        "linearSVM": "livelihood",
+        "ridgeSGD": "livelihood",
+        "gaussianNB": "livelihood",
+        "cosinePrototypeEnsemble": "livelihood"
+      }
+    },
+    {
+      "family": "training-treatment",
+      "expected": "livelihood",
+      "results": {
+        "logistic": "livelihood",
+        "contrastiveNB": "livelihood",
+        "knn": "livelihood",
+        "ensemble": "livelihood",
+        "centroid": "livelihood",
+        "multinomialNB": "livelihood",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "livelihood",
+        "linearSVM": "livelihood",
+        "ridgeSGD": "livelihood",
+        "gaussianNB": "livelihood",
+        "cosinePrototypeEnsemble": "livelihood"
+      }
+    },
+    {
+      "family": "UK-employment",
+      "expected": "livelihood",
+      "results": {
+        "logistic": "livelihood",
+        "contrastiveNB": "livelihood",
+        "knn": "livelihood",
+        "ensemble": "livelihood",
+        "centroid": "livelihood",
+        "multinomialNB": "livelihood",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "general",
+        "linearSVM": "livelihood",
+        "ridgeSGD": "livelihood",
+        "gaussianNB": "livelihood",
+        "cosinePrototypeEnsemble": "livelihood"
+      }
+    },
+    {
+      "family": "Grinnell-housing",
+      "expected": "sales",
+      "results": {
+        "logistic": "sales",
+        "contrastiveNB": "sales",
+        "knn": "sales",
+        "ensemble": "sales",
+        "centroid": "sales",
+        "multinomialNB": "sales",
+        "bernoulliNB": "sales",
+        "averagedPerceptron": "general",
+        "linearSVM": "sales",
+        "ridgeSGD": "sales",
+        "gaussianNB": "sales",
+        "cosinePrototypeEnsemble": "sales"
+      }
+    },
+    {
+      "family": "AU-retail",
+      "expected": "sales",
+      "results": {
+        "logistic": "general",
+        "contrastiveNB": "general",
+        "knn": "general",
+        "ensemble": "general",
+        "centroid": "general",
+        "multinomialNB": "education",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "general",
+        "linearSVM": "education",
+        "ridgeSGD": "education",
+        "gaussianNB": "livelihood",
+        "cosinePrototypeEnsemble": "education"
+      }
+    },
+    {
+      "family": "SP-market",
+      "expected": "finance",
+      "results": {
+        "logistic": "general",
+        "contrastiveNB": "general",
+        "knn": "general",
+        "ensemble": "general",
+        "centroid": "general",
+        "multinomialNB": "general",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "general",
+        "linearSVM": "general",
+        "ridgeSGD": "general",
+        "gaussianNB": "general",
+        "cosinePrototypeEnsemble": "general"
+      }
+    },
+    {
+      "family": "loan-application",
+      "expected": "finance",
+      "results": {
+        "logistic": "sales",
+        "contrastiveNB": "general",
+        "knn": "sales",
+        "ensemble": "sales",
+        "centroid": "sales",
+        "multinomialNB": "sales",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "general",
+        "linearSVM": "sales",
+        "ridgeSGD": "sales",
+        "gaussianNB": "finance",
+        "cosinePrototypeEnsemble": "attendance"
+      }
+    },
+    {
+      "family": "Duke-GPA",
+      "expected": "education",
+      "results": {
+        "logistic": "general",
+        "contrastiveNB": "general",
+        "knn": "general",
+        "ensemble": "general",
+        "centroid": "general",
+        "multinomialNB": "general",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "general",
+        "linearSVM": "general",
+        "ridgeSGD": "general",
+        "gaussianNB": "general",
+        "cosinePrototypeEnsemble": "general"
+      }
+    },
+    {
+      "family": "London-exam",
+      "expected": "education",
+      "results": {
+        "logistic": "education",
+        "contrastiveNB": "education",
+        "knn": "general",
+        "ensemble": "education",
+        "centroid": "education",
+        "multinomialNB": "education",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "general",
+        "linearSVM": "education",
+        "ridgeSGD": "education",
+        "gaussianNB": "education",
+        "cosinePrototypeEnsemble": "education"
+      }
+    },
+    {
+      "family": "DoctorContacts",
+      "expected": "healthcare",
+      "results": {
+        "logistic": "livelihood",
+        "contrastiveNB": "livelihood",
+        "knn": "livelihood",
+        "ensemble": "livelihood",
+        "centroid": "general",
+        "multinomialNB": "livelihood",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "general",
+        "linearSVM": "livelihood",
+        "ridgeSGD": "livelihood",
+        "gaussianNB": "livelihood",
+        "cosinePrototypeEnsemble": "livelihood"
+      }
+    },
+    {
+      "family": "Cushings",
+      "expected": "healthcare",
+      "results": {
+        "logistic": "general",
+        "contrastiveNB": "general",
+        "knn": "general",
+        "ensemble": "general",
+        "centroid": "general",
+        "multinomialNB": "general",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "general",
+        "linearSVM": "general",
+        "ridgeSGD": "general",
+        "gaussianNB": "general",
+        "cosinePrototypeEnsemble": "general"
+      }
+    },
+    {
+      "family": "Gibraltar-weather",
+      "expected": "general",
+      "results": {
+        "logistic": "general",
+        "contrastiveNB": "general",
+        "knn": "general",
+        "ensemble": "general",
+        "centroid": "general",
+        "multinomialNB": "general",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "general",
+        "linearSVM": "general",
+        "ridgeSGD": "general",
+        "gaussianNB": "general",
+        "cosinePrototypeEnsemble": "general"
+      }
+    },
+    {
+      "family": "temperature-carbon",
+      "expected": "general",
+      "results": {
+        "logistic": "general",
+        "contrastiveNB": "general",
+        "knn": "general",
+        "ensemble": "general",
+        "centroid": "general",
+        "multinomialNB": "general",
+        "bernoulliNB": "general",
+        "averagedPerceptron": "general",
+        "linearSVM": "general",
+        "ridgeSGD": "general",
+        "gaussianNB": "general",
+        "cosinePrototypeEnsemble": "general"
+      }
+    }
+  ],
+  "releaseGate": false,
+  "limitations": "Reused V4 regression holdout, small provisional dataset-family labels; no fresh independent 99% test. Fixed shared rejection thresholds are not calibrated for each classifier. Research only."
+}
