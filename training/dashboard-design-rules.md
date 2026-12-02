@@ -1,0 +1,6 @@
+# Dashboard design intelligence — Sashakt-derived rules
+Read-only references (actual HTML source inspected):
+- https://github.com/Ganatra-Ruchir/Sashakt_Dashboard/blob/main/index.html — FY, quarter, location, sector reach and activities.
+- https://github.com/Ganatra-Ruchir/Sashakt-Salon-Dashboard-/blob/main/index.html — center, batch, year, month; income vs expense and target, client visits, alumni, paired before/after income.
+- https://github.com/Ganatra-Ruchir/sashakt-diva-studio-dashboard/blob/main/index.html — center, year, batch, month; production, work type, income per item, regular/alumni/OJT groups.
+Nexus transfers field/metric/layout rules, not source records, counts, brand colors or organization-specific formulas. These are authored analytical rules, not a retrained ML classifier. No beneficiary-level data is copied. The dashboard detects supported fields, generates independent top-of-dashboard scope filters and recomputes all analyses over their intersection. Numeric sums are explicitly recorded totals, not audited unique reach or profit. Before/after compares matched rows, not necessarily matched distinct people. Targets may be nonadditive. Monthly trends need explicit ISO dates or year-month values. Incomplete/ambiguous data still requires review. No 99% accuracy claim. Run node --test tests/layout-intelligence.test.cjs.
