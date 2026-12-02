@@ -1,0 +1,1849 @@
+[
+  {
+    "domain": "general",
+    "family": "airquality",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/datasets/airquality.csv",
+    "blobSha": "4d09b4489e44c323e44a75c2af9187cb2ca631eb",
+    "headers": [
+      "rownames",
+      "Ozone",
+      "Solar.R",
+      "Wind",
+      "Temp",
+      "Month",
+      "Day"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.01,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Ozone",
+        "missing": 31,
+        "distinctRatio": 0.75,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.014492753623188406,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Solar.R",
+        "missing": 7,
+        "distinctRatio": 0.89,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Wind",
+        "missing": 0,
+        "distinctRatio": 0.27,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Temp",
+        "missing": 0,
+        "distinctRatio": 0.34,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Month",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Day",
+        "missing": 0,
+        "distinctRatio": 0.31,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.04,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "plant-co2",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/datasets/CO2.csv",
+    "blobSha": "f9a511c163754fa70e18d10522f85aaa20ea2701",
+    "headers": [
+      "rownames",
+      "time",
+      "value"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.01,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "time",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "value",
+        "missing": 0,
+        "distinctRatio": 0.97,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "motor-trend",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/datasets/mtcars.csv",
+    "blobSha": "6bb1f908c4b680e73c86111d8cca0b6e2d3769ec",
+    "headers": [
+      "rownames",
+      "mpg",
+      "cyl",
+      "disp",
+      "hp",
+      "drat",
+      "wt",
+      "qsec",
+      "vs",
+      "am",
+      "gear",
+      "carb"
+    ],
+    "rowsProfiled": 32,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mpg",
+        "missing": 0,
+        "distinctRatio": 0.78,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "cyl",
+        "missing": 0,
+        "distinctRatio": 0.09,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "disp",
+        "missing": 0,
+        "distinctRatio": 0.84,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "hp",
+        "missing": 0,
+        "distinctRatio": 0.69,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "drat",
+        "missing": 0,
+        "distinctRatio": 0.69,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "wt",
+        "missing": 0,
+        "distinctRatio": 0.91,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "qsec",
+        "missing": 0,
+        "distinctRatio": 0.94,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "vs",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "am",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gear",
+        "missing": 0,
+        "distinctRatio": 0.09,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "carb",
+        "missing": 0,
+        "distinctRatio": 0.19,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.21875,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "iris",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/datasets/iris.csv",
+    "blobSha": "6bdc84d818617747b6882ce6ef384c2f92bafcd5",
+    "headers": [
+      "rownames",
+      "Sepal.Length",
+      "Sepal.Width",
+      "Petal.Length",
+      "Petal.Width",
+      "Species"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.01,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Sepal.Length",
+        "missing": 0,
+        "distinctRatio": 0.28,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Sepal.Width",
+        "missing": 0,
+        "distinctRatio": 0.23,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Petal.Length",
+        "missing": 0,
+        "distinctRatio": 0.28,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.01,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Petal.Width",
+        "missing": 0,
+        "distinctRatio": 0.15,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.07,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Species",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "black-cherry",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/datasets/trees.csv",
+    "blobSha": "8a7f656206670d02c95338c68d3b8afb769a199d",
+    "headers": [
+      "rownames",
+      "Girth",
+      "Height",
+      "Volume"
+    ],
+    "rowsProfiled": 31,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.03225806451612903,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Girth",
+        "missing": 0,
+        "distinctRatio": 0.87,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Height",
+        "missing": 0,
+        "distinctRatio": 0.68,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Volume",
+        "missing": 0,
+        "distinctRatio": 0.97,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "finance",
+    "family": "EU-stock-markets",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/datasets/EuStockMarkets.csv",
+    "blobSha": "a487f31ccd9f262fea1bcaa66b301e6aa38e22cb",
+    "headers": [
+      "rownames",
+      "DAX",
+      "SMI",
+      "CAC",
+      "FTSE"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.01,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "DAX",
+        "missing": 0,
+        "distinctRatio": 0.99,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "SMI",
+        "missing": 0,
+        "distinctRatio": 0.93,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "CAC",
+        "missing": 0,
+        "distinctRatio": 0.94,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "FTSE",
+        "missing": 0,
+        "distinctRatio": 0.96,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "chick-weight",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/datasets/ChickWeight.csv",
+    "blobSha": "870bf07b9753d1cef30e4b075ed34f8e96cb04ac",
+    "headers": [
+      "rownames",
+      "weight",
+      "Time",
+      "Chick",
+      "Diet"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.01,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "weight",
+        "missing": 0,
+        "distinctRatio": 0.73,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Time",
+        "missing": 0,
+        "distinctRatio": 0.12,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.09,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Chick",
+        "missing": 0,
+        "distinctRatio": 0.09,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.12,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Diet",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "healthcare",
+    "family": "tooth-growth-study",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/datasets/ToothGrowth.csv",
+    "blobSha": "0450c3808241a35f6e0ab169360268b9ece05cd1",
+    "headers": [
+      "rownames",
+      "len",
+      "supp",
+      "dose"
+    ],
+    "rowsProfiled": 60,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.016666666666666666,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "len",
+        "missing": 0,
+        "distinctRatio": 0.72,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "supp",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "dose",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.3333333333333333,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "healthcare",
+    "family": "lung-cancer-survival",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/survival/lung.csv",
+    "blobSha": "85581fbde57ec339a17ed8b1bd88acaa18e00145",
+    "headers": [
+      "rownames",
+      "dat"
+    ],
+    "rowsProfiled": 30,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.03333333333333333,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "dat",
+        "missing": 6,
+        "distinctRatio": 0.96,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "healthcare",
+    "family": "birth-weight",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/MASS/birthwt.csv",
+    "blobSha": "77cf30c721a3190e7b4ea19d9d7e7f27e6e9bcfd",
+    "headers": [
+      "rownames",
+      "low",
+      "age",
+      "lwt",
+      "race",
+      "smoke",
+      "ptl",
+      "ht",
+      "ui",
+      "ftv",
+      "bwt"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "low",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "age",
+        "missing": 0,
+        "distinctRatio": 0.21,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lwt",
+        "missing": 0,
+        "distinctRatio": 0.55,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "race",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.52,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "smoke",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ptl",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.96,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ht",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ui",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ftv",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.77,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "bwt",
+        "missing": 0,
+        "distinctRatio": 0.67,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "healthcare",
+    "family": "doctor-visits",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/AER/DoctorVisits.csv",
+    "blobSha": "d25a0cff1cb3589a12345aa747bf1a5d87180504",
+    "headers": [
+      "rownames",
+      "visits",
+      "gender",
+      "age",
+      "income",
+      "illness",
+      "reduced",
+      "health",
+      "private",
+      "freepoor",
+      "freerepat",
+      "nchronic",
+      "lchronic"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.01,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "visits",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.76,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gender",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "age",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "income",
+        "missing": 0,
+        "distinctRatio": 0.12,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.02,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "illness",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.42,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "reduced",
+        "missing": 0,
+        "distinctRatio": 0.11,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.65,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "health",
+        "missing": 0,
+        "distinctRatio": 0.11,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.65,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "private",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "freepoor",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "freerepat",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "nchronic",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lchronic",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "education",
+    "family": "California-schools",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/AER/CASchools.csv",
+    "blobSha": "046badbccf0f440e368abf25bf40fd932b283b74",
+    "headers": [
+      "rownames",
+      "district",
+      "school",
+      "county",
+      "grades",
+      "students",
+      "teachers",
+      "calworks",
+      "lunch",
+      "computer",
+      "expenditure",
+      "income",
+      "english",
+      "read",
+      "math"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.01,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "district",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "school",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "county",
+        "missing": 0,
+        "distinctRatio": 0.26,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "grades",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "students",
+        "missing": 0,
+        "distinctRatio": 0.98,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "teachers",
+        "missing": 0,
+        "distinctRatio": 0.97,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "calworks",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lunch",
+        "missing": 0,
+        "distinctRatio": 0.96,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "computer",
+        "missing": 0,
+        "distinctRatio": 0.86,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.03,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "expenditure",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "income",
+        "missing": 0,
+        "distinctRatio": 0.89,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "english",
+        "missing": 0,
+        "distinctRatio": 0.96,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.05,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "read",
+        "missing": 0,
+        "distinctRatio": 0.85,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "math",
+        "missing": 0,
+        "distinctRatio": 0.86,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "education",
+    "family": "Tennessee-STAR",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/AER/STAR.csv",
+    "blobSha": "a8961516aa6d792e9c2e717ab60d52bb97ea02e8",
+    "headers": [
+      "rownames",
+      "gender",
+      "ethnicity",
+      "birth",
+      "stark",
+      "star1",
+      "star2",
+      "star3",
+      "readk",
+      "read1",
+      "read2",
+      "read3",
+      "mathk",
+      "math1",
+      "math2",
+      "math3",
+      "lunchk",
+      "lunch1",
+      "lunch2",
+      "lunch3",
+      "schoolk",
+      "school1",
+      "school2",
+      "school3",
+      "degreek",
+      "degree1",
+      "degree2",
+      "degree3",
+      "ladderk",
+      "ladder1",
+      "ladder2",
+      "ladder3",
+      "experiencek",
+      "experience1",
+      "experience2",
+      "experience3",
+      "tethnicityk",
+      "tethnicity1",
+      "tethnicity2",
+      "tethnicity3",
+      "systemk",
+      "system1",
+      "system2",
+      "system3",
+      "schoolidk",
+      "schoolid1",
+      "schoolid2",
+      "schoolid3"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gender",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ethnicity",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "birth",
+        "missing": 1,
+        "distinctRatio": 0.1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "stark",
+        "missing": 49,
+        "distinctRatio": 0.06,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "star1",
+        "missing": 38,
+        "distinctRatio": 0.05,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "star2",
+        "missing": 41,
+        "distinctRatio": 0.05,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "star3",
+        "missing": 33,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "readk",
+        "missing": 51,
+        "distinctRatio": 0.69,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "read1",
+        "missing": 41,
+        "distinctRatio": 0.64,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "read2",
+        "missing": 50,
+        "distinctRatio": 0.66,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "read3",
+        "missing": 40,
+        "distinctRatio": 0.67,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mathk",
+        "missing": 51,
+        "distinctRatio": 0.45,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "math1",
+        "missing": 39,
+        "distinctRatio": 0.51,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "math2",
+        "missing": 50,
+        "distinctRatio": 0.76,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "math3",
+        "missing": 39,
+        "distinctRatio": 0.69,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lunchk",
+        "missing": 49,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lunch1",
+        "missing": 40,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lunch2",
+        "missing": 45,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lunch3",
+        "missing": 35,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "schoolk",
+        "missing": 49,
+        "distinctRatio": 0.08,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "school1",
+        "missing": 38,
+        "distinctRatio": 0.06,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "school2",
+        "missing": 41,
+        "distinctRatio": 0.07,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "school3",
+        "missing": 33,
+        "distinctRatio": 0.06,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "degreek",
+        "missing": 49,
+        "distinctRatio": 0.06,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "degree1",
+        "missing": 38,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "degree2",
+        "missing": 41,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "degree3",
+        "missing": 34,
+        "distinctRatio": 0.05,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ladderk",
+        "missing": 52,
+        "distinctRatio": 0.06,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ladder1",
+        "missing": 38,
+        "distinctRatio": 0.08,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ladder2",
+        "missing": 42,
+        "distinctRatio": 0.1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ladder3",
+        "missing": 34,
+        "distinctRatio": 0.09,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "experiencek",
+        "missing": 49,
+        "distinctRatio": 0.37,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.09803921568627451,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "experience1",
+        "missing": 38,
+        "distinctRatio": 0.39,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.11290322580645161,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "experience2",
+        "missing": 41,
+        "distinctRatio": 0.46,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.05084745762711865,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "experience3",
+        "missing": 34,
+        "distinctRatio": 0.41,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.030303030303030304,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "tethnicityk",
+        "missing": 49,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "tethnicity1",
+        "missing": 38,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "tethnicity2",
+        "missing": 41,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "tethnicity3",
+        "missing": 34,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "systemk",
+        "missing": 49,
+        "distinctRatio": 0.57,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.0196078431372549,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "system1",
+        "missing": 38,
+        "distinctRatio": 0.47,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.016129032258064516,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "system2",
+        "missing": 41,
+        "distinctRatio": 0.39,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "system3",
+        "missing": 33,
+        "distinctRatio": 0.36,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "schoolidk",
+        "missing": 49,
+        "distinctRatio": 0.76,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.0196078431372549,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "schoolid1",
+        "missing": 38,
+        "distinctRatio": 0.68,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.016129032258064516,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "schoolid2",
+        "missing": 41,
+        "distinctRatio": 0.66,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "schoolid3",
+        "missing": 33,
+        "distinctRatio": 0.63,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "education",
+    "family": "college-distance",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/AER/CollegeDistance.csv",
+    "blobSha": "658fc0b310f3dd919ed277a4706bd0f0fc3d4999",
+    "headers": [
+      "rownames",
+      "gender",
+      "ethnicity",
+      "score",
+      "fcollege",
+      "mcollege",
+      "home",
+      "urban",
+      "unemp",
+      "wage",
+      "distance",
+      "tuition",
+      "education",
+      "income",
+      "region"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.01,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gender",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ethnicity",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "score",
+        "missing": 0,
+        "distinctRatio": 0.98,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "fcollege",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mcollege",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "home",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "urban",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "unemp",
+        "missing": 0,
+        "distinctRatio": 0.14,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "wage",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "distance",
+        "missing": 0,
+        "distinctRatio": 0.11,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "tuition",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "education",
+        "missing": 0,
+        "distinctRatio": 0.07,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "income",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "region",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "sales",
+    "family": "AU-vehicle-sales",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/fpp3/aus_vehicle_sales.csv",
+    "blobSha": "6f3cf297e679c3dde579ced2146a2801028a90a5",
+    "headers": [
+      "rownames",
+      "Month",
+      "Type",
+      "Count"
+    ],
+    "rowsProfiled": 100,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.01,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Month",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Type",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Count",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "sales",
+    "family": "souvenir-sales",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/fpp3/souvenirs.csv",
+    "blobSha": "8ffd3e90f8635ecd7c606b663afe540a1bc09493",
+    "headers": [
+      "rownames",
+      "Month",
+      "Sales"
+    ],
+    "rowsProfiled": 84,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.011904761904761904,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Month",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Sales",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "sales",
+    "family": "clothing-retailer",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/Stat2Data/Clothing.csv",
+    "blobSha": "342c3474b1af42526578e6cce1af809ecccc2da3",
+    "headers": [
+      "rownames",
+      "ID",
+      "Amount",
+      "Recency",
+      "Freq12",
+      "Dollar12",
+      "Freq24",
+      "Dollar24",
+      "Card"
+    ],
+    "rowsProfiled": 60,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.016666666666666666,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ID",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.016666666666666666,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Amount",
+        "missing": 0,
+        "distinctRatio": 0.68,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.05,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Recency",
+        "missing": 0,
+        "distinctRatio": 0.25,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.11666666666666667,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Freq12",
+        "missing": 0,
+        "distinctRatio": 0.13,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.26666666666666666,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Dollar12",
+        "missing": 0,
+        "distinctRatio": 0.8,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.11666666666666667,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Freq24",
+        "missing": 0,
+        "distinctRatio": 0.23,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.08333333333333333,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Dollar24",
+        "missing": 0,
+        "distinctRatio": 0.92,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.03333333333333333,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Card",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      }
+    ]
+  }
+]
