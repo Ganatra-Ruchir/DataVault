@@ -1,0 +1,2367 @@
+[
+  {
+    "domain": "finance",
+    "family": "FX-forward",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/Ecdat/Forward.csv",
+    "blobSha": "47957b4ff3eb5037c77ba4fccd72b9adeca7aaca",
+    "headers": [
+      "rownames",
+      "usdbp",
+      "usdeuro",
+      "eurobp",
+      "usdbp1",
+      "usdeuro1",
+      "eurobp1",
+      "usdbp3",
+      "usdeuro3",
+      "eurobp3"
+    ],
+    "rowsProfiled": 276,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.0036231884057971015,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "usdbp",
+        "missing": 0,
+        "distinctRatio": 0.96,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "usdeuro",
+        "missing": 0,
+        "distinctRatio": 0.99,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "eurobp",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "usdbp1",
+        "missing": 0,
+        "distinctRatio": 0.98,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "usdeuro1",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "eurobp1",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "usdbp3",
+        "missing": 0,
+        "distinctRatio": 0.99,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "usdeuro3",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "eurobp3",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "finance",
+    "family": "interest-rates",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/Ecdat/Irates.csv",
+    "blobSha": "f8d09d4206fc923a5bc70030e2e444a5c5f395f2",
+    "headers": [
+      "rownames",
+      "r1",
+      "r2",
+      "r3",
+      "r5",
+      "r6",
+      "r11",
+      "r12",
+      "r36",
+      "r60",
+      "r120"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "r1",
+        "missing": 0,
+        "distinctRatio": 0.97,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "r2",
+        "missing": 0,
+        "distinctRatio": 0.98,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "r3",
+        "missing": 0,
+        "distinctRatio": 0.98,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "r5",
+        "missing": 0,
+        "distinctRatio": 0.98,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "r6",
+        "missing": 0,
+        "distinctRatio": 0.98,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "r11",
+        "missing": 0,
+        "distinctRatio": 0.97,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "r12",
+        "missing": 0,
+        "distinctRatio": 0.97,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "r36",
+        "missing": 0,
+        "distinctRatio": 0.98,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "r60",
+        "missing": 0,
+        "distinctRatio": 0.97,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "r120",
+        "missing": 0,
+        "distinctRatio": 0.97,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "finance",
+    "family": "SP-market",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/ISLR/Smarket.csv",
+    "blobSha": "553c7ef3539504eafad2c725a7f87f07be6ccc7d",
+    "headers": [
+      "rownames",
+      "Year",
+      "Lag1",
+      "Lag2",
+      "Lag3",
+      "Lag4",
+      "Lag5",
+      "Volume",
+      "Today",
+      "Direction"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Year",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Lag1",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Lag2",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Lag3",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Lag4",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Lag5",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Volume",
+        "missing": 0,
+        "distinctRatio": 0.97,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Today",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Direction",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "finance",
+    "family": "loan-application",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/wooldridge/loanapp.csv",
+    "blobSha": "7c9d8d4f98256d040478b00459bca42c4f1164dc",
+    "headers": [
+      "rownames",
+      "occ",
+      "loanamt",
+      "action",
+      "msa",
+      "suffolk",
+      "appinc",
+      "typur",
+      "unit",
+      "married",
+      "dep",
+      "emp",
+      "yjob",
+      "self",
+      "atotinc",
+      "cototinc",
+      "hexp",
+      "price",
+      "other",
+      "liq",
+      "rep",
+      "gdlin",
+      "lines",
+      "mortg",
+      "cons",
+      "pubrec",
+      "hrat",
+      "obrat",
+      "fixadj",
+      "term",
+      "apr",
+      "prop",
+      "inss",
+      "inson",
+      "gift",
+      "cosign",
+      "unver",
+      "review",
+      "netw",
+      "unem",
+      "min30",
+      "bd",
+      "mi",
+      "old",
+      "vr",
+      "sch",
+      "black",
+      "hispan",
+      "male",
+      "reject",
+      "approve",
+      "mortno",
+      "mortperf",
+      "mortlat1",
+      "mortlat2",
+      "chist",
+      "multi",
+      "loanprc",
+      "thick",
+      "white"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "occ",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.97,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "loanamt",
+        "missing": 0,
+        "distinctRatio": 0.37,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "action",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.852,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "msa",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "suffolk",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "appinc",
+        "missing": 0,
+        "distinctRatio": 0.28,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "typur",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.758,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "unit",
+        "missing": 1,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.9138276553106213,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "married",
+        "missing": 1,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "dep",
+        "missing": 1,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.7454909819639278,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "emp",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.98,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "yjob",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.976,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "self",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "atotinc",
+        "missing": 0,
+        "distinctRatio": 0.85,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "cototinc",
+        "missing": 0,
+        "distinctRatio": 0.51,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.41,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "hexp",
+        "missing": 0,
+        "distinctRatio": 0.88,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "price",
+        "missing": 0,
+        "distinctRatio": 0.47,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "other",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.946,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "liq",
+        "missing": 0,
+        "distinctRatio": 0.5,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.012,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "rep",
+        "missing": 1,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.5851703406813628,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gdlin",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lines",
+        "missing": 0,
+        "distinctRatio": 0.09,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.038,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mortg",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.348,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "cons",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.578,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "pubrec",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "hrat",
+        "missing": 0,
+        "distinctRatio": 0.36,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "obrat",
+        "missing": 0,
+        "distinctRatio": 0.31,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "fixadj",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "term",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "apr",
+        "missing": 0,
+        "distinctRatio": 0.47,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "prop",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.206,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "inss",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "inson",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gift",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "cosign",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "unver",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "review",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.388,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "netw",
+        "missing": 0,
+        "distinctRatio": 0.75,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "unem",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "min30",
+        "missing": 52,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "bd",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mi",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "old",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "vr",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "sch",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "black",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "hispan",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "male",
+        "missing": 4,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "reject",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "approve",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mortno",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mortperf",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mortlat1",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mortlat2",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "chist",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "multi",
+        "missing": 1,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "loanprc",
+        "missing": 0,
+        "distinctRatio": 0.73,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.028,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "thick",
+        "missing": 1,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "white",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "education",
+    "family": "Duke-GPA",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/educationR/gpa_tbl_df.csv",
+    "blobSha": "4ef07d1991807de9f23155f13393cf56e55b4c1a",
+    "headers": [
+      "rownames",
+      "gpa",
+      "studyweek",
+      "sleepnight",
+      "out",
+      "gender"
+    ],
+    "rowsProfiled": 55,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.01818181818181818,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gpa",
+        "missing": 0,
+        "distinctRatio": 0.51,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "studyweek",
+        "missing": 0,
+        "distinctRatio": 0.42,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "sleepnight",
+        "missing": 0,
+        "distinctRatio": 0.15,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "out",
+        "missing": 0,
+        "distinctRatio": 0.15,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.2545454545454545,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gender",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "education",
+    "family": "school-science",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/DAAG/science.csv",
+    "blobSha": "25fe5e557434f986f9ca8d972c86bec198475820",
+    "headers": [
+      "rownames",
+      "State",
+      "PrivPub",
+      "school",
+      "class",
+      "sex",
+      "like",
+      "Class"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "State",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "PrivPub",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "school",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.082,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "class",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.692,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "sex",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "like",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.03,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Class",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "education",
+    "family": "London-exam",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/mlmRev/Exam.csv",
+    "blobSha": "7d30de4a18fb49cda61e90e6a9b7972f403d69fb",
+    "headers": [
+      "rownames",
+      "school",
+      "normexam",
+      "schgend",
+      "schavg",
+      "vr",
+      "intake",
+      "standLRT",
+      "sex",
+      "type",
+      "student"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "school",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.146,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "normexam",
+        "missing": 0,
+        "distinctRatio": 0.13,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "schgend",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "schavg",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "vr",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "intake",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "standLRT",
+        "missing": 0,
+        "distinctRatio": 0.11,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "sex",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "type",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "student",
+        "missing": 0,
+        "distinctRatio": 0.42,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.004,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "education",
+    "family": "HSB82",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/mlmRev/Hsb82.csv",
+    "blobSha": "9010cbbc2f9193c78de308d1bafeff6e1710e47d",
+    "headers": [
+      "rownames",
+      "school",
+      "minrty",
+      "sx",
+      "ses",
+      "mAch",
+      "meanses",
+      "sector",
+      "cses"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "school",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "minrty",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "sx",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ses",
+        "missing": 0,
+        "distinctRatio": 0.48,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mAch",
+        "missing": 0,
+        "distinctRatio": 0.96,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "meanses",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "sector",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "cses",
+        "missing": 0,
+        "distinctRatio": 0.91,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "healthcare",
+    "family": "NMES",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/AER/NMES1988.csv",
+    "blobSha": "91137b422654c39e7ac3f0cc190feadacc8779c8",
+    "headers": [
+      "rownames",
+      "visits",
+      "nvisits",
+      "ovisits",
+      "novisits",
+      "emergency",
+      "hospital",
+      "health",
+      "chronic",
+      "adl",
+      "region",
+      "age",
+      "afam",
+      "gender",
+      "married",
+      "school",
+      "income",
+      "employed",
+      "insurance",
+      "medicaid"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "visits",
+        "missing": 0,
+        "distinctRatio": 0.07,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.276,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "nvisits",
+        "missing": 0,
+        "distinctRatio": 0.05,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.806,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ovisits",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.908,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "novisits",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.94,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "emergency",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.954,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "hospital",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.932,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "health",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "chronic",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.582,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "adl",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "region",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "age",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "afam",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "gender",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "married",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "school",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.022,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "income",
+        "missing": 0,
+        "distinctRatio": 0.78,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.004,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "employed",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "insurance",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "medicaid",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "healthcare",
+    "family": "Wisconsin-breast-cancer",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/dslabs/brca.csv",
+    "blobSha": "905a834339be56f05476c0885f2190200afac5b7",
+    "headers": [
+      "rownames",
+      "x.radius_mean",
+      "x.texture_mean",
+      "x.perimeter_mean",
+      "x.area_mean",
+      "x.smoothness_mean",
+      "x.compactness_mean",
+      "x.concavity_mean",
+      "x.concave_pts_mean",
+      "x.symmetry_mean",
+      "x.fractal_dim_mean",
+      "x.radius_se",
+      "x.texture_se",
+      "x.perimeter_se",
+      "x.area_se",
+      "x.smoothness_se",
+      "x.compactness_se",
+      "x.concavity_se",
+      "x.concave_pts_se",
+      "x.symmetry_se",
+      "x.fractal_dim_se",
+      "x.radius_worst",
+      "x.texture_worst",
+      "x.perimeter_worst",
+      "x.area_worst",
+      "x.smoothness_worst",
+      "x.compactness_worst",
+      "x.concavity_worst",
+      "x.concave_pts_worst",
+      "x.symmetry_worst",
+      "x.fractal_dim_worst",
+      "y"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.radius_mean",
+        "missing": 0,
+        "distinctRatio": 0.8,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.texture_mean",
+        "missing": 0,
+        "distinctRatio": 0.86,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.perimeter_mean",
+        "missing": 0,
+        "distinctRatio": 0.93,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.area_mean",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.smoothness_mean",
+        "missing": 0,
+        "distinctRatio": 0.86,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.compactness_mean",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.concavity_mean",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.026,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.concave_pts_mean",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.026,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.symmetry_mean",
+        "missing": 0,
+        "distinctRatio": 0.78,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.fractal_dim_mean",
+        "missing": 0,
+        "distinctRatio": 0.89,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.radius_se",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.texture_se",
+        "missing": 0,
+        "distinctRatio": 0.92,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.perimeter_se",
+        "missing": 0,
+        "distinctRatio": 0.94,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.area_se",
+        "missing": 0,
+        "distinctRatio": 0.93,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.smoothness_se",
+        "missing": 0,
+        "distinctRatio": 0.96,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.compactness_se",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.concavity_se",
+        "missing": 0,
+        "distinctRatio": 0.94,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.026,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.concave_pts_se",
+        "missing": 0,
+        "distinctRatio": 0.89,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.026,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.symmetry_se",
+        "missing": 0,
+        "distinctRatio": 0.9,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.fractal_dim_se",
+        "missing": 0,
+        "distinctRatio": 0.96,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.radius_worst",
+        "missing": 0,
+        "distinctRatio": 0.8,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.texture_worst",
+        "missing": 0,
+        "distinctRatio": 0.92,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.perimeter_worst",
+        "missing": 0,
+        "distinctRatio": 0.92,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.area_worst",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.smoothness_worst",
+        "missing": 0,
+        "distinctRatio": 0.74,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.compactness_worst",
+        "missing": 0,
+        "distinctRatio": 0.93,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.concavity_worst",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.026,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.concave_pts_worst",
+        "missing": 0,
+        "distinctRatio": 0.87,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.026,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.symmetry_worst",
+        "missing": 0,
+        "distinctRatio": 0.89,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "x.fractal_dim_worst",
+        "missing": 0,
+        "distinctRatio": 0.95,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "y",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "healthcare",
+    "family": "DoctorContacts",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/Ecdat/DoctorContacts.csv",
+    "blobSha": "7fa0a922798911798eb961c7b7b46672178afc15",
+    "headers": [
+      "rownames",
+      "mdu",
+      "lc",
+      "idp",
+      "lpi",
+      "fmde",
+      "physlim",
+      "ndisease",
+      "health",
+      "linc",
+      "lfam",
+      "educdec",
+      "age",
+      "sex",
+      "child",
+      "black"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mdu",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.454,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lc",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.694,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "idp",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lpi",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.268,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "fmde",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.694,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "physlim",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ndisease",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.058,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "health",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "linc",
+        "missing": 0,
+        "distinctRatio": 0.08,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lfam",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.078,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "educdec",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "age",
+        "missing": 0,
+        "distinctRatio": 0.99,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "sex",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "child",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "black",
+        "missing": 0,
+        "distinctRatio": 0,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 1,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "healthcare",
+    "family": "Cushings",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/MASS/Cushings.csv",
+    "blobSha": "0b525ad433b42888ceed23af87acc3826212cdeb",
+    "headers": [
+      "rownames",
+      "Tetrahydrocortisone",
+      "Pregnanetriol",
+      "Type"
+    ],
+    "rowsProfiled": 27,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Tetrahydrocortisone",
+        "missing": 0,
+        "distinctRatio": 0.93,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Pregnanetriol",
+        "missing": 0,
+        "distinctRatio": 0.7,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.037037037037037035,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "Type",
+        "missing": 0,
+        "distinctRatio": 0.15,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0.2222222222222222
+      }
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "Fiji-quakes",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/datasets/quakes.csv",
+    "blobSha": "7cef622ced1724711e68105ae4fbfa2c97066182",
+    "headers": [
+      "rownames",
+      "lat",
+      "long",
+      "depth",
+      "mag",
+      "stations"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "lat",
+        "missing": 0,
+        "distinctRatio": 0.85,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "long",
+        "missing": 0,
+        "distinctRatio": 0.72,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "depth",
+        "missing": 0,
+        "distinctRatio": 0.63,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "mag",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "stations",
+        "missing": 0,
+        "distinctRatio": 0.17,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "Gibraltar-weather",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/gt/gibraltar.csv",
+    "blobSha": "13b3702de058874708505d70fa90454c88bac5f3",
+    "headers": [
+      "rownames",
+      "date",
+      "time",
+      "temp",
+      "dew_point",
+      "humidity",
+      "wind_dir",
+      "wind_speed",
+      "wind_gust",
+      "pressure",
+      "condition"
+    ],
+    "rowsProfiled": 500,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.002,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "date",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 1,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "time",
+        "missing": 0,
+        "distinctRatio": 0.12,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "temp",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "dew_point",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "humidity",
+        "missing": 0,
+        "distinctRatio": 0.06,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.02,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "wind_dir",
+        "missing": 0,
+        "distinctRatio": 0.03,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "wind_speed",
+        "missing": 0,
+        "distinctRatio": 0.04,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "wind_gust",
+        "missing": 0,
+        "distinctRatio": 0.01,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.988,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "pressure",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "condition",
+        "missing": 0,
+        "distinctRatio": 0.02,
+        "numericRatio": 0,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  },
+  {
+    "domain": "general",
+    "family": "temperature-carbon",
+    "source": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/dslabs/temp_carbon.csv",
+    "blobSha": "0abcf63cd1acfa0781631e951c25fdcc42df2783",
+    "headers": [
+      "rownames",
+      "year",
+      "temp_anomaly",
+      "land_anomaly",
+      "ocean_anomaly",
+      "carbon_emissions"
+    ],
+    "rowsProfiled": 268,
+    "columns": [
+      {
+        "name": "rownames",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.0037313432835820895,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "year",
+        "missing": 0,
+        "distinctRatio": 1,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "temp_anomaly",
+        "missing": 129,
+        "distinctRatio": 0.59,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.014388489208633094,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "land_anomaly",
+        "missing": 129,
+        "distinctRatio": 0.7,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.007194244604316547,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "ocean_anomaly",
+        "missing": 129,
+        "distinctRatio": 0.58,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0.014388489208633094,
+        "attendanceRatio": 0
+      },
+      {
+        "name": "carbon_emissions",
+        "missing": 4,
+        "distinctRatio": 0.73,
+        "numericRatio": 1,
+        "dateRatio": 0,
+        "binaryRatio": 0,
+        "attendanceRatio": 0
+      }
+    ]
+  }
+]
