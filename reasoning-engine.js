@@ -75,6 +75,34 @@ function minimumCoverage({rows,cols,domain,excludedFields=[],cards,charts,allCar
   if(!special)for(const p of period){if(charts.length>=target)break;if(covered(p)||charts.some(c=>c.kind==='line'))continue;let counts=new Map();for(const r of rows){const m=str(r[p.i]).slice(0,7);if(/^\d{4}-(?:0[1-9]|1[0-2])$/.test(m))counts.set(m,(counts.get(m)||0)+1);}chart({label:'Recorded activity by month · '+p.name,kind:'line',fields:[p.i],values:[...counts].sort((a,b)=>a[0].localeCompare(b[0])).slice(-24),layout:'wide',definition:'Number of dated records per displayed month; latest 24 observed months, without invented missing months.'});}
   for(const m of measures){if(charts.length>=target)break;if(covered(m))continue;const v=values(m);if(v.length<5)continue;const range=stats(v);if(!range||!Number.isFinite(range.max-range.min)||range.max===range.min)continue;const min=range.min,max=range.max,step=(max-min)/5;if(!Number.isFinite(step)||step<=0)continue;const boundaries=Array.from({length:6},(_,i)=>i===5?max:min+step*i);if(new Set(boundaries).size!==6)continue;const bins=Array(5).fill(0);for(const x of v){const i=x===max?4:Math.max(0,Math.min(4,Math.floor((x-min)/step)));bins[i]++;}const labels=bins.map((n,i)=>['['+Number(boundaries[i].toPrecision(6))+' – '+Number(boundaries[i+1].toPrecision(6))+(i===4?']':')'),n]);if(new Set(labels.map(x=>x[0])).size!==5||bins.filter(n=>n>0).length<2)continue;chart({label:m.name+' distribution',kind:'column',fields:[m.i],values:labels,layout:'half',definition:'Five equal-width bins of recorded numeric values; blank and nonnumeric entries excluded.'});}
   if(!special)for(const m of measures){if(charts.length>=target)break;for(const d of dimensions){if(charts.length>=target)break;if(charts.some(c=>(words(m.name,c.label)&&words(d.name,c.label))||((c.fields||[]).includes(m.i)&&(c.fields||[]).includes(d.i))))continue;let sums=new Map();for(const r of rows){const k=str(r[d.i]);if(!k||!num(r[m.i]))continue;const a=sums.get(k)||[0,0];a[0]+=Number(r[m.i]);a[1]++;sums.set(k,a);}let data=[...sums].filter(([,a])=>a[1]>=3).map(([k,a])=>[k,a[0]/a[1]]).sort((a,b)=>b[1]-a[1]);if(data.length<2||data.length>20||data.every(x=>x[1]===data[0][1])||data.some(([k])=>k.length>100))continue;chart({label:'Average '+m.name+' by '+d.name,kind:'bar',fields:[m.i,d.i],values:data,layout:data.length>12?'wide':'half',definition:'Arithmetic mean by group; at least three numeric records per displayed group. Not a weighted rate.'});}}
+  // Explore distinct decision questions in multi-response disability records.
+  if(domain==='disability'){
+    const type=cols.find(c=>/^(?:type of disability|disability type|disability category|nature of disability|disability)$/.test(norm(c.name)));
+    const cert=cols.find(c=>/certificate|certification/.test(norm(c.name))&&rows.some(r=>/^(yes|no)$/i.test(str(r[c.i]))));
+    if(type&&cert){
+      const groups=new Map(),components=new Map(),complexity=new Map();let multiple=0,knownTypes=0;
+      for(const r of rows){
+        const raw=str(r[type.i]),status=str(r[cert.i]).toLowerCase();if(!raw)continue;
+        const parts=[...new Set(raw.split(/[,;]+/).map(x=>x.trim()).filter(Boolean))];if(!parts.length)continue;
+        knownTypes++;if(parts.length>1)multiple++;
+        for(const part of parts)components.set(part,(components.get(part)||0)+1);
+        if(!['yes','no'].includes(status))continue;
+        const a=groups.get(raw)||[0,0];a[status==='yes'?0:1]++;groups.set(raw,a);
+        const k=parts.length>1?'Multiple recorded types':'Single recorded type',b=complexity.get(k)||[0,0];b[status==='yes'?0:1]++;complexity.set(k,b);
+      }
+      const ranked=[...groups].sort((a,b)=>b[1][1]-a[1][1]);
+      const rate=ranked.filter(([,a])=>a[0]+a[1]>=3).map(([k,a])=>[k,100*a[1]/(a[0]+a[1])]);
+      chart({label:'Certificate Yes rate by type (%) · n ≥ 3',kind:'bar',values:rate,layout:'half',definition:'Within-group Yes percentage among explicit Yes/No responses; groups below three excluded.'});
+      if(multiple>0){
+        chart({label:'Individual disability types (multiple selections allowed)',kind:'bar',values:[...components].sort((a,b)=>b[1]-a[1]).slice(0,15),layout:'half',definition:'Each comma- or semicolon-separated type counted once per record; totals can exceed records.'});
+        chart({label:'Certification by single versus multiple recorded types (%)',kind:'grouped',series:['Yes %','No %'],values:[...complexity].map(([k,a])=>[k,100*a[0]/(a[0]+a[1]),100*a[1]/(a[0]+a[1])]),layout:'half',definition:'Within-group percentages among explicit responses; descriptive only.'});
+        add('Multiple recorded disability types',multiple,'Records containing more than one comma- or semicolon-separated disability type.');
+        add('Individual disability types',components.size,'Distinct component labels after splitting recorded multi-response categories.');
+      }
+      const totalNo=ranked.reduce((n,[,a])=>n+a[1],0),positive=ranked.filter(([,a])=>a[1]>0);let running=0;
+      if(totalNo&&positive.length>=2)chart({label:'Cumulative coverage of recorded No responses (%)',kind:'column',values:positive.map(([k,a])=>[k,100*(running+=a[1])/totalNo]),layout:'half',definition:'Ranked cumulative share of No responses, for understanding concentration of potential follow-up; not confirmed need.'});
+    }
+  }
   // Add an independent KPI from an unused measure, not total/mean/min/max
   // of one column simply to reach the quota.
   for(const m of measures){if(cards.length>=target)break;if([...allCards,...addedCards].some(c=>words(m.name,c.label)))continue;const a=values(m);if(!a.length)continue;const st=stats(a);if(st&&Number.isFinite(st.mean))add('Average '+m.name,st.mean,'Mean of '+a.length+' numeric observations, in recorded units.');}
