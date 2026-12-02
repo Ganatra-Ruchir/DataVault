@@ -1,0 +1,122 @@
+{
+  "rows": [
+    {
+      "family": "ISLR-Carseats",
+      "source": "https://github.com/selva86/datasets/blob/master/Carseats.csv",
+      "expected": "sales",
+      "v1": "general",
+      "v2": "sales",
+      "consensus": "general"
+    },
+    {
+      "family": "ISLR-College",
+      "source": "https://github.com/selva86/datasets/blob/master/College.csv",
+      "expected": "education",
+      "v1": "general",
+      "v2": "general",
+      "consensus": "general"
+    },
+    {
+      "family": "Apple-market-data",
+      "source": "https://github.com/plotly/datasets/blob/master/finance-charts-apple.csv",
+      "expected": "finance",
+      "v1": "finance",
+      "v2": "finance",
+      "consensus": "finance"
+    },
+    {
+      "family": "Apple-market-data",
+      "source": "https://github.com/plotly/datasets/blob/master/2014_apple_stock.csv",
+      "expected": "finance",
+      "v1": "general",
+      "v2": "general",
+      "consensus": "general"
+    },
+    {
+      "family": "Pima-diabetes",
+      "source": "https://github.com/plotly/datasets/blob/master/diabetes.csv",
+      "expected": "healthcare",
+      "v1": "healthcare",
+      "v2": "healthcare",
+      "consensus": "healthcare"
+    },
+    {
+      "family": "US-agriculture",
+      "source": "https://github.com/plotly/datasets/blob/master/2011_us_ag_exports.csv",
+      "expected": "general",
+      "v1": "general",
+      "v2": "general",
+      "consensus": "general"
+    },
+    {
+      "family": "Palmer-penguins",
+      "source": "https://github.com/mwaskom/seaborn-data/blob/master/penguins.csv",
+      "expected": "general",
+      "v1": "general",
+      "v2": "general",
+      "consensus": "general"
+    },
+    {
+      "family": "NYC-taxi",
+      "source": "https://github.com/mwaskom/seaborn-data/blob/master/taxis.csv",
+      "expected": "general",
+      "v1": "general",
+      "v2": "general",
+      "consensus": "general"
+    },
+    {
+      "family": "air-passengers",
+      "source": "https://github.com/mwaskom/seaborn-data/blob/master/flights.csv",
+      "expected": "general",
+      "v1": "general",
+      "v2": "general",
+      "consensus": "general"
+    },
+    {
+      "family": "exercise-study",
+      "source": "https://github.com/mwaskom/seaborn-data/blob/master/exercise.csv",
+      "expected": "general",
+      "v1": "general",
+      "v2": "general",
+      "consensus": "general"
+    }
+  ],
+  "metrics": {
+    "v1": {
+      "total": 10,
+      "correct": 7,
+      "accuracy": 0.7,
+      "accepted": 2,
+      "selectivePrecision": 1,
+      "knownCoverage": 0.4,
+      "unknownRejection": 1
+    },
+    "v2": {
+      "total": 10,
+      "correct": 8,
+      "accuracy": 0.8,
+      "accepted": 3,
+      "selectivePrecision": 1,
+      "knownCoverage": 0.6,
+      "unknownRejection": 1
+    },
+    "consensus": {
+      "total": 10,
+      "correct": 7,
+      "accuracy": 0.7,
+      "accepted": 2,
+      "selectivePrecision": 1,
+      "knownCoverage": 0.4,
+      "unknownRejection": 1
+    }
+  },
+  "independentFamilies": 9,
+  "releaseGate": {
+    "requiredIndependentFamilies": 300,
+    "requiredAccuracy": 0.99,
+    "requiredCoverage": 0.8,
+    "requiredUnknownRejection": 0.99,
+    "passed": false
+  },
+  "note": "Real CSV header holdout, not raw row ingestion. Labels are manually assigned, some datasets have inherently ambiguous abbreviated headers. Related Apple tables count as one family."
+}
