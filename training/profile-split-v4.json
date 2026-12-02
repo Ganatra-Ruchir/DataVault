@@ -1,0 +1,29 @@
+{
+  "testFamilies": [
+    "schooldays",
+    "training-treatment",
+    "Grinnell-housing",
+    "loan-application",
+    "London-exam",
+    "Cushings",
+    "Gibraltar-weather",
+    "UK-employment",
+    "AU-retail",
+    "SP-market",
+    "Duke-GPA",
+    "DoctorContacts",
+    "temperature-carbon",
+    "Belgium-wages"
+  ],
+  "previousTestFamilies": [
+    "UCI-work-absence",
+    "grocery-discounts",
+    "ISLR-default",
+    "SF-hospital-capacity",
+    "Tennessee-STAR",
+    "motor-trend",
+    "plant-co2",
+    "student-attendance-hase"
+  ],
+  "notes": "Names fixed before inspecting model outcomes. All prior held-out profile families remain excluded. Family labels are assigned from source documentation; repository/package separation alone does not prove independent origins. Some public attendance examples are synthetic or provenance-unverified. No private rows stored."
+}
