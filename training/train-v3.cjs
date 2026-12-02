@@ -1,0 +1,2 @@
+'use strict';
+const v3=require('../semantic-model-v3.js'),v2=require('../semantic-model-v2.js');const data={base:require('./schema-corpus-v2.json'),profiles:[...require('./public-profiles-batch1.json'),...require('./public-profiles-batch2.json'),...require('./public-profiles-batch3.json')],...require('./profile-split-v3.json')};const report=v3.evaluate(data,h=>v2.classifyV2(v2.model,h,v2.policy),require('./actual-csv-holdout.json'));console.log(JSON.stringify(report,null,2));if(process.argv.includes('--gate')&&!report.releaseGate.passed)process.exitCode=1;
