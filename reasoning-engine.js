@@ -113,6 +113,49 @@ function minimumCoverage({rows,cols,domain,excludedFields=[],cards,charts,allCar
     let incomplete=0;for(const r of rows)if(allowed.some(c=>!str(r[c.i])))incomplete++;
     if(incomplete>0)add('Records with missing analytical fields',incomplete,'Records missing one or more nonprivate analytical fields in the selection.');
   }
+  // Shared minimum-output policy: domain insights first, then explicitly labeled
+  // structural diagnostics. Never manufacture observations or expose cell values.
+  const safe=allowed.filter(c=>!c.private);
+  const fields=safe.map(c=>({c,filled:0,distinct:new Set()}));
+  const rowFill=new Map(), duplicates=new Map(), types=new Map(), lengths=new Map();
+  let filled=0,complete=0,duplicateRows=0;
+  for(const r of rows){
+    let n=0;const tuple=[];
+    for(const f of fields){const v=str(r[f.c.i]);tuple.push(v);if(v){n++;f.filled++;if(f.distinct.size<10001)f.distinct.add(v);}}
+    filled+=n;if(n===fields.length)complete++;
+    rowFill.set(n,(rowFill.get(n)||0)+1);
+    if(fields.length){const k=JSON.stringify(tuple);const old=duplicates.get(k)||0;if(old)duplicateRows++;duplicates.set(k,old+1);}
+  }
+  for(const f of fields){types.set(f.c.kind,(types.get(f.c.kind)||0)+1);const k=f.filled===0?'Empty':f.filled===rows.length?'Complete':'Partially populated';lengths.set(k,(lengths.get(k)||0)+1);}
+  const diagnosticCards=[
+    ['Analytical fields',fields.length,'Number of eligible nonprivate analytical columns.'],
+    ['Populated analytical cells',filled,'Number of nonblank cells across eligible fields.'],
+    ['Complete analytical records',complete,'Rows with all eligible fields populated.'],
+    ['Repeated analytical records',duplicateRows,'Rows beyond the first identical eligible-field tuple; not proof of duplicate people.'],
+    ['Field types represented',types.size,'Number of detected analytical field types.'],
+    ['Analytical cells populated %',fields.length?100*filled/(rows.length*fields.length):0,'Nonblank eligible cells divided by available eligible cells.'],
+    ['Constant populated fields',fields.filter(f=>f.distinct.size===1).length,'Eligible fields with exactly one observed nonblank value.']
+  ];
+  if(fields.length)for(const [label,value,definition] of diagnosticCards)add(label,value,definition);
+  // Diagnostics may have a single observed category; that is a valid observation,
+  // not a fabricated distribution. Keep ordinary analytical chart checks strict.
+  function diagnostic(label,values,definition){
+    if(charts.length>=target||chartKeys.has(norm(label))||!values.length||values.some(v=>!Number.isFinite(v[1]))||!values.some(v=>v[1]>0))return;
+    const c={label:'Data quality · '+label,kind:'bar',values,layout:'half',definition};
+    if(chartKeys.has(norm(c.label)))return;
+    const sig=signature(c);if(signatures.has(sig))return;
+    signatures.add(sig);chartKeys.add(norm(c.label));charts.push(c);extras.push(c);
+  }
+  if(fields.length){
+    const shown=fields.slice(0,20);
+    diagnostic('Observed values by field',shown.map(f=>[f.c.name,f.filled]),'Nonblank cell count; up to 20 eligible fields.');
+    diagnostic('Detected field types',[...types],'Number of eligible columns per detected field type.');
+    diagnostic('Record completeness distribution',[...rowFill].sort((a,b)=>a[0]-b[0]).map(([n,count])=>[n+' populated fields',count]),'Records grouped by number of populated eligible fields.');
+    diagnostic('Field completeness classes',[...lengths],'Number of eligible fields by completeness class.');
+    diagnostic('Repeated record profile',[['First occurrences',rows.length-duplicateRows],['Repeated occurrences',duplicateRows]],'Exact matches across eligible field values only.');
+    diagnostic('Field cardinality',shown.filter(f=>f.distinct.size<10001).map(f=>[f.c.name,f.distinct.size]),'Distinct nonblank values per field; fields exceeding 10000 distinct values excluded.');
+    diagnostic('Missing cells by field',shown.map(f=>[f.c.name,rows.length-f.filled]),'Missing cells per eligible field.');
+  }
   const reason=cards.length<target||charts.length<target?'The current data supports '+cards.length+' distinct KPI cards and '+charts.length+' non-redundant charts. Additional relevant fields or observations are needed to reach five of each; duplicate or unsupported items were not added.':null;
   return {cards,charts,addedCards,extras,coverage:{target,cards:cards.length,charts:charts.length,reason}};
 }
