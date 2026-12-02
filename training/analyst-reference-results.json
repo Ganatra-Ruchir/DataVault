@@ -162,6 +162,16 @@
       "passed": true
     },
     {
+      "scenario": "Observed cohort follow-up",
+      "description": "Eight first observed IDs, five observed again",
+      "passed": true
+    },
+    {
+      "scenario": "Observed cohort follow-up",
+      "description": "Incomplete latest cohort excluded",
+      "passed": true
+    },
+    {
       "scenario": "Workbook relationships: no automatic join",
       "description": "Candidate cardinality",
       "passed": true
@@ -187,9 +197,13 @@
       "passed": true
     }
   ],
-  "passed": 37,
-  "total": 37,
-  "scenarios": 10,
+  "passed": 39,
+  "total": 39,
+  "scenarios": 11,
   "independentProfessionalReview": false,
-  "limitations": "Synthetic analyst-authored reference fixtures and screenshot aggregate reconstruction; not unseen professional dashboards or independent real-world benchmark. Results measure these expectations only."
+  "limitations": "Synthetic analyst-authored reference fixtures and screenshot aggregate reconstruction; not unseen professional dashboards or independent real-world benchmark. Results measure these expectations only.",
+  "workerGlobalSmoke": {
+    "passed": 39,
+    "total": 39
+  }
 }
